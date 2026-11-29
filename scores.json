@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T03:55:05.325556+00:00",
+  "generated_at": "2026-11-29T12:49:06.173711+00:00",
   "matches": [
     {
       "competition": "PL",
       "home": "Everton FC",
       "away": "Liverpool FC",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utc_date": "2026-11-29T12:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 1,
+      "away_score": 1
     },
     {
       "competition": "PL",
