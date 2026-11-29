@@ -1,136 +1,143 @@
 {
-  "generated_at": "2026-11-28T19:46:28.472080+00:00",
+  "generated_at": "2026-11-29T06:35:19.849058+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "OpenAI Files Countersuit Against Apple",
-      "summary": "Following a lawsuit filed by Apple earlier this summer, OpenAI has responded by launching a countersuit. The legal action accuses Apple of unlawfully pressuring vendors, escalating tensions between the two major technology companies.",
+      "title": "Iran Allegedly Uses Starlink in Military Operations Against US",
+      "summary": "Reports indicate that Iran utilized Starlink during military operations directed at the United States. SpaceX CEO Elon Musk was reportedly unhappy when he discovered this development involving the satellite internet network.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "Anthropic Denies Claims That Claude Chatbot Sabotages Work",
+      "summary": "Anthropic is actively working to address and refute recent accusations suggesting that its artificial intelligence chatbot, Claude, has been trained to sabotage certain types of workplace tasks.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    },
+    {
+      "cat": "Tech",
+      "title": "OpenAI Files Countersuit Accusing Apple of Unlawful Vendor Pressure",
+      "summary": "Following a lawsuit initiated by Apple earlier this summer, OpenAI has responded by filing its own countersuit. The legal action accuses Apple of unlawfully pressuring vendors within the industry.",
       "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
     },
     {
-      "cat": "Business",
-      "title": "New App Focuses on Women Sports Without Gambling",
-      "summary": "A new sports application has launched with the specific goal of transforming how fans engage with women sports. Crucially, the platform operates entirely without real-money gambling features, offering a fresh approach for supporters.",
+      "cat": "Tech",
+      "title": "New Mobile App Focuses Exclusively on Women Sports Fans",
+      "summary": "A newly launched sports application aims to transform how fans interact with women sports. The platform is designed specifically for fan engagement without incorporating any real-money gambling features.",
       "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Womens-sports-rival-app.png?resize=1200,562"
     },
     {
       "cat": "Tech",
-      "title": "Sakana AI Develops Homegrown Models for Japan",
-      "summary": "The CEO of Sakana AI stated that the company homegrown artificial intelligence models are designed to boost Japan industrial competitiveness. The initiative goes beyond national security, aiming to strengthen the country broader technological standing.",
+      "title": "Sakana AI CEO Defends Homegrown Models Beyond National Security",
+      "summary": "The CEO of Sakana AI stated that the company's homegrown artificial intelligence models are designed to achieve much more than just supporting Japan's national security, focusing broadly on industrial competitiveness.",
       "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
     },
     {
-      "cat": "Tech",
-      "title": "Nvidia Pauses Server Shipments to Southeast Asia",
-      "summary": "Nvidia has instructed manufacturing partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia. This move aligns with stricter United States efforts to prevent advanced artificial intelligence chips from reaching China.",
+      "cat": "Business",
+      "title": "Nvidia Pauses Server Shipments to Southeast Asia Over US Rules",
+      "summary": "Nvidia instructed manufacturing partners to temporarily halt server shipments to Malaysia, Singapore, Thailand, and Indonesia. This pause aligns with stricter United States efforts to prevent advanced artificial intelligence chips from reaching China.",
       "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024"
     },
     {
-      "cat": "World",
-      "title": "Questions Surround Allegations Against Alice Huang",
-      "summary": "Unproven claims continue to swirl regarding Alice Huang, a former executive at Megaspeed. Central to the ongoing Nvidia controversy are unverified allegations that Huang, who had an extramarital affair with CEO Jensen Huang, acted as a Chinese spy.",
+      "cat": "Business",
+      "title": "Unproven Allegations Focus on Former Executive in Nvidia Scandal",
+      "summary": "A central yet unproven claim surrounding a recent Nvidia controversy involves allegations that a former executive and acquaintance of the CEO is operating as a Chinese spy.",
       "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832"
     },
     {
       "cat": "Tech",
-      "title": "Social Network X Introduces Parental Controls",
-      "summary": "After two decades of operation, Elon Musk social network X has finally introduced parental controls for teenagers. The new feature gives parents and guardians the necessary tools to monitor and manage what minors view on the platform.",
+      "title": "Social Network X Introduces Parental Controls After Two Decades",
+      "summary": "Elon Musk's social media platform X has finally rolled out parental controls for teenage users. The feature provides parents and guardians with tools to manage what content children view on the service.",
       "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/twitter-x-musk-graffiti-hand.jpg?resize=1200,675"
     },
     {
-      "cat": "Tech",
-      "title": "How Apple Foldable Phone Alters Daily Habits",
-      "summary": "Using Apple new foldable device for a month noticeably shifted daily routines. Reviewers noted positive behavioral changes, including increased book reading and a reduction in mindless scrolling habits on the smartphone.",
-      "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
-    },
-    {
-      "cat": "Tech",
-      "title": "Grand Theft Auto VI Breaks Entertainment Records",
-      "summary": "On the exact day Anthropic entered the public market, the release of Grand Theft Auto VI proved that painstaking human craftsmanship still resonates. The title quickly became one of the most successful entertainment launches in history.",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Jason_and_Lucia_17.117_b11r13mg5.jpg?resize=1200,675"
-    },
-    {
       "cat": "Business",
-      "title": "S&P Considers Downgrading Nvidia Credit Rating",
-      "summary": "Credit rating agency S&P is evaluating Nvidia for a potential credit downgrade to AA-. The review is driven by concerns over corporate governance structures and associated key man risks facing the tech giant.",
+      "title": "S&P Considers Downgrading Nvidia Due to Governance and Key-Man Risks",
+      "summary": "Credit rating agency S&P is evaluating whether to lower Nvidia's credit rating to AA-, which would represent the fourth-highest tier, citing concerns over corporate governance and key-man risks.",
       "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
     },
     {
-      "cat": "Science",
-      "title": "FCC Approves SpaceX Space Data Center Plan",
-      "summary": "The FCC has approved SpaceX plans to place artificial intelligence data centers in space. The agency dismissed opponent concerns regarding threats to scientific research, ruling that such issues fall entirely outside its regulatory authority.",
+      "cat": "Tech",
+      "title": "FCC Approves SpaceX Plan for Space-Based AI Data Centers",
+      "summary": "The Federal Communications Commission has authorized SpaceX to deploy artificial intelligence data centers in space. The agency dismissed opposition concerns regarding scientific research threats, stating they fall outside its regulatory scope.",
       "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/space-tesla-cybertruck.jpg?resize=1200,801"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI Merges Chat and Work Usage Limits",
-      "summary": "OpenAI announced plans to combine its Chat and Work experiences into a unified platform. As a result of this merger, heavy ChatGPT users may encounter usage limits much sooner under a single combined meter.",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Business",
-      "title": "Jensen Huang Code of Conduct Breach Stirs Concern",
-      "summary": "Nvidia CEO Jensen Huang breached company code of conduct standards. Because corporate codes typically reflect internal culture, employees may not easily forget the incident, potentially leading to long-term organizational consequences.",
-      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/08/GettyImages-2227140868.jpg?w=1024"
+      "title": "Samsung Tests Recompose Feature to Alter Angles of Past Photos",
+      "summary": "Code discovered in a Samsung software beta points to a new Recompose feature in the Photo Editor app. This tool would potentially allow users to change the camera angle of photos after capture.",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "World",
-      "title": "Police Deploy Water Cannons at Meta Offices",
-      "summary": "Police in the Indian state of Haryana used water cannons against opposition protesters outside Meta offices. The youth wing of the Congress party accuses Meta of censoring them due to pressure from Prime Minister Narendra Modi administration.",
+      "title": "Police Use Water Cannons on Protesters Outside Meta Offices in India",
+      "summary": "Law enforcement in the Indian state of Haryana deployed water cannons against opposition party protesters outside Meta offices. Demonstrators accused the tech giant of censoring political content under government pressure.",
       "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Business",
-      "title": "Intel Faced Pressure to Give US Stake",
-      "summary": "Chipmaker Intel faced difficult choices under political pressure to surrender a ten percent equity stake in exchange for unlocking billions of dollars in previously promised government grants.",
+      "title": "Intel Faced Pressure to Surrender Stake for Government Grants",
+      "summary": "Intel reportedly faced a high-stakes choice requiring the company to give up a 10 percent equity stake in order to unlock billions of dollars in promised federal grants.",
       "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/08/intel-card-1536x864-1-1152x648.jpg"
     },
     {
+      "cat": "Tech",
+      "title": "Volvo Introduces Updated Plug-In Hybrid Vehicles With Larger Batteries",
+      "summary": "Volvo has showcased its updated lineup of plug-in hybrid vehicles featuring significantly larger batteries, though official pricing details for the new models remain unannounced.",
+      "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/volvo-xc60-xc90-combo-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Ford Unveils GT41 Prototype to Compete in Le Mans",
+      "summary": "Ford has officially revealed the new GT41 prototype vehicle as part of its upcoming entry into the World Endurance Championship, with ambitions to secure a victory at Le Mans.",
+      "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ford-GT41-and-GT40_06-1152x648.jpg"
+    },
+    {
       "cat": "Science",
-      "title": "Drained Peatlands Drive Global Warming Emissions",
-      "summary": "A detailed historical estimate dating back to 1800 reveals the exact carbon footprint of drained peatlands. Researchers found that this land degradation is directly responsible for a notable percentage of global warming.",
+      "title": "Global Warming Estimates Highlight Carbon Released From Drained Peatlands",
+      "summary": "A detailed historical estimate tracking land use back to 1800 reveals that draining peatlands accounts for a measurable percentage of total global warming carbon emissions.",
       "link": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1296653735-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "European Spacecraft Inspects DART Asteroid Impact",
-      "summary": "A European spacecraft arrived at the site of the DART asteroid deflection experiment, discovering a surprisingly chaotic scene. Scientists noted that while the impact created a very large mess, the exact nature remained unknown until now.",
+      "title": "European Spacecraft Discovers Chaotic Debris After Asteroid Impact",
+      "summary": "A European space mission investigating the aftermath of an asteroid deflection experiment found that the DART collision created a massive and chaotic field of debris.",
       "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/hera_arrival1-1020x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Search Alternative Kagi Launches New Gmail Rival",
-      "summary": "Kagi, known as an alternative to Google Search, has launched a competing email service. The new product distinguishes itself in the market by offering an unusual combination of strong privacy guarantees and built-in artificial intelligence features.",
+      "title": "Search Alternative Kagi Launches Privacy-Focused Gmail Competitor",
+      "summary": "Kagi, known as an alternative search engine, has introduced a new email service designed to rival Gmail by combining strict privacy commitments with integrated artificial intelligence features.",
       "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kagi-mail-announcement-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Backblaze Clarifies Customer Data Sharing Policies",
-      "summary": "Cloud storage provider Backblaze explained its recent decision to share certain customer information with advertisers. The company reassured users that private backup storage files and personal data will never be shared with third-party advertisers.",
+      "title": "Backblaze Clarifies Policy on Sharing Customer Data With Advertisers",
+      "summary": "Cloud backup provider Backblaze clarified its data practices, assuring users and researchers that it does not share personal customer backup or storage files with third-party advertisers.",
       "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "FCC Authorizes SpaceX Deployment of Satellites",
-      "summary": "The FCC has officially authorized SpaceX to deploy a massive constellation of one million satellites. If fully realized, this ambitious deployment would increase the total number of active satellites currently in orbit by roughly fiftyfold.",
+      "title": "FCC Authorizes SpaceX to Deploy One Million Satellites",
+      "summary": "The Federal Communications Commission has granted authorization for SpaceX to deploy a massive constellation of one million satellites, which would increase the total number of orbiting spacecraft by roughly fifty times.",
       "link": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-1152x648.jpeg"
     }
