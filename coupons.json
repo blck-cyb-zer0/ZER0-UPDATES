@@ -1,213 +1,101 @@
 {
-  "generated_at": "2026-11-29T06:35:25.194705+00:00",
+  "generated_at": "2026-11-29T20:13:30.652677+00:00",
   "coupons": [
     {
       "store": "Amazon",
-      "code": "S07OYAAK",
-      "desc": "1,200-yard golf rangefinder with slope compensation and flag-lock technology.",
-      "discount": "40% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/products/Wo-Sports/Wo-Sports-1-200-Yard-Golf-Rangefinder-with-Slope/530635.html?iref=rss"
-    },
-    {
-      "store": "LoomBasics",
-      "code": "RX14",
-      "desc": "Two men's cozy quarter zip textured waffle polo shirts.",
-      "discount": "$86 off",
-      "expires": 11,
-      "link": "https://www.dealnews.com/Mens-Cozy-Quarter-Zip-Textured-Waffle-Polo-Shirt-for-2-for-14-18-shipping/22443305.html?iref=rss"
-    },
-    {
-      "store": "Procolored",
-      "code": "AFFDEALNEWS",
-      "desc": "K13 Lite DTF garment printer with dual Epson print heads.",
-      "discount": "$500 off",
+      "code": "D0DO3XRF",
+      "desc": "Momcozy 22-oz. Portable Breastmilk Cooler",
+      "discount": "$25 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Procolored-K13-Lite-DTF-Garment-Printer-for-1-499-free-shipping/22443306.html?iref=rss"
+      "link": "https://www.dealnews.com/products/Mom-Cozy/Momcozy-22-oz-Portable-Breastmilk-Cooler/561414.html?iref=rss"
+    },
+    {
+      "store": "Ulta Beauty",
+      "code": "CYBER",
+      "desc": "Take an extra $15 off orders of $75 or more during the Cyber Monday sale.",
+      "discount": "$15 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Ulta-Beauty-Cyber-Monday-Deals-Up-to-30-off-free-shipping-w-35/22447351.html?iref=rss"
+    },
+    {
+      "store": "adidas",
+      "code": "CYBER",
+      "desc": "Extra 40% off nearly everything in the Cyber Monday Sale, stacking with up to 60% off discounts.",
+      "discount": "40% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss"
+    },
+    {
+      "store": "Fanatics",
+      "code": "CYBER60",
+      "desc": "Up to an extra 60% off across the store during the Cyber Monday Sale.",
+      "discount": "60% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22446842.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "B44BW9VO",
-      "desc": "Smart AI translation earbuds supporting 170 languages with meeting transcription.",
-      "discount": "$90 off",
+      "code": "QR56OPPI",
+      "desc": "Compressed Air Leg Massager",
+      "discount": "$52 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Sonqi/Sonqi-Smart-AI-Translation-Earbuds/565397.html?iref=rss"
+      "link": "https://www.dealnews.com/Compressesd-Air-Leg-Massager-for-48-free-shipping/22406420.html?iref=rss"
     },
     {
-      "store": "DNMACBF",
+      "store": "StackSocial",
       "code": "DNMACBF",
-      "desc": "Microsoft Office 2024 for Mac lifetime license with premium habit tracker.",
+      "desc": "Microsoft Office 2024 for Mac lifetime license plus life planner for $13.",
       "discount": "74% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "TSR7F7HR",
-      "desc": "120-LED solar firework garden lights 2-pack.",
-      "discount": "$7 off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/products/Pevoros/Pevoros-120-LED-Solar-Firework-Garden-Lights-2-Pack/564778.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "CYBERFINDS20",
-      "desc": "Extra 20% off eligible items across fashion, electronics, and home goods.",
-      "discount": "20% off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/eBay-Black-Friday-Promo-Code-Extra-20-off-free-shipping/22443211.html?iref=rss"
-    },
-    {
-      "store": "Woot!",
-      "code": "BIGFRIDAY",
-      "desc": "Sennheiser Momentum 4 wireless noise-cancelling headphones.",
-      "discount": "20% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Sennheiser-Momentum-4-Wireless-ANC-Over-Ear-Headphones-for-152-free-shipping-w-Prime/22443984.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "EXTRA50SALE",
-      "desc": "Adidas men's superlite 3.0 no-show socks 6-pack.",
-      "discount": "50% off",
+      "code": "WTL2M5AR",
+      "desc": "Cobectal 3-in-1 H14 True HEPA Air Purifier for large spaces.",
+      "discount": "$30 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/adidas-Mens-Superlite-3-0-No-Show-Socks-6-Pack-for-10-free-shipping/22443947.html?iref=rss"
+      "link": "https://www.dealnews.com/Cobectal-3-in-1-H14-True-HEPA-Air-Purifier-for-up-to-1-650-Square-Feet-for-30-free-shipping-w-Prime/22434148.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "B44BW9VO",
-      "desc": "Smart AI translation earbuds supporting 170 languages.",
-      "discount": "$90 off",
+      "code": "Q8Q6H4RB",
+      "desc": "43\" Floor Standing Outdoor Digital Signage Display",
+      "discount": "30% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Sonqi/Sonqi-Smart-AI-Translation-Earbuds/565397.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/products/Jaszdot/43-Inch-Floor-Standing-Outdoor-Digital-Signage-Display/560115.html?iref=rss"
     },
     {
-      "store": "Amazon",
-      "code": "GX45MEYR",
-      "desc": "Hollyland Lark A2 wireless microphone system.",
+      "store": "JCPenney",
+      "code": "CYBER26",
+      "desc": "Extra 40% off watches during the Cyber Monday sale.",
       "discount": "40% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Hollyland-Lark-A2-Wireless-Microphone-System-for-27-free-shipping-w-Prime/22411970.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/JCPenney-Cyber-Monday-Watch-Deals-Up-to-60-off-extra-40-off-free-shipping-w-25/22447269.html?iref=rss"
     },
     {
-      "store": "Woot!",
-      "code": "BIGFRIDAY",
-      "desc": "Sennheiser Momentum 4 wireless noise-cancelling headphones.",
-      "discount": "20% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Sennheiser-Momentum-4-Wireless-ANC-Over-Ear-Headphones-for-152-free-shipping-w-Prime/22443984.html?iref=rss-c142"
+      "store": "eBay",
+      "code": "VIPNOVTAKE8",
+      "desc": "Open-box Apple MagSafe Battery Pack drops to $17.48.",
+      "discount": "$42 off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/products/Apple/Apple-Mag-Safe-Battery-Pack/502351.html?iref=rss-c142"
     },
     {
       "store": "eBay",
       "code": "CYBERFINDS20",
-      "desc": "Extra 20% off eligible items across fashion, electronics, and home goods.",
+      "desc": "Extra 20% off eligible items across fashion, electronics, home, and more during Cyber Week.",
       "discount": "20% off",
-      "expires": 2,
+      "expires": 1,
       "link": "https://www.dealnews.com/eBay-Black-Friday-Promo-Code-Extra-20-off-free-shipping/22443211.html?iref=rss-c142"
     },
     {
-      "store": "eBay",
-      "code": "VIPNOVTAKE8",
-      "desc": "Bose QuietComfort bluetooth wireless noise cancelling headphones.",
-      "discount": "55% off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/Bose-Quiet-Comfort-Bluetooth-Wireless-Noise-Cancelling-Headphones-for-155-free-shipping/22443824.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "55ODTVDS",
-      "desc": "55-inch 4K UHD ultra bright IP55 weatherproof outdoor Google smart TV.",
-      "discount": "37% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/55-4-K-UHD-Ultra-Bright-IP55-Weatherproof-Outdoor-Google-Smart-TV-for-1-000-free-shipping/22406402.html?iref=rss-c142"
-    },
-    {
-      "store": "eBay",
-      "code": "CYBERFINDS20",
-      "desc": "Extra 20% off eligible items during the early Black Friday sale.",
-      "discount": "20% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/eBay-Early-Black-Friday-Sale-Extra-20-off-free-shipping/22433661.html?iref=rss-c142"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPNOVTAKE8",
-      "desc": "Clearance electronics, home items, and watches with extra savings.",
-      "discount": "8% off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/VIPOutlet-Deals-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22427876.html?iref=rss-c142"
-    },
-    {
-      "store": "Procolored",
-      "code": "AFFDEALNEWS",
-      "desc": "Procolored K13 Lite DTF garment printer.",
-      "discount": "$500 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Procolored-K13-Lite-DTF-Garment-Printer-for-1-499-free-shipping/22443306.html?iref=rss-c39"
-    },
-    {
       "store": "Woot",
-      "code": "BIGFRIDAY",
-      "desc": "Extra 30% off factory-refurbished MSI monitors.",
-      "discount": "30% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/MSI-Black-Friday-Monitor-Sale-at-Woot-for-Deals-from-48-free-shipping-w-Prime/22437008.html?iref=rss-c39"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPNOVTAKE8",
-      "desc": "Corsair M75 Air wireless optical gaming mouse.",
-      "discount": "75% off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/Corsair-M75-Air-Wireless-Optical-Gaming-Mouse-for-25-free-shipping/22443843.html?iref=rss-c39"
-    },
-    {
-      "store": "DNMACBF",
-      "code": "DNMACBF",
-      "desc": "Microsoft Office 2024 for Mac lifetime license with habit tracker.",
-      "discount": "74% off",
+      "code": "WOOTSTREAM",
+      "desc": "Cooler Master MasterHUB Creator Kit with knob and encoder modules for $45.",
+      "discount": "$72 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
-    },
-    {
-      "store": "Procolored",
-      "code": "AFFDEALNEWS",
-      "desc": "Procolored F13X DTF printer for custom apparel and fabric transfers.",
-      "discount": "$600 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Procolored/Procolored-F13-X-DTF-Printer/565361.html?iref=rss-c39"
-    },
-    {
-      "store": "JQ Chess Studio",
-      "code": "DEALNEWS50",
-      "desc": "JQ Chess Studio all-in-one chess software for Windows.",
-      "discount": "$50 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBUNDLE",
-      "desc": "Microsoft Office 2024 Professional Plus, Project 2024, and Visio 2024 bundle.",
-      "discount": "80% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
-    },
-    {
-      "store": "Amazon",
-      "code": "DNGMBD5P",
-      "desc": "GEEKOM A5 Pro Ryzen 5 mini desktop PC.",
-      "discount": "17% off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/GEEKOM-A5-Pro-Ryzen-5-7530-U-Mini-Desktop-PC-for-474-free-shipping/22424609.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Windows 11 Pro and Microsoft Office Professional 2024 software bundle.",
-      "discount": "62% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Cooler-Master-Master-HUB-Creator-Kit-w-Knob-Encoder-Modules-for-45-free-shipping-w-Prime/22446733.html?iref=rss-c39"
     }
   ]
 }
