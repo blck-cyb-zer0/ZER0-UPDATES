@@ -1,60 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:03:41.688420+00:00",
+  "generated_at": "2026-11-30T02:50:34.875483+00:00",
   "matches": [
-    {
-      "competition": "PL",
-      "home": "Everton FC",
-      "away": "Liverpool FC",
-      "status": "FINISHED",
-      "utc_date": "2026-11-29T12:00:00Z",
-      "home_score": 1,
-      "away_score": 1
-    },
-    {
-      "competition": "PL",
-      "home": "Fulham FC",
-      "away": "AFC Bournemouth",
-      "status": "FINISHED",
-      "utc_date": "2026-11-29T14:05:00Z",
-      "home_score": 1,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Newcastle United FC",
-      "status": "FINISHED",
-      "utc_date": "2026-11-29T14:05:00Z",
-      "home_score": 0,
-      "away_score": 1
-    },
-    {
-      "competition": "PL",
-      "home": "Sunderland AFC",
-      "away": "Tottenham Hotspur FC",
-      "status": "FINISHED",
-      "utc_date": "2026-11-29T14:05:00Z",
-      "home_score": 0,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Crystal Palace FC",
-      "away": "Hull City AFC",
-      "status": "FINISHED",
-      "utc_date": "2026-11-29T14:05:00Z",
-      "home_score": 2,
-      "away_score": 3
-    },
-    {
-      "competition": "PL",
-      "home": "Arsenal FC",
-      "away": "Manchester City FC",
-      "status": "FINISHED",
-      "utc_date": "2026-11-29T16:30:00Z",
-      "home_score": 2,
-      "away_score": 2
-    },
     {
       "competition": "PL",
       "home": "Coventry City FC",
@@ -133,6 +79,15 @@
       "away": "Brighton & Hove Albion FC",
       "status": "TIMED",
       "utc_date": "2026-12-02T20:15:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Tottenham Hotspur FC",
+      "away": "Fulham FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-03T20:00:00Z",
       "home_score": null,
       "away_score": null
     }
