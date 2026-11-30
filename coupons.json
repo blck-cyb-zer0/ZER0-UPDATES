@@ -1,100 +1,108 @@
 {
-  "generated_at": "2026-11-29T20:13:30.652677+00:00",
+  "generated_at": "2026-11-30T07:16:29.446790+00:00",
   "coupons": [
     {
-      "store": "Amazon",
-      "code": "D0DO3XRF",
-      "desc": "Momcozy 22-oz. Portable Breastmilk Cooler",
-      "discount": "$25 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Mom-Cozy/Momcozy-22-oz-Portable-Breastmilk-Cooler/561414.html?iref=rss"
+      "store": "Reebok",
+      "code": "BMSM",
+      "desc": "Take up to $30 off orders of $150 or more via promo code.",
+      "discount": "Up to $30 off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Reebok-Cyber-Monday-Cyber-Scores-Sale-Up-to-70-off-free-shipping-w-75/22448451.html?iref=rss"
     },
     {
-      "store": "Ulta Beauty",
-      "code": "CYBER",
-      "desc": "Take an extra $15 off orders of $75 or more during the Cyber Monday sale.",
-      "discount": "$15 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ulta-Beauty-Cyber-Monday-Deals-Up-to-30-off-free-shipping-w-35/22447351.html?iref=rss"
+      "store": "Gap Factory",
+      "code": "GFCYBER",
+      "desc": "Get an extra 10% off and free shipping via promo code.",
+      "discount": "Extra 10% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Gap-Factory-Cyber-Monday-Sale-60-off-extra-10-off-extra-65-off-clearance-free-shipping/22448144.html?iref=rss"
     },
     {
-      "store": "adidas",
-      "code": "CYBER",
-      "desc": "Extra 40% off nearly everything in the Cyber Monday Sale, stacking with up to 60% off discounts.",
-      "discount": "40% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss"
+      "store": "Lands' End",
+      "code": "EVERGREEN",
+      "desc": "Get 55% off sitewide and an extra 70% off via promo code.",
+      "discount": "55% off + extra 70% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Lands-End-Cyber-Monday-Sale-55-off-extra-70-off-free-shipping-w-99/22447845.html?iref=rss"
     },
     {
       "store": "Fanatics",
       "code": "CYBER60",
-      "desc": "Up to an extra 60% off across the store during the Cyber Monday Sale.",
-      "discount": "60% off",
+      "desc": "Take up to an extra 60% off across the store using the promo code.",
+      "discount": "Up to 60% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22446842.html?iref=rss"
     },
     {
-      "store": "Amazon",
-      "code": "QR56OPPI",
-      "desc": "Compressed Air Leg Massager",
-      "discount": "$52 off",
+      "store": "World Market",
+      "code": "MONDAY20",
+      "desc": "Save 20% off regular-priced items via promo code.",
+      "discount": "20% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Compressesd-Air-Leg-Massager-for-48-free-shipping/22406420.html?iref=rss"
+      "link": "https://www.dealnews.com/World-Market-Cyber-Monday-Sale-20-to-50-off-free-shipping-w-59/22447811.html?iref=rss"
     },
     {
-      "store": "StackSocial",
-      "code": "DNMACBF",
-      "desc": "Microsoft Office 2024 for Mac lifetime license plus life planner for $13.",
-      "discount": "74% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss"
+      "store": "Herman Miller",
+      "code": "SAVE5",
+      "desc": "Take an extra 5% off via promo code during the Cyber Monday sale.",
+      "discount": "Extra 5% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Herman-Miller-Cyber-Monday-Sale-25-to-30-off-extra-5-off-free-shipping/22447810.html?iref=rss"
     },
     {
-      "store": "Amazon",
-      "code": "WTL2M5AR",
-      "desc": "Cobectal 3-in-1 H14 True HEPA Air Purifier for large spaces.",
-      "discount": "$30 off",
+      "store": "HP",
+      "code": "GRAVY25",
+      "desc": "Take an extra $25 off PCs of $650 or more via promo code.",
+      "discount": "$25 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Cobectal-3-in-1-H14-True-HEPA-Air-Purifier-for-up-to-1-650-Square-Feet-for-30-free-shipping-w-Prime/22434148.html?iref=rss"
+      "link": "https://www.dealnews.com/HP-Cyber-Monday-Sale-Up-to-73-off-free-shipping/22447776.html?iref=rss"
     },
     {
-      "store": "Amazon",
-      "code": "Q8Q6H4RB",
-      "desc": "43\" Floor Standing Outdoor Digital Signage Display",
-      "discount": "30% off",
+      "store": "Free Country",
+      "code": "CYBER",
+      "desc": "Get 60% off sale items via code during the Cyber Monday Sale.",
+      "discount": "60% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/43-Inch-Floor-Standing-Outdoor-Digital-Signage-Display/560115.html?iref=rss"
-    },
-    {
-      "store": "JCPenney",
-      "code": "CYBER26",
-      "desc": "Extra 40% off watches during the Cyber Monday sale.",
-      "discount": "40% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/JCPenney-Cyber-Monday-Watch-Deals-Up-to-60-off-extra-40-off-free-shipping-w-25/22447269.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPNOVTAKE8",
-      "desc": "Open-box Apple MagSafe Battery Pack drops to $17.48.",
-      "discount": "$42 off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/products/Apple/Apple-Mag-Safe-Battery-Pack/502351.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Free-Country-Cyber-Monday-Sale-60-off-free-shipping/22431123.html?iref=rss"
     },
     {
       "store": "eBay",
       "code": "CYBERFINDS20",
-      "desc": "Extra 20% off eligible items across fashion, electronics, home, and more during Cyber Week.",
+      "desc": "Promo code takes 20% off eligible items across fashion, electronics, and more.",
       "discount": "20% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/eBay-Black-Friday-Promo-Code-Extra-20-off-free-shipping/22443211.html?iref=rss-c142"
+      "expires": 5,
+      "link": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss"
+    },
+    {
+      "store": "eBay",
+      "code": "CYBERFINDS20",
+      "desc": "Promo code takes 20% off eligible items across fashion, electronics, and more.",
+      "discount": "20% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "HFAJUPNN",
+      "desc": "Apply coupon code for a savings of $10 on AI smart glasses.",
+      "discount": "$10 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Get-D-AI-Smart-Glasses-for-20-free-shipping-w-Prime/22408872.html?iref=rss-c142"
+    },
+    {
+      "store": "HP",
+      "code": "GRAVY25",
+      "desc": "Take an extra $25 off PCs of $650 or more via promo code.",
+      "discount": "$25 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/HP-Cyber-Monday-Sale-Up-to-73-off-free-shipping/22447776.html?iref=rss-c39"
     },
     {
       "store": "Woot",
       "code": "WOOTSTREAM",
-      "desc": "Cooler Master MasterHUB Creator Kit with knob and encoder modules for $45.",
-      "discount": "$72 off",
-      "expires": 5,
+      "desc": "Apply promo code to get the Cooler Master MasterHUB Creator Kit for $45.",
+      "discount": "Special price",
+      "expires": 4,
       "link": "https://www.dealnews.com/Cooler-Master-Master-HUB-Creator-Kit-w-Knob-Encoder-Modules-for-45-free-shipping-w-Prime/22446733.html?iref=rss-c39"
     }
   ]
