@@ -1,68 +1,124 @@
 {
-  "generated_at": "2026-11-30T07:16:10.361260+00:00",
+  "generated_at": "2026-12-01T01:31:44.117705+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "Astrobase Aims for 2029 Orbital Launch With $75M Funding",
-      "summary": "Bengaluru-based startup Astrobase has raised $75 million to develop reusable rockets featuring engines that utilize the same combustion cycle as SpaceX's Raptor. The company is currently targeting its inaugural orbital launch for the year 2029.",
-      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Business",
-      "title": "Trump-Backed WLFI Crypto Token Plummets Over 90Percent",
-      "summary": "The political figures and Donald Trump-backed WLFI cryptocurrency token has suffered a significant market downturn, falling by more than 90 percent from its all-time high valuation amid ongoing volatility in the digital asset sector.",
-      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/trump-2267050833.jpg?resize=1200,800"
+      "title": "Allstate Tech Outage Enters Second Week Without Public Explanation",
+      "summary": "Allstate continues to experience a major technology outage entering its second week, leaving systems partially offline and employees searching for unofficial support on Reddit since the insurer has not publicly explained the cause.",
+      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640"
     },
     {
       "cat": "Tech",
-      "title": "Indian Software Startup Rocket Shuts Down After Funding Fails",
-      "summary": "Rocket, an Indian competitor to platforms like Lovable and Replit, is shutting down its operations. Backed by prominent venture firms, the startup was left with limited runway after investors unexpectedly canceled a planned funding round.",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+      "title": "OpenAI Supports AI Limits Without Detailing Enforcement",
+      "summary": "Shortly after Anthropic proposed specific laws to regulate artificial intelligence development, OpenAI leaders called for similar limits on superintelligence but omitted any details regarding government roles or formal enforcement mechanisms.",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024"
     },
     {
       "cat": "Business",
-      "title": "Nvidia CEO Jensen Huang Scheduled to Testify Before Congress",
-      "summary": "Nvidia CEO Jensen Huang and other company executives are scheduled to face questioning from multiple congressional committees this week. The sessions will include both open testimony and closed-door meetings with select House members.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "RuneScape Suffers Security Breach Exposing Player Data",
-      "summary": "Developer Jagex confirmed a security breach affecting RuneScape and Old School RuneScape after unauthorized access was detected. The incident exposed millions of player email addresses and potentially hashed passwords, prompting urgent calls for password resets.",
-      "link": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Business",
-      "title": "Intel Faced Pressure to Surrender Stake for Government Grants",
-      "summary": "Chipmaker Intel faced difficult choices regarding government funding, reportedly under pressure to surrender a 10 percent equity stake in order to unlock billions of dollars in previously promised federal grants and financial support.",
-      "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/08/intel-card-1536x864-1-1152x648.jpg"
+      "title": "Nvidia Considers Board Changes After CEO Scandal",
+      "summary": "Chipmaker Nvidia is reportedly weighing major changes to its board of directors following a recent scandal involving its CEO and an individual accused of being a Chinese spy.",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2219673294.jpg?resize=1200,750"
     },
     {
       "cat": "Science",
-      "title": "Draining Peatlands Contributes Significantly to Global Warming",
-      "summary": "A detailed historical estimate tracking land use back to 1800 has revealed that the draining of global peatlands is responsible for a measurable percentage of total global warming by releasing trapped carbon into the atmosphere.",
-      "link": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1296653735-1152x648.jpg"
+      "title": "OpenAI Model Identifies Author of 1808 Sketchbook",
+      "summary": "OpenAI's latest artificial intelligence model successfully solved a historical mystery by identifying the obscure French nobleman responsible for creating an anonymous sketchbook from 1808, highlighting future capabilities.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+    },
+    {
+      "cat": "Business",
+      "title": "Automattic Cuts Over 30 Jobs in New Layoff Round",
+      "summary": "WordPress parent company Automattic has laid off more than 30 employees in November following an earlier reduction in October, according to industry sources.",
+      "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/wordpress-automattic-v2.jpg?resize=1200,800"
+    },
+    {
+      "cat": "World",
+      "title": "UK Minister Says Pensions Department Hack Was AI-Enabled",
+      "summary": "British officials confirmed that a recent cyberattack targeting the country's welfare and pensions department was a serious incident facilitated by artificial intelligence tools, according to statements made to lawmakers.",
+      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762"
     },
     {
       "cat": "Science",
-      "title": "European Spacecraft Reveals Chaotic Aftermath of DART Mission",
-      "summary": "Observations from a European spacecraft have shown that NASA's DART asteroid deflection experiment created a massive and chaotic debris field. Scientists noted that while the impact was successful, the exact nature of the resulting mess was previously unknown.",
-      "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/hera_arrival1-1020x648.jpg"
+      "title": "Google and Molecule.one Use AI for Chemistry Breakthrough",
+      "summary": "Google and Molecule.one utilized artificial intelligence to discover a commercially viable chemical reaction, demonstrating how automated laboratories could eventually transform drug discovery and materials science.",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "Search Alternative Kagi Launches Privacy-Focused Email Rival",
-      "summary": "Kagi, known as an alternative search engine, has launched a new email service. The product pitches a distinct combination of strict privacy promises and integrated artificial intelligence features to compete with established providers.",
-      "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kagi-mail-announcement-1152x648.jpg"
+      "title": "Google Reverses Controversial Training Policy After Pushback",
+      "summary": "Google has backtracked on its controversial artificial intelligence training policies following intense criticism from consumer advocates and an outside legal investigation into how user data was handled.",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+    },
+    {
+      "cat": "Business",
+      "title": "Nvidia Adds Tracking and Hires to Combat Chip Smuggling",
+      "summary": "Nvidia announced new tracking requirements and specialized hires in an effort to work alongside government officials to prevent the illegal smuggling and diversion of its advanced microchips.",
+      "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "Anthropic Delays AI Training as Leadership Calls for Regulation",
+      "summary": "Anthropic has delayed the pretraining phase of its next artificial intelligence model by several weeks, coinciding with leadership calls for new laws to slow down rapid advancements in frontier technology.",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675"
+    },
+    {
+      "cat": "Tech",
+      "title": "Anthropic Confirms AI Has Not Broken Encryption Standards",
+      "summary": "Following a cryptic social media post from a company engineer regarding cryptography, Anthropic assured the public that current artificial intelligence capabilities have not broken existing digital encryption standards.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "College Board Reports Student Data Breach Involving AI Tools",
+      "summary": "The College Board disclosed a data breach that exposed names and email addresses of students and educators, noting that the attacker may have leveraged sophisticated artificial intelligence tools to access internal systems.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Business",
+      "title": "China's New Export Restrictions Threaten US Robotics Access",
+      "summary": "New export regulations implemented by China could potentially block American companies, including major firms like Tesla, from accessing crucial components within the global robotics supply chain.",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Amazon Introduces New AI Agents for Productivity Software",
+      "summary": "Amazon is launching a new suite of artificial intelligence agents capable of making direct edits and leaving comments across documents, spreadsheets, and presentations to enhance workplace productivity.",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "FCC Chair Vows Continued Pressure on Broadcast Networks",
+      "summary": "Despite recent court victories by television networks, the FCC leadership signaled an intention to continue pursuing regulatory enforcement actions against broadcasters across numerous fronts.",
+      "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-1152x648-1766003281.jpg"
+    },
+    {
+      "cat": "Business",
+      "title": "Lawmakers Press Nvidia for Transcript Before CEO Hearing",
+      "summary": "Nvidia CEO Jensen Huang faces mounting pressure from lawmakers demanding specific transcripts and answers regarding company sales before appearing before a congressional committee.",
+      "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Anthropic Imposes Safety Delay Over Self-Improvement Risks",
+      "summary": "Anthropic introduced a new waiting period designed to act as a safety speed limit, addressing growing concerns surrounding advanced artificial intelligence self-improvement capabilities.",
+      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg"
     }
   ]
 }

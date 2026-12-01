@@ -1,109 +1,69 @@
 {
-  "generated_at": "2026-11-30T07:16:29.446790+00:00",
+  "generated_at": "2026-12-01T01:31:50.795508+00:00",
   "coupons": [
     {
-      "store": "Reebok",
-      "code": "BMSM",
-      "desc": "Take up to $30 off orders of $150 or more via promo code.",
-      "discount": "Up to $30 off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Reebok-Cyber-Monday-Cyber-Scores-Sale-Up-to-70-off-free-shipping-w-75/22448451.html?iref=rss"
+      "store": "Under Armour",
+      "code": "CYBER",
+      "desc": "Take 30% to 50% off sitewide plus an extra 20% off with code.",
+      "discount": "30% to 50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Under-Armour-Cyber-Monday-Sale-30-to-50-off-sitewide-extra-20-off-free-shipping/22450038.html?iref=rss"
     },
     {
-      "store": "Gap Factory",
-      "code": "GFCYBER",
-      "desc": "Get an extra 10% off and free shipping via promo code.",
-      "discount": "Extra 10% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Gap-Factory-Cyber-Monday-Sale-60-off-extra-10-off-extra-65-off-clearance-free-shipping/22448144.html?iref=rss"
-    },
-    {
-      "store": "Lands' End",
-      "code": "EVERGREEN",
-      "desc": "Get 55% off sitewide and an extra 70% off via promo code.",
-      "discount": "55% off + extra 70% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Lands-End-Cyber-Monday-Sale-55-off-extra-70-off-free-shipping-w-99/22447845.html?iref=rss"
+      "store": "Peruvian Dream",
+      "code": "BKFRDBOGO",
+      "desc": "Book two travellers and the second travels free on an 8-day guided tour.",
+      "discount": "Buy one, get one free",
+      "expires": 5,
+      "link": "https://www.dealnews.com/8-Day-Peruvian-Dream-Guided-Tour-of-Peru-w-Machu-Picchu-Amazon-for-2-500-shipping-not-applicable/22431146.html?iref=rss"
     },
     {
       "store": "Fanatics",
       "code": "CYBER60",
-      "desc": "Take up to an extra 60% off across the store using the promo code.",
+      "desc": "Take up to 60% off across the store with promo code.",
       "discount": "Up to 60% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22446842.html?iref=rss"
-    },
-    {
-      "store": "World Market",
-      "code": "MONDAY20",
-      "desc": "Save 20% off regular-priced items via promo code.",
-      "discount": "20% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/World-Market-Cyber-Monday-Sale-20-to-50-off-free-shipping-w-59/22447811.html?iref=rss"
-    },
-    {
-      "store": "Herman Miller",
-      "code": "SAVE5",
-      "desc": "Take an extra 5% off via promo code during the Cyber Monday sale.",
-      "discount": "Extra 5% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Herman-Miller-Cyber-Monday-Sale-25-to-30-off-extra-5-off-free-shipping/22447810.html?iref=rss"
-    },
-    {
-      "store": "HP",
-      "code": "GRAVY25",
-      "desc": "Take an extra $25 off PCs of $650 or more via promo code.",
-      "discount": "$25 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/HP-Cyber-Monday-Sale-Up-to-73-off-free-shipping/22447776.html?iref=rss"
-    },
-    {
-      "store": "Free Country",
-      "code": "CYBER",
-      "desc": "Get 60% off sale items via code during the Cyber Monday Sale.",
-      "discount": "60% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Free-Country-Cyber-Monday-Sale-60-off-free-shipping/22431123.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "CYBERFINDS20",
-      "desc": "Promo code takes 20% off eligible items across fashion, electronics, and more.",
-      "discount": "20% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "CYBERFINDS20",
-      "desc": "Promo code takes 20% off eligible items across fashion, electronics, and more.",
-      "discount": "20% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446848.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Fanatics-Cyber-Monday-Sale-Up-to-an-extra-60-off/22449406.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "HFAJUPNN",
-      "desc": "Apply coupon code for a savings of $10 on AI smart glasses.",
-      "discount": "$10 off",
+      "code": "C3RUW0LF",
+      "desc": "Save $6.11 on an Iroo Portable Mini Karaoke Machine with coupon code.",
+      "discount": "$6.11 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Get-D-AI-Smart-Glasses-for-20-free-shipping-w-Prime/22408872.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Iroo-Portable-Mini-Karaoke-Machine-with-2-Wireless-Microphones-for-16-free-shipping-w-Prime/22428201.html?iref=rss-c142"
     },
     {
-      "store": "HP",
-      "code": "GRAVY25",
-      "desc": "Take an extra $25 off PCs of $650 or more via promo code.",
-      "discount": "$25 off",
+      "store": "eBay",
+      "code": "CYBERFINDS20",
+      "desc": "Take an extra 20% off eligible items across fashion, electronics, and home goods.",
+      "discount": "20% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/HP-Cyber-Monday-Sale-Up-to-73-off-free-shipping/22447776.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22449413.html?iref=rss-c142"
     },
     {
-      "store": "Woot",
-      "code": "WOOTSTREAM",
-      "desc": "Apply promo code to get the Cooler Master MasterHUB Creator Kit for $45.",
+      "store": "Digitalkeysbox",
+      "code": "DNBUNDLE",
+      "desc": "Get a three-product Microsoft software bundle for $16.99 with promo code.",
       "discount": "Special price",
-      "expires": 4,
-      "link": "https://www.dealnews.com/Cooler-Master-Master-HUB-Creator-Kit-w-Knob-Encoder-Modules-for-45-free-shipping-w-Prime/22446733.html?iref=rss-c39"
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+    },
+    {
+      "store": "Dell Refurbished Store",
+      "code": "CYBER5440",
+      "desc": "Take an extra 54% off select Dell Latitude 5440 laptops with coupon.",
+      "discount": "54% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Refurb-Dell-Latitude-5440-Laptops-Extra-54-off-free-shipping/22450262.html?iref=rss-c39"
+    },
+    {
+      "store": "StackSocial",
+      "code": "FASTDEAL",
+      "desc": "Get a FastestVPN PRO lifetime subscription for 15 devices for $22.97.",
+      "discount": "Special price",
+      "expires": 6,
+      "link": "https://www.dealnews.com/Fastest-VPN-PRO-Lifetime-Subscription-for-15-Devices-for-23/22424914.html?iref=rss-c39"
     }
   ]
 }
