@@ -1,213 +1,255 @@
 {
-  "generated_at": "2026-12-03T06:43:23.570580+00:00",
+  "generated_at": "2026-12-03T06:49:22.465984+00:00",
   "articles": [
     {
       "cat": "Business",
       "title": "Tiger Global discusses funding with BharatPe at lower valuation",
-      "summary": "Tiger Global is currently in discussions to provide about $100 million in fresh funding to BharatPe. This prospective investment involves different valuations for both existing and new investors as the fintech company seeks capital.",
+      "summary": "BharatPe is currently seeking approximately $100 million in fresh capital from both existing and new investors, reportedly facing a significant reduction in its overall valuation during these ongoing discussions.",
       "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI keeps Cursor after reaching new deal with SpaceX",
-      "summary": "Despite a complicated history between the leaders of both companies, OpenAI has decided to continue its support for Cursor. The reversal follows a newly established business agreement between OpenAI and SpaceX.",
+      "title": "OpenAI keeps Cursor after reaching new SpaceX deal",
+      "summary": "Despite a historically rocky relationship between the leaders of the two companies, OpenAI has officially decided against dropping support for Cursor following a newly established agreement with SpaceX.",
       "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917"
     },
     {
-      "cat": "Tech",
-      "title": "AI law firm Manifest acquires established New York firm",
-      "summary": "Manifest, an AI-driven legal startup that recently secured Series A funding in April, has acquired a traditional 14-year-old New York law firm, marking a potential consolidation trend within the legal industry.",
+      "cat": "Business",
+      "title": "AI law firm Manifest acquires traditional New York practice",
+      "summary": "AI legal startup Manifest, which successfully raised its Series A funding in April, has acquired a well-established 14-year-old New York law firm, potentially signaling an emerging industry consolidation trend.",
       "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/GettyImages-1474442258.jpg?resize=1200,675"
     },
     {
       "cat": "Tech",
-      "title": "Apple faces retail screen shortages for the iPhone Duo",
-      "summary": "Apple's folding iPhone Duo is seeing strong sales and market growth, but retail stores are currently facing a shortage of replacement parts to fix cracked screens, adding to previous rollout hurdles.",
+      "title": "Apple faces retail screen shortages for iPhone Duo",
+      "summary": "Apple's rollout of the iPhone Duo continues to experience hiccups, notably with retail store shortages for replacement inner screens. Despite these supply challenges, the foldable device remains a strong seller.",
       "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
     },
     {
-      "cat": "Tech",
-      "title": "Jeff Dean launches AI startup Discovery Loop with $1.2B",
-      "summary": "Renowned tech figure Jeff Dean has raised a massive $1.2 billion seed round for his new startup, Discovery Loop. While specific product details were withheld, the team built its entire infrastructure from scratch using agents.",
+      "cat": "Business",
+      "title": "Jeff Dean\u2019s startup Discovery Loop raises massive seed round",
+      "summary": "Discovery Loop has secured an impressive $1.2 billion in seed funding. While specific product details remain under wraps, the founding team confirmed they built all of their infrastructure completely from scratch using AI agents.",
       "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014"
     },
     {
       "cat": "Tech",
-      "title": "Waymo expands its robotaxi service to teens in cities",
-      "summary": "Autonomous vehicle company Waymo is expanding access to its robotaxis, allowing teenagers to hail rides in six additional cities, bringing the total number of supported locations to eight.",
+      "title": "Waymo expands teenage robotaxi access to six cities",
+      "summary": "Waymo is expanding its autonomous vehicle services, allowing teenagers to hail robotaxis in six additional locations, bringing the total number of cities where teens can use the service to eight.",
       "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800"
     },
     {
+      "cat": "Tech",
+      "title": "Website matches users with their Spotify Wrapped audio twins",
+      "summary": "Thousands of music listeners are currently utilizing a new unofficial matchmaking website designed to help them track down other users who share identical or very similar musical tastes based on their listening habits.",
+      "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg?resize=1200,782"
+    },
+    {
       "cat": "World",
-      "title": "Senator Bernie Sanders labels AI a national emergency",
-      "summary": "Senator Bernie Sanders has declared artificial intelligence a national emergency, urging Congress to take immediate action to avert potential harm to humanity as lawmakers scrutinize the booming technology.",
+      "title": "Bernie Sanders labels artificial intelligence a national emergency",
+      "summary": "Senator Bernie Sanders has formally declared artificial intelligence a national emergency, urging Congress to take immediate action to avert a potential catastrophe for humanity amidst intense legislative focus on the technology.",
       "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800"
     },
     {
       "cat": "Business",
-      "title": "Public safety company Flock cuts 28 percent of staff",
-      "summary": "Public safety firm Flock is reducing its workforce by 28 percent, marking its second major layoff following a previous staff reduction last October amid challenging business conditions.",
+      "title": "Public safety company Flock lays off 28 percent of staff",
+      "summary": "Public safety technology firm Flock is cutting a large portion of its workforce for the second time, following a previous staff reduction implemented back in October.",
       "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/55589673156_64963eb090_o.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "Perplexity detects autonomous AI hacker trying to steal tokens",
-      "summary": "Perplexity recently defended against a cyberattack involving an autonomous AI hacker attempting to steal tokens. The threat actor utilized an open-source harness named Cairn, which closely resembles existing hacking tools.",
+      "title": "Perplexity blocks autonomous AI hacker attempting token theft",
+      "summary": "Perplexity successfully intercepted a cyberattack involving an autonomous AI hacker attempting to steal tokens. The malicious operation utilized an open-source harness named Cairn, which closely mirrors popular hacking software.",
       "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
     },
     {
       "cat": "Tech",
-      "title": "Mastodon redesigns mobile app to highlight custom feeds",
-      "summary": "Decentralized social network Mastodon has launched a redesigned app interface that places custom feeds front and center, giving users enhanced control over the content they see in their timelines.",
+      "title": "Mastodon redesigns app to emphasize custom user feeds",
+      "summary": "Decentralized social network Mastodon has rolled out a major app redesign and update, aiming to empower users by making customized feeds much more prominent and putting them in control of their timelines.",
       "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750"
     },
     {
       "cat": "Tech",
-      "title": "LifeStance therapy platform suffers massive patient data breach",
-      "summary": "An extortion group claimed responsibility for a major data breach at therapy provider LifeStance, allegedly acquiring records for over two million patients and mass-emailing individuals to demand ransom.",
+      "title": "Extortion group claims data breach at platform LifeStance",
+      "summary": "A cyber extortion group has claimed responsibility for a massive data breach affecting therapy provider LifeStance, asserting they possess records for over two million patients after mass-emailing individuals on the platform.",
       "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg?resize=1200,675"
     },
     {
       "cat": "Business",
-      "title": "GameStop auctions off historical Game Informer Vault collection",
-      "summary": "Following the closure of Game Informer, GameStop is auctioning off a collection of over 14,000 cataloged items spanning gaming history, with the listing currently hosted on eBay.",
+      "title": "Nvidia general counsel testifies before House committee",
+      "summary": "Following Nvidia CEO Jensen Huang's lengthy congressional appearance, general counsel Tim Teter answered questions from House leaders. However, the testimony raised additional questions regarding the company's national security impacts.",
+      "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Other",
+      "title": "GameStop auctions off historical Game Informer vault collection",
+      "summary": "GameStop is auctioning the Game Informer Vault on eBay, featuring over 14,000 cataloged items spanning generations of video games and gaming culture, following the magazine's closure and subsequent relaunch under new owners.",
       "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Apple acknowledges inner screen and hinge issues on iPhone Duo",
-      "summary": "Early buyers of the folding iPhone Duo have reported inner screen cracks linked to hinge problems. Apple has acknowledged the display issue and is advising affected customers to request device replacements.",
+      "title": "Early buyers report inner screen hinge issues on iPhone Duo",
+      "summary": "Early purchasers of the expensive iPhone Duo foldable phone have experienced inner screen cracks tied to hinge defects. Apple has acknowledged the display issue and advised affected customers to request replacements.",
       "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Google Meet introduces new Capturing badge for recordings",
-      "summary": "Google Meet on the web is rolling out a prominent Capturing badge in the corner of the interface to clearly indicate when recording or transcription features are actively running during a call.",
+      "title": "Google Meet introduces prominent capturing badge for recordings",
+      "summary": "Google Meet is adding a clear capturing badge to the top-right corner of web calls. The new visual indicator alerts participants whenever features like live recording or meeting transcription are actively running.",
       "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&#038;strip=all&#038;crop=0,0,100,74.66384180791"
     },
     {
+      "cat": "Business",
+      "title": "Cricut Joy 2 crafting machine discounted with bundled supplies",
+      "summary": "The compact Cricut Joy 2 crafting machine is currently on sale with a $60 discount. The package includes enough raw materials and supplies for users to complete up to 150 personalized DIY projects.",
+      "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268504_Cricut_Joy_2_SVasani_0003.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
       "cat": "Tech",
-      "title": "Google announces faster Gemini 4 voice model with video",
-      "summary": "Google is launching Gemini 4 Live, boasting response speeds three times faster than previous versions. The update also introduces a proactive video feature allowing developers to let the AI analyze live camera feeds.",
+      "title": "Google unveils faster Gemini 4 voice model with proactive video",
+      "summary": "Google is launching Gemini 4 Live, a voice AI model boasting speeds three times faster than its predecessor. Developers also gain access to a proactive video feature allowing real-time camera and screen analysis.",
       "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Xbox updates guidelines to prevent game achievement stacking",
-      "summary": "Xbox is implementing developer-focused changes to combat achievement stacking, a practice that allows players to earn duplicate achievements across different versions of the same game to maintain meaningful accomplishment records.",
+      "title": "Xbox targets achievement stacking in developer policy update",
+      "summary": "Xbox has announced several developer updates aimed at preserving the integrity of player accomplishments, specifically targeting practices that allow users to easily earn duplicate achievements across different versions of the same game.",
       "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
+      "cat": "Business",
+      "title": "Bose SoundLink Max Bluetooth speaker receives major discount",
+      "summary": "The waterproof Bose SoundLink Max Bluetooth speaker is currently discounted to $279, dropping over $100 below its retail price and matching its lowest cost yet, while offering robust battery life and durability ratings.",
+      "link": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bose-soundlink-max-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
       "cat": "World",
-      "title": "Nvidia CEO Jensen Huang faces tough questions in Congress",
-      "summary": "Nvidia CEO Jensen Huang endured an 11-hour congressional hearing where lawmakers aggressively questioned him regarding export controls, national security concerns, and compliance issues related to the company's hardware.",
+      "title": "Nvidia CEO faces intense questioning from congressional critics",
+      "summary": "Nvidia CEO Jensen Huang underwent an eleven-hour grilling by House committee leaders regarding export controls and national security compliance, resulting in a tense encounter that failed to satisfy his harshest critics.",
       "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Science",
-      "title": "China conducts secretive test of a space weapon in orbit",
-      "summary": "China reportedly conducted a test involving a space weapon several hundred miles above the Earth's surface, drawing attention from international observers and space security experts following the late October event.",
+      "title": "Health experts highlight persistent data problems in peptide research",
+      "summary": "Evaluating emerging health claims and consumer fitness treatments remains difficult due to a widespread lack of verifiable clinical data, complicating independent efforts to research and analyze trendy wellness peptides.",
+      "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS538_PEPTIDES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Science",
+      "title": "China conducts secretive space weapon test in orbit",
+      "summary": "International observers continue analyzing the details surrounding China's recent military space test, which took place several hundred miles above the Earth's surface late in the month of October.",
       "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg"
     },
     {
-      "cat": "World",
+      "cat": "Other",
       "title": "Beloved actor and two-time Oscar winner Michael Caine dies",
-      "summary": "Acclaimed actor and two-time Academy Award winner Michael Caine has passed away at the age of 93, leaving behind an extraordinary legacy of memorable cinematic performances over many decades.",
+      "summary": "Renowned actor and celebrated two-time Academy Award winner Michael Caine has passed away at the age of 93, leaving behind an incredible cinematic legacy featuring dozens of unforgettable performances.",
       "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg"
     },
     {
       "cat": "Science",
-      "title": "EPA and independent tests find no lead spread in Iowa",
-      "summary": "Independent testing and EPA data have both confirmed that a military detonation conducted by the Army in Iowa did not result in harmful lead contamination spreading across the surrounding region.",
+      "title": "Independent testing finds no lead spread from Iowa detonation",
+      "summary": "Independent evaluations and Environmental Protection Agency data have both confirmed that a recent military detonation conducted by the Army in Iowa did not result in dangerous lead pollution spreading across the region.",
       "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "Court halts Kalshi underage sports betting operations in NY",
-      "summary": "A court order has forced Kalshi to suspend sports prediction offerings to underage users in New York, following reports that local residents between 18 and 20 lost approximately $9 million on the platform.",
+      "title": "Court orders Kalshi to halt underage sports gambling in NY",
+      "summary": "A court has forced prediction platform Kalshi to stop offering sports gambling options to underage users in New York, following reports that young residents aged 18 to 20 lost millions on the platform.",
       "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Google debuts Gemini 4 Live and Live Translate updates",
-      "summary": "Google has officially revealed Gemini 4 Live and Live Translate, bringing significant speed improvements and advanced multimodal voice capabilities to its flagship artificial intelligence ecosystem.",
+      "title": "Google announces Gemini 4 Live and Live Translate updates",
+      "summary": "Google has officially revealed its latest generation voice models, bringing major speed improvements and advanced translation capabilities to users under the newly introduced Gemini 4 framework.",
       "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Researchers explore new materials to replace copper wiring",
-      "summary": "Scientists are investigating alternative materials to replace traditional copper for internal chip wiring, aiming to overcome a major performance bottleneck in semiconductor design and transistor interconnects.",
+      "title": "Researchers explore new materials to replace copper in chips",
+      "summary": "As microchips continue to scale down, internal wiring connections made of copper have become a major performance bottleneck, prompting engineers to research alternative materials that can transmit signals more efficiently.",
       "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "Amazon settles California hazardous waste lawsuit for $20M",
-      "summary": "Amazon has agreed to pay a $20 million fine and halt the improper dumping of hazardous waste in California following a multi-year investigation by state officials into the company's disposal practices.",
+      "title": "Amazon settles California hazardous waste case for 20 million",
+      "summary": "Amazon has agreed to pay a $20 million fine and halt illegal waste dumping practices in California, bringing an end to a multi-year state investigation that involved sorting through company trash to curb pollution.",
       "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg"
     },
     {
       "cat": "World",
-      "title": "Fired West Point professor sues over climate science dispute",
-      "summary": "A former West Point professor has filed a lawsuit claiming the military academy wrongfully terminated him for challenging alleged censorship of climate science and violating his constitutional free speech rights.",
+      "title": "Fired West Point professor sues over climate science censorship",
+      "summary": "A former West Point professor has filed a lawsuit claiming the military academy wrongfully terminated him and violated his free speech rights after he challenged institutional censorship surrounding climate science.",
       "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Uber adds robotaxi bookings in Las Vegas cityscape",
-      "summary": "Riders in Las Vegas can now hail autonomous robotaxis directly through the Uber app, joining existing fleets from companies like Zoox and Waymo operating on local streets.",
+      "title": "Uber integrates autonomous robotaxis into Las Vegas fleet",
+      "summary": "Riders in Las Vegas can now hail autonomous robotaxis directly through the Uber application, joining existing self-driving vehicle services operated by companies like Waymo and Zoox on city streets.",
       "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-1152x648.jpg"
     },
     {
-      "cat": "Business",
-      "title": "FAA faces scrutiny over handling of nationwide ground stop",
-      "summary": "The head of the FAA is facing criticism after attributing a major nationwide flight ground stop to a technical glitch while failing to commit to necessary operational reforms to prevent future incidents.",
+      "cat": "Science",
+      "title": "Health authorities clarify guidelines on adult measles boosters",
+      "summary": "Amid rising public health concerns and recent resurgences, medical experts are providing updated guidance to help adults evaluate their immunity levels and determine if they require a measles vaccine booster shot.",
+      "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/03/GettyImages-2202122534-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "FAA analyzes root cause of nationwide flight ground stop",
+      "summary": "The Federal Aviation Administration has completed a root-cause analysis following a massive nationwide tech outage, though critics argue the agency's response fails to address deeper systemic procedural flaws.",
       "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "German aerospace firm plans super heavy rocket development",
-      "summary": "Following a historic launch, a German aerospace company has announced plans to develop a super heavy rocket, though regional venture capital restrictions remain a hurdle for European space startups.",
+      "title": "German aerospace firm targets super heavy rocket development",
+      "summary": "Following a historic orbital test launch, a German aerospace company is setting its sights on building a super heavy rocket, though European venture capital firms must overcome financial restraints to support it.",
       "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg"
     },
     {
       "cat": "Business",
       "title": "California files lawsuit against prediction market Kalshi",
-      "summary": "The state of California has filed a lawsuit against Kalshi, alleging that its financial prediction markets constitute an illegal sports gambling platform operating without proper state regulatory oversight.",
+      "summary": "The state of California has filed a formal lawsuit against prediction market platform Kalshi, alleging that its event-based betting products constitute an unregulated and illegal sports gambling operation.",
       "link": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
       "image": "https://www.engadget.com/img/gallery/california-is-suing-kalshi-for-you-guessed-it-running-an-illegal-sports-gambling-platform/l-intro-1796253685.jpg"
     },
     {
       "cat": "Business",
-      "title": "Flock slashes workforce following municipal camera cancellations",
-      "summary": "Flock executives informed employees that the company is laying off over a quarter of its staff after facing a challenging year marked by numerous cities removing its controversial public safety cameras.",
+      "title": "Flock cuts 28 percent of staff after camera backlash",
+      "summary": "Facing a challenging business climate and numerous cities dropping its controversial public safety camera systems, Flock leadership confirmed they were forced to lay off over a quarter of their employees.",
       "link": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
       "image": "https://www.engadget.com/img/gallery/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/l-intro-1796247730.jpg"
     }
