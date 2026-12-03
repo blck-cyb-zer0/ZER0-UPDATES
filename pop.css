@@ -51,3 +51,10 @@ html[data-theme=dark] .chip{color:var(--pop1)}
 .tabs a.active{background:linear-gradient(135deg,var(--brand-soft),rgba(236,72,153,.12))}
 
 @media (prefers-reduced-motion:reduce){.topbar::before,.hero,.hero::before,.hero::after{animation:none}}
+
+/* the same coloured headlines on the standalone pages (Vault files, Self-Hosted, About ...) */
+@supports (-webkit-background-clip:text) or (background-clip:text){
+  main:not(.wrap) h1,main:not(.wrap) h2{background:linear-gradient(90deg,var(--sec,var(--brand)),var(--sec2,var(--brand-2)));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+}
+main:not(.wrap) h1::after{content:"";display:block;width:58px;height:4px;border-radius:4px;margin-top:10px;background:linear-gradient(90deg,var(--sec,var(--brand)),var(--sec2,var(--pop2)))}
+main:not(.wrap) .hero-art{margin-top:6px}

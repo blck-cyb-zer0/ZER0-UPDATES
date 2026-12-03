@@ -126,6 +126,12 @@ def shell(path, title, desc, body, ld=None, current=None, robots="index,follow,m
     ad = (f'<div class="ad" id="adTop"><small>Advertisement</small><div id="adSlot">{AD_SLOT}</div></div>'
           '<script>setTimeout(function(){var w=document.getElementById("adTop"),s=document.getElementById("adSlot");if(w&&s&&!s.querySelector("iframe"))w.style.display="none"},9000)</script>') if AD_SLOT.strip() else ""
     ldt = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
+    pth = current or path
+    accent = ("--sec:#06b6d4;--sec2:#2f6bff" if pth.startswith("/selfhosted/") else
+              "--sec:#7c3aed;--sec2:#2f6bff" if pth.startswith("/downloads/") else
+              "--sec:#ec4899;--sec2:#7c3aed" if pth.startswith(("/about/", "/contact/")) else
+              "--sec:#06b6d4;--sec2:#22c55e" if pth.startswith(("/privacy/", "/terms/")) else
+              "--sec:#2f6bff;--sec2:#7c3aed")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><base href="/"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
@@ -144,7 +150,7 @@ def shell(path, title, desc, body, ld=None, current=None, robots="index,follow,m
 <header class="topbar"><div class="bar"><a class="brandlogo" href="/" aria-label="ZER0 Updates home"><img class="lm" src="/logo-mark.png" alt="ZER0 Updates logo" width="46" height="30"><img class="lw" src="/logo-word.png" alt="ZER0 Updates" width="154" height="13"></a>
 <nav class="tabs" aria-label="Sections">{tabs}</nav>
 <div class="actions-r"><button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle light and dark theme"></button><button class="icon-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="drawer">{ic("menu")}</button></div></div></header>
-<main>{ad}{body}</main>
+<main style="{accent}">{ad}{body}</main>
 <footer class="site"><p><a href="/downloads/">ZER0 Vault</a><a href="/selfhosted/">Self-Hosted</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></p>
 <p>&copy; {NOW.year} ZER0 Updates. Some links are affiliate links and we may earn a commission at no extra cost to you. Ads are served by third-party networks.</p></footer>
 <nav class="bottom-nav" aria-label="Main">{bn}</nav>
