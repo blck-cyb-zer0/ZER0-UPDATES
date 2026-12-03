@@ -1,23 +1,11 @@
-/* ZER0 Christmas: lights, snow, Santa hat, garland and a countdown. Runs 1 Dec - 6 Jan automatically.
-   ?xmas=1 previews it any time, ?xmas=0 hides it. The banner button turns it on or off for good. */
+/* ZER0 Christmas: lights, Santa hat, garland and a greeting on every page; gentle snow on the home page only.
+   Runs 1 Dec - 6 Jan automatically. ?xmas=1 previews it any time, ?xmas=0 hides it.
+   The snow fades away after the first click or tap and does not come back until the page is loaded again. */
 (function () {
   var now = new Date(), month = now.getMonth(), day = now.getDate();
   var season = month === 11 || (month === 0 && day <= 6);
-  var m = location.search.match(/[?&]xmas=([01])/), pref = null;
-  try { pref = localStorage.getItem('zeroXmas'); } catch (e) {}
-  var on = m ? m[1] === '1' : pref ? pref === 'on' : season;
-  if (!on) return;
-
-  function msg() {
-    var xmas = new Date(now.getFullYear(), 11, 25), days = Math.ceil((xmas - new Date(now.getFullYear(), month, day)) / 86400000);
-    if (month === 11 && day === 25) return '<b>Merry Christmas!</b> Wishing you a happy one from all of us';
-    if (month === 11 && day === 24) return '<b>Christmas Eve!</b> Just 1 more sleep';
-    if (month === 11 && day < 24) return '<b>' + days + ' days</b> until Christmas';
-    if (month === 11) return '<b>Happy holidays!</b> New Year is almost here';
-    if (month === 0 && day <= 6) return '<b>Happy New Year ' + now.getFullYear() + '!</b>';
-    return '<b>Merry Christmas!</b> Season\u2019s greetings from ZER0 Updates';
-  }
-  function setPref(v) { try { localStorage.setItem('zeroXmas', v); } catch (e) {} location.href = location.pathname + location.hash; }
+  var m = location.search.match(/[?&]xmas=([01])/);
+  if (!(m ? m[1] === '1' : season)) return;
   function ready(fn) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
 
   ready(function () {
@@ -25,17 +13,16 @@
     if (top && !document.querySelector('.xm-banner')) {
       var b = document.createElement('div');
       b.className = 'xm-banner';
-      b.innerHTML = '<span>\uD83C\uDF84 Merry Christmas from ZER0 Updates</span><span>' + msg() + '</span><button type="button">Turn off decorations</button>';
-      b.querySelector('button').onclick = function () { setPref('off'); };
+      b.innerHTML = '<span>\uD83C\uDF84 Merry Christmas from ZER0 Updates \uD83C\uDF81</span>';
       top.insertAdjacentElement('afterend', b);
     }
-    /* lights */
+    /* lights: only as many bulbs as fit in the width */
     if (top) {
       var box = document.createElement('div');
       box.className = 'xm-lights'; box.setAttribute('aria-hidden', 'true');
       top.appendChild(box);
       var fill = function () {
-        var n = Math.ceil(window.innerWidth / 28) + 1, h = '';
+        var n = Math.floor(document.documentElement.clientWidth / 28), h = '';
         for (var i = 0; i < n; i++) h += '<i style="left:' + (i * 28 + 10) + 'px;--n:' + i + '"></i>';
         box.innerHTML = h;
       };
@@ -47,19 +34,18 @@
     if (logo) logo.insertAdjacentHTML('beforeend', '<svg class="xm-hat" viewBox="0 0 34 30" aria-hidden="true"><path d="M4 24 C6 10 14 3 27 4 C24 8 25 14 30 22 Z" fill="#dc2626"/><path d="M4 24 C6 18 8 14 11 11" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/><rect x="2" y="21" width="30" height="7" rx="3.5" fill="#fff"/><circle cx="27" cy="5" r="4" fill="#fff"/></svg>');
     /* garland + ornaments on the hero */
     var hero = document.querySelector('.hero');
-    if (hero) {
-      hero.insertAdjacentHTML('afterbegin', '<div class="xm-garland" aria-hidden="true"></div><span class="xm-orn" style="right:18px;bottom:16px" aria-hidden="true">\uD83C\uDF81</span><span class="xm-orn" style="right:62px;bottom:30px;animation-delay:-2s" aria-hidden="true">\u2B50</span>');
-    }
+    if (hero) hero.insertAdjacentHTML('afterbegin', '<div class="xm-garland" aria-hidden="true"></div><span class="xm-orn" style="right:18px;bottom:16px" aria-hidden="true">\uD83C\uDF81</span><span class="xm-orn" style="right:62px;bottom:30px;animation-delay:-2s" aria-hidden="true">\u2B50</span>');
     /* footer greeting */
     var foot = document.querySelector('footer');
     if (foot) {
       var p = document.createElement('p');
       p.className = 'xm-foot';
-      p.innerHTML = '\uD83C\uDF85 Happy holidays from the ZER0 Updates team <button type="button">Turn off decorations</button>';
-      p.querySelector('button').onclick = function () { setPref('off'); };
+      p.textContent = '\uD83C\uDF85 Happy holidays from the ZER0 Updates team';
       foot.insertBefore(p, foot.firstChild);
     }
-    /* snow */
+    /* snow: home page only, gone after the first click */
+    var onHome = location.pathname === '/' && (!location.hash || location.hash === '#home');
+    if (!onHome) return;
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var cv = document.createElement('canvas'), ctx = cv.getContext('2d'), W = 0, H = 0, flakes = [], dpr = Math.min(window.devicePixelRatio || 1, 1.5), running = true;
     cv.className = 'xm-snow'; cv.setAttribute('aria-hidden', 'true');
@@ -83,8 +69,17 @@
       }
       requestAnimationFrame(frame);
     }
+    function onVis() { if (!cv.parentNode) return; running = !document.hidden; if (running) requestAnimationFrame(frame); }
+    function stop() {
+      document.removeEventListener('click', stop, true);
+      window.removeEventListener('resize', size);
+      document.removeEventListener('visibilitychange', onVis);
+      cv.classList.add('xm-out');
+      setTimeout(function () { running = false; if (cv.parentNode) cv.parentNode.removeChild(cv); }, 1800);
+    }
     size(); window.addEventListener('resize', size);
-    document.addEventListener('visibilitychange', function () { running = !document.hidden; if (running) requestAnimationFrame(frame); });
+    document.addEventListener('visibilitychange', onVis);
+    document.addEventListener('click', stop, true);
     requestAnimationFrame(frame);
   });
 })();
