@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T06:49:27.537189+00:00",
+  "generated_at": "2026-12-03T06:59:52.536987+00:00",
   "coupons": [
     {
       "store": "adidas",
       "code": "CYBER",
-      "desc": "Extra 40% off nearly everything in the Cyber Monday Sale using promo code CYBER.",
+      "desc": "Take extra 40% off nearly everything in Cyber Monday Sale",
       "discount": "40% off",
       "expires": 1,
       "link": "https://www.dealnews.com/adidas-Cyber-Monday-Sale-Up-to-60-off-extra-40-off-free-shipping/22458479.html?iref=rss"
@@ -12,7 +12,7 @@
     {
       "store": "Muck Boot Company",
       "code": "CYBER",
-      "desc": "Take 25% off sitewide for Cyber Monday using promo code CYBER.",
+      "desc": "Take 25% off sitewide for Cyber Monday sale",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Muck-Boot-Company-Cyber-Monday-Sale-25-off-free-shipping-w-99/22459588.html?iref=rss"
@@ -20,7 +20,7 @@
     {
       "store": "Blue Apron",
       "code": "WELCOME25",
-      "desc": "Take $25 off your first 2 orders and get free shipping with promo code WELCOME25.",
+      "desc": "Take $25 off first 2 orders with free shipping",
       "discount": "$25 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Blue-Apron-Meal-Kits-Ready-to-Eat-Meals-Deals-25-off-first-2-orders/22459552.html?iref=rss"
@@ -28,15 +28,23 @@
     {
       "store": "Mattress Firm",
       "code": "ELEVATE",
-      "desc": "Qualify for a free adjustable base with select mattresses using promo code ELEVATE.",
-      "discount": "Free base",
+      "desc": "Get a free adjustable base with select mattresses",
+      "discount": "Free item",
       "expires": 5,
       "link": "https://www.dealnews.com/Mattress-Firm-Cyber-Week-Sale-Up-to-75-off-free-shipping/22459551.html?iref=rss"
     },
     {
+      "store": "AliExpress",
+      "code": "DBDEAL3",
+      "desc": "Save $3 off $15 during Singles Day Sale",
+      "discount": "$3 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+    },
+    {
       "store": "Amazon",
       "code": "GY0MO1FM",
-      "desc": "Save $36 on the 3-in-1 magnetic travel charging station using coupon code GY0MO1FM.",
+      "desc": "Save $36 on 25W 3-in-1 Qi2 Magnetic Travel Charging Station",
       "discount": "$36 off",
       "expires": 5,
       "link": "https://www.dealnews.com/25-W-3-in-1-Qi2-2-Magnetic-Travel-Charging-Station-for-24-free-shipping-w-Prime/22458901.html?iref=rss-c142"
@@ -44,7 +52,7 @@
     {
       "store": "Nexshade",
       "code": "NEXSHADE21",
-      "desc": "Save $20 on the smart roller blind motor using coupon code NEXSHADE21.",
+      "desc": "Save $20 on Smart Roller Blind Motor",
       "discount": "$20 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nexshade-Matter-over-Thread-Smart-Roller-Blind-Motor-for-89/22458893.html?iref=rss-c142"
@@ -52,31 +60,15 @@
     {
       "store": "Amazon",
       "code": "8741WTL0",
-      "desc": "Save $40 on the smart bracelet fitness tracker using coupon code 8741WTL0.",
+      "desc": "Save $40 on Smart Bracelet Fitness Tracker",
       "discount": "$40 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-40-free-shipping/22458886.html?iref=rss-c142"
     },
     {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Save $3 off $15 orders during the Singles Day Sale using code DBDEAL3.",
-      "discount": "$3 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "USAFF5",
-      "desc": "Save $5 off $29 orders during the Singles Day Sale using code USAFF5.",
-      "discount": "$5 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
-    },
-    {
       "store": "Amazon",
       "code": "L72GKVOX",
-      "desc": "Save $11 on the 3-in-1 wireless charging station using coupon code L72GKVOX.",
+      "desc": "Save $11 on 3-in-1 Mag-Safe Wireless Charging Station",
       "discount": "$11 off",
       "expires": 5,
       "link": "https://www.dealnews.com/3-in-1-Mag-Safe-Wireless-Charging-Station-for-iPhone-Apple-Watch-and-Air-Pods-for-11-free-shipping-w-Prime/22458879.html?iref=rss-c142"
@@ -84,7 +76,7 @@
     {
       "store": "Amazon",
       "code": "HP7F270M",
-      "desc": "Save $54 on the digital smart family planner using coupon code HP7F270M.",
+      "desc": "Save $54 on Digital Smart Family Planner",
       "discount": "$54 off",
       "expires": 5,
       "link": "https://www.dealnews.com/15-6-Digital-Smart-Family-Planner-and-Picture-Frame-for-126-free-shipping/22458867.html?iref=rss-c142"
@@ -92,106 +84,66 @@
     {
       "store": "Lyca Mobile",
       "code": "20OFF",
-      "desc": "Save an extra 20% on select prepaid plans using promo code 20OFF.",
+      "desc": "Save an extra 20% on select prepaid plans",
       "discount": "20% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Lyca-Mobile-Cyber-Week-Prepaid-Phone-Plan-Deals-Up-to-78-off-extra-20-off/22458864.html?iref=rss-c142"
     },
     {
-      "store": "eBay",
-      "code": "NICEFIND10",
-      "desc": "Take 10% off eligible electronics on eBay using promo code NICEFIND10.",
-      "discount": "10% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142"
-    },
-    {
       "store": "HP",
       "code": "GRAVY25",
-      "desc": "Take an extra $25 off PCs of $650 or more using promo code GRAVY25.",
+      "desc": "Take extra $25 off PCs of $650 or more",
       "discount": "$25 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/HP-Cyber-Week-Gaming-Deals-Up-to-45-off-free-shipping/22459423.html?iref=rss-c39"
-    },
-    {
-      "store": "HP",
-      "code": "STUFFED50",
-      "desc": "Take an extra $50 off PCs of $1,200 or more using promo code STUFFED50.",
-      "discount": "$50 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/HP-Cyber-Week-Gaming-Deals-Up-to-45-off-free-shipping/22459423.html?iref=rss-c39"
-    },
-    {
-      "store": "HP",
-      "code": "FEAST100",
-      "desc": "Take an extra $100 off PCs of $1,600 or more using promo code FEAST100.",
-      "discount": "$100 off",
       "expires": 5,
       "link": "https://www.dealnews.com/HP-Cyber-Week-Gaming-Deals-Up-to-45-off-free-shipping/22459423.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "DNBUNDLE12",
-      "desc": "Get software bundle for $25 with promo code DNBUNDLE12 applied at checkout.",
-      "discount": "Discounted",
+      "desc": "Get Windows 11 Pro, Office 2024, and Budget Planner for $25",
+      "discount": "30% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "BF1299",
-      "desc": "Get Windows 11 Pro and Office bundle for $13 using promo code BF1299.",
-      "discount": "Discounted",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
-    },
-    {
-      "store": "Woot",
-      "code": "BESTOFPC",
-      "desc": "Get the Apple iPad Pro M4 tablet for $1,079 using promo code BESTOFPC.",
-      "discount": "$220 off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/Apple-iPad-Pro-M4-13-512-GB-Tablet-for-1-079-free-shipping-w-Prime/22458824.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
       "code": "DNBUNDLE",
-      "desc": "Get the Microsoft software bundle for $17 using promo code DNBUNDLE.",
-      "discount": "Discounted",
+      "desc": "Get Microsoft Office, Project, and Visio bundle for $17",
+      "discount": "50% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DNVSPRO26",
-      "desc": "Get Microsoft Visual Studio 2026 Professional for $30 using promo code DNVSPRO26.",
-      "discount": "Discounted",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Visual-Studio-2026-Professional-Lifetime-License-1-PC-for-30-digital-delivery/22411062.html?iref=rss-c39"
-    },
-    {
-      "store": "Amazon",
-      "code": "DNGMBD5P",
-      "desc": "Get GEEKOM A5 Pro Mini PC for $474 using promo code DNGMBD5P.",
-      "discount": "Discounted",
-      "expires": 3,
-      "link": "https://www.dealnews.com/GEEKOM-A5-Pro-Ryzen-5-7530-U-Mini-Desktop-PC-for-474-free-shipping/22424609.html?iref=rss-c39"
+      "store": "Woot!",
+      "code": "BESTOFPC",
+      "desc": "Get Apple iPad Pro M4 13\" 512GB for $1,079",
+      "discount": "$220 off",
+      "expires": 4,
+      "link": "https://www.dealnews.com/Apple-iPad-Pro-M4-13-512-GB-Tablet-for-1-079-free-shipping-w-Prime/22458824.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNMACBF",
-      "desc": "Get Office 2024 for Mac and planner bundle for $13 using promo code DNMACBF.",
-      "discount": "Discounted",
+      "code": "DEALNEWS15",
+      "desc": "Get Windows 11 Pro and Office 2024 bundle for $15",
+      "discount": "60% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
     },
     {
-      "store": "JQ Chess Studio",
-      "code": "DEALNEWS50",
-      "desc": "Get JQ Chess Studio for Windows for $50 using coupon code DEALNEWS50.",
-      "discount": "$50 off",
+      "store": "Digitalkeysbox",
+      "code": "BF1299",
+      "desc": "Get Windows 11 Pro and Office Professional 2024 for $13",
+      "discount": "65% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
+    },
+    {
+      "store": "StackSocial",
+      "code": "FASTDEAL",
+      "desc": "Get FastestVPN PRO Lifetime Subscription for 15 Devices for $23",
+      "discount": "96% off",
+      "expires": 6,
+      "link": "https://www.dealnews.com/Fastest-VPN-PRO-Lifetime-Subscription-for-15-Devices-for-23/22424914.html?iref=rss-c39"
     }
   ]
 }
