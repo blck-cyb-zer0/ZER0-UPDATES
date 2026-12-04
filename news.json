@@ -1,243 +1,173 @@
 {
-  "generated_at": "2026-12-03T06:58:50.657068+00:00",
+  "generated_at": "2026-12-04T07:39:13.967425+00:00",
   "articles": [
     {
       "cat": "Business",
-      "title": "Tiger Global Eyes BharatPe Funding Deal",
-      "summary": "Tiger Global is currently in discussions to invest roughly $100 million in BharatPe. This potential funding round involves various valuations for both new and existing investors as the fintech company seeks fresh financial backing.",
-      "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800"
+      "title": "T. Rowe Price Raises $880 Million for Startups",
+      "summary": "Financial firm T. Rowe Price has raised approximately $880 million to invest in prominent late-stage startups like Databricks and Anthropic before they eventually go public.",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI Keeps Cursor Following SpaceX Agreement",
-      "summary": "Despite a historically complicated relationship between the leaders of OpenAI and SpaceX, OpenAI has decided to reverse its previous plans and maintain its support for Cursor following a new business agreement.",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917"
+      "title": "Nvidia CEO Faces Tough Senate Questions",
+      "summary": "Lawmakers from both political parties challenged Nvidia CEO Jensen Huang during a hearing, questioning him regarding chip smuggling to China, political ties, and personal conduct.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "AI Legal Firm Manifest Acquires Law Practice",
-      "summary": "Artificial intelligence startup Manifest has acquired an established, 14-year-old New York law firm. This strategic purchase follows the company's Series A fundraising round in April, potentially signaling a new industry consolidation trend.",
-      "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/09/GettyImages-1474442258.jpg?resize=1200,675"
+      "title": "Senator Calls for Nvidia CEO Prosecution",
+      "summary": "A top Democrat on the Senate Banking Committee stated she would discuss referring Nvidia CEO Jensen Huang to the Justice Department for a potential criminal prosecution following his testimony.",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
     },
     {
       "cat": "Tech",
-      "title": "Apple Faces iPhone Duo Screen Supply Shortages",
-      "summary": "Apple's iPhone Duo rollout continues to encounter hurdles, including a reported retail shortage of replacement parts for cracked screens. Despite these hardware hiccups, the foldable device remains a strong seller in the market.",
-      "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+      "title": "AI Startup Baseten Raises $3 Billion",
+      "summary": "Inference startup Baseten secured a massive funding round just six months after its previous raise, doubling its valuation to reach $30 billion amid surging interest in artificial intelligence.",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900"
     },
     {
       "cat": "Tech",
-      "title": "Jeff Dean Startup Discovery Loop Secures Massive Seed",
-      "summary": "Famed founder Jeff Dean's new startup, Discovery Loop, has raised a massive $1.2 billion seed round. Although specific product details remain undisclosed, the team built all of its underlying infrastructure from scratch using agents.",
-      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014"
+      "title": "Trump Supports Investigation Into Nvidia CEO",
+      "summary": "President Trump expressed support for a concise and thorough congressional probe into Nvidia, whose CEO Jensen Huang has previously served as a notable ally during the administration.",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832"
     },
     {
       "cat": "Tech",
-      "title": "Waymo Expands Robotaxi Access for Teen Riders",
-      "summary": "Waymo is expanding its robotaxi services to teenagers in six additional locations. With this latest rollout, young riders can now hail autonomous vehicles in a total of eight different cities.",
-      "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800"
+      "title": "AI Coding Startups Integrate Google Ads",
+      "summary": "AI coding platforms backed by major tech investors, such as Replit and Emergent, are beginning to integrate Google Ads to help their users attract new customers, raising potential spam concerns.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "Website Launches to Match Spotify Audio Twins",
-      "summary": "Thousands of music listeners are utilizing a new unofficial matchmaking website designed to help them track down their musical soulmates based on their Spotify listening habits and unique audio preferences.",
-      "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg?resize=1200,782"
+      "title": "US Banks Share Social Security Numbers With Ad Firms",
+      "summary": "Researchers discovered that certain bank applications shared users' Social Security numbers and personal details with advertising platforms like Reddit and X, prompting at least one bank to remove the code.",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819"
+    },
+    {
+      "cat": "Business",
+      "title": "Tesla and SpaceX Are Not Merging Yet",
+      "summary": "Tesla board chair Robyn Denholm clarified that electric vehicle maker Tesla and aerospace company SpaceX are not currently close to reaching any agreement to merge their operations.",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/elon-musk-tesla-shareholder-meeting-2026.jpg?resize=1200,628"
+    },
+    {
+      "cat": "Tech",
+      "title": "Cognition Reaches Massive $78 Billion Valuation",
+      "summary": "AI company Cognition has rapidly increased its valuation to $78 billion following another major funding round, reporting an impressive annualized revenue run rate of $1.4 billion.",
+      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+    },
+    {
+      "cat": "Tech",
+      "title": "AI Compute Market Holds Steady Amid Nvidia Scrutiny",
+      "summary": "Despite intense legislative and market scrutiny surrounding Nvidia, closely monitored GPU rental prices across the compute market have remained stable and have not yet shown signs of decline.",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
+    },
+    {
+      "cat": "Tech",
+      "title": "Nvidia CEO Blames Supply Chain Leaks for Smuggling",
+      "summary": "During a Senate hearing, Nvidia CEO Jensen Huang testified that the company cannot reliably track its semiconductor chips if customers choose to resell them to restricted regions.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+    },
+    {
+      "cat": "Tech",
+      "title": "YouTube TV Increases Base Plan Price",
+      "summary": "Google-owned streaming service YouTube TV is raising the monthly price of its base subscription plan by $7, marking its first price increase in two years.",
+      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/12/GettyImages-1184040131.jpg?w=1024"
+    },
+    {
+      "cat": "Business",
+      "title": "Tesla Shareholders Focus on Robots Over SpaceX",
+      "summary": "During Tesla's annual meeting, shareholders praised CEO Elon Musk's ambitious roadmap for humanoid robots and robotaxis while entirely avoiding discussion of a potential merger with SpaceX.",
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Tech Leaders Warn of Encryption Vulnerabilities",
+      "summary": "Prominent tech executives and industry figures are issuing urgent warnings regarding encryption standards, urging organizations to adopt advanced security measures as soon as possible.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Key Takeaways From Nvidia CEO Senate Hearing",
+      "summary": "Nvidia CEO Jensen Huang faced lawmakers for three hours, addressing national security concerns, chip smuggling allegations, and questions regarding his personal life during a tense congressional hearing.",
+      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Twitch Names New CEO From Health Tech",
+      "summary": "Live streaming platform Twitch announced that Verily CEO Stephen Gillett will take over as its new chief executive officer following the departure of current CEO Dan Clancy.",
+      "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "OpenAI Faces Human Rights Complaint Over Climate",
+      "summary": "A formal complaint filed with the United Nations Human Rights Council alleges that OpenAI fails to mitigate climate-related human rights harms driven by the energy demands of AI data centers.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "NSA Outlines Steps for Post-Quantum Security",
+      "summary": "The National Security Agency has released guidelines detailing essential steps organizations should take today to transition toward encryption standards that are safe against future quantum computing threats.",
+      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "Fatal Tick-Linked Allergy Deepens Medical Mystery",
+      "summary": "Following a fatal allergic reaction linked to food consumption, researchers continue to investigate why specific tick bites trigger severe and potentially deadly red meat and dairy allergies.",
+      "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Amazon Implements Strict Rules for AI Toys",
+      "summary": "Following incidents where chatbot-powered toys exposed children to inappropriate topics, Amazon announced mandatory pre-approval processes and enhanced content filtering requirements for toy sellers.",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
+    },
+    {
+      "cat": "Science",
+      "title": "Intact Royal Maya Tombs Discovered in Guatemala",
+      "summary": "Archaeologists have uncovered two undisturbed royal tombs in the Guatemalan jungle, a significant discovery that could help resolve ongoing debates concerning a critical era in Maya history.",
+      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg"
     },
     {
       "cat": "World",
-      "title": "Bernie Sanders Labels Artificial Intelligence National Emergency",
-      "summary": "Senator Bernie Sanders has declared artificial intelligence a national emergency, urging Congress to take immediate action to avert a potential catastrophe. The warning arrives as lawmakers on Capitol Hill focus heavily on AI oversight.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800"
+      "title": "Ukraine Robot Missions and Russian Casualties Peak",
+      "summary": "Amid ongoing conflict, Ukraine is significantly increasing its deployment of combat robots while Russian forces continue to sustain record-high numbers of human troop casualties on the front lines.",
+      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Microsoft Sued Over Data Center Noise Pollution",
+      "summary": "Families have filed a lawsuit against Microsoft and an associated data center in New Jersey, claiming that persistent 24/7 noise and high-pitched sounds are severely disrupting their daily lives.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "Public Safety Company Flock Lays Off Staff",
-      "summary": "Public safety firm Flock is laying off 28 percent of its workforce. This significant workforce reduction follows an earlier staff cut implemented by the company in October as it navigates ongoing business challenges.",
-      "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55589673156_64963eb090_o.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "Perplexity Thwarts Autonomous AI Hacker Attack",
-      "summary": "Perplexity successfully detected an autonomous AI hacker attempting to steal tokens from its systems. The cyberattack utilized an open-source harness named Cairn, which functions similarly to the widespread Artex hacking tool.",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
-    },
-    {
-      "cat": "Tech",
-      "title": "Mastodon Updates App With Custom Feeds Focus",
-      "summary": "Decentralized social network Mastodon has redesigned its mobile application with a primary focus on custom feeds. The latest update aims to make it simpler for users to curate content and take control of their experience.",
-      "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750"
-    },
-    {
-      "cat": "Tech",
-      "title": "Hacking Group Claims LifeStance Data Breach",
-      "summary": "An extortion gang has claimed responsibility for a massive data breach affecting therapy platform LifeStance by mass-emailing patients. The attackers allege they possess sensitive records belonging to over two million platform users.",
-      "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg?resize=1200,675"
-    },
-    {
-      "cat": "Business",
-      "title": "Nvidia General Counsel Faces Tough Congressional Questions",
-      "summary": "Nvidia general counsel Tim Teter faced intense questioning from House committee leaders regarding the company's impact on US national security. The inquiries raised further questions about CEO Jensen Huang's relationships with key international customers.",
-      "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Business",
-      "title": "GameStop Auctions Off Historic Game Informer Vault",
-      "summary": "GameStop is auctioning off the Game Informer Vault on eBay following the magazine's 2024 closure. The collection features over 14,000 cataloged items spanning multiple generations of video games and broader gaming culture history.",
-      "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Early Buyers Report iPhone Duo Hinge Issues",
-      "summary": "Early purchasers of the iPhone Duo have reported inner screen cracks apparently linked to hinge defects. Apple has acknowledged the display issue on its premium foldable phones and advised affected users to contact support for replacements.",
-      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Google Meet Introduces Clear Recording Badge",
-      "summary": "Google Meet is rolling out a prominent new Capturing badge in the top-right corner of web interfaces. The visual indicator explicitly alerts participants whenever meetings are actively being recorded or transcribed.",
-      "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&#038;strip=all&#038;crop=0,0,100,74.66384180791"
-    },
-    {
-      "cat": "Other",
-      "title": "Cricut Joy 2 Discounted With Project Supplies",
-      "summary": "The Cricut Joy 2 cutting machine is currently discounted by $60 and bundled with enough crafting supplies to complete 150 DIY projects, allowing users to easily create personalized gifts, stickers, and cards.",
-      "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268504_Cricut_Joy_2_SVasani_0003.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Google Launches Faster Gemini 4 Voice Model",
-      "summary": "Google has announced Gemini 4 Live, a voice AI model boasting speeds three times faster than its predecessor. Developers also gain access to a proactive video feature enabling the AI to analyze live camera feeds.",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Xbox Implements Crackdown on Achievement Stacking",
-      "summary": "Xbox is rolling out developer-focused updates designed to prevent players from obtaining duplicate achievements across multiple versions of the same game, ensuring achievement records maintain their intended meaning.",
-      "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Other",
-      "title": "Bose SoundLink Max Speaker Heavily Discounted",
-      "summary": "The waterproof Bose SoundLink Max Bluetooth speaker is currently on sale for $279, marking a $120 discount from its retail price. The device offers 20 hours of battery life and an IP67 water resistance rating.",
-      "link": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bose-soundlink-max-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "World",
-      "title": "Nvidia CEO Faces Intense Congressional Scrutiny",
-      "summary": "Nvidia CEO Jensen Huang underwent an 11-hour congressional hearing addressing export controls and national security concerns. Lawmakers from the House Foreign Affairs Committee expressed dissatisfaction with the answers regarding compliance.",
-      "link": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Science",
-      "title": "China Conducts Mysterious Space Weapon Test",
-      "summary": "In late October, authorities conducted a secretive test involving a space weapon taking place several hundred miles above the Earth's surface, sparking ongoing discussions about orbital security and defense capabilities.",
-      "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Beloved Actor Michael Caine Passes Away",
-      "summary": "Renowned actor and two-time Academy Award winner Michael Caine has died at the age of 93, leaving behind an unforgettable legacy of memorable cinematic performances throughout his celebrated decades-long career.",
-      "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "Tests Show Army Detonation Left No Iowa Lead",
-      "summary": "Independent testing and EPA data have confirmed that a military detonation conducted by the Army did not spread hazardous lead contamination through the surrounding environment in the state of Iowa.",
-      "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "Court Halts Kalshi Underage Gambling in NY",
-      "summary": "A court order has forced prediction market platform Kalshi to halt sports gambling operations for underage users in New York following reports that local residents aged 18 to 20 lost millions this year.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Google Unveils Faster Gemini 4 Live Models",
-      "summary": "Google has officially revealed Gemini 4 Live and Gemini 4 Live Translate, bringing significant speed improvements and advanced capabilities to the company's conversational voice AI product lineup.",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "Researchers Explore New Materials to Replace Copper",
-      "summary": "Scientists are investigating alternative materials to replace traditional copper for internal chip wiring, seeking to overcome a critical performance bottleneck that currently limits the speed and efficiency of modern processors.",
-      "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "Amazon Settles California Hazardous Waste Lawsuit",
-      "summary": "Amazon has agreed to pay $20 million in fines and cease the improper dumping of hazardous waste in California following a multi-year state investigation into the company's disposal practices and environmental impact.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Professor Sues West Point Over Free Speech",
-      "summary": "A former West Point professor has filed a lawsuit claiming the military academy wrongfully fired him for challenging climate science censorship and violating his constitutionally protected freedom of speech rights.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Uber Integrates Robotaxis in Las Vegas",
-      "summary": "Riders in Las Vegas can now hail autonomous robotaxis directly through the Uber app, joining existing fleets from companies like Zoox and Waymo operating on the streets of Sin City.",
-      "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Photo-4-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "FAA Faces Criticism Over Root-Cause Analysis",
-      "summary": "The head of the FAA is facing criticism for addressing a nationwide ground stop by highlighting technical issues without committing to comprehensive process reforms needed to prevent future large-scale aviation disruptions.",
-      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "German Firm Targets Super Heavy Rocket Launch",
-      "summary": "Following a historic launch milestone, a German aerospace company is setting its sights on developing a super heavy rocket, noting that European venture capital firms must adapt to support ambitious orbital endeavors.",
-      "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "California Sues Kalshi Over Prediction Market",
-      "summary": "The state of California has filed a lawsuit against Kalshi, alleging that the company's prediction market is operating as an illegal sports gambling platform under the guise of financial forecasting contracts.",
-      "link": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
-      "image": "https://www.engadget.com/img/gallery/california-is-suing-kalshi-for-you-guessed-it-running-an-illegal-sports-gambling-platform/l-intro-1796253685.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "Flock Cuts Workforce Following Camera Backlash",
-      "summary": "Flock leadership announced severe layoffs affecting over a quarter of its staff, citing an extremely challenging year marked by multiple cities removing its controversial public safety monitoring cameras.",
-      "link": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
-      "image": "https://www.engadget.com/img/gallery/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/l-intro-1796247730.jpg"
+      "title": "Ford Issues Major Recall After Exhaust Leaks",
+      "summary": "Automaker Ford has issued a massive vehicle recall due to cracks in catalyst intake cones that can potentially allow dangerous carbon monoxide gas to leak into the cabin.",
+      "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg"
     }
   ]
 }
