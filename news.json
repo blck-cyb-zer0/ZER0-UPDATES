@@ -1,173 +1,215 @@
 {
-  "generated_at": "2026-12-04T07:39:13.967425+00:00",
+  "generated_at": "2026-12-04T20:34:18.926292+00:00",
   "articles": [
     {
+      "cat": "Tech",
+      "title": "Jensen Huang's Testimony Worsens Nvidia's Controversy",
+      "summary": "Nvidia CEO Jensen Huang traveled to Capitol Hill to address allegations regarding chip smuggling to China, but his testimony ultimately worsened the situation and escalated scrutiny surrounding the company.",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
+    },
+    {
+      "cat": "Tech",
+      "title": "Amazon Layoffs at Goodreads Fuel Abandonment Fears",
+      "summary": "Recent layoffs affecting some members of the engineering team at Goodreads have revived longstanding concerns among users that Amazon might eventually abandon the popular book-tracking application.",
+      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800"
+    },
+    {
       "cat": "Business",
-      "title": "T. Rowe Price Raises $880 Million for Startups",
-      "summary": "Financial firm T. Rowe Price has raised approximately $880 million to invest in prominent late-stage startups like Databricks and Anthropic before they eventually go public.",
+      "title": "New Permitting Law Alters Landscape for Data Centers",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act significantly changes the permitting process for startups and data centers, promising major regulatory shifts for both industries.",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+    },
+    {
+      "cat": "Tech",
+      "title": "Computing Costs Limit Unchecked AI Growth",
+      "summary": "A surprisingly mundane obstacle is preventing AI agents from spreading unchecked, as developers struggle with the practical challenge of funding and securing the massive computing power required for operation.",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Business",
+      "title": "Lithuanian Factory Converted Into Massive Tech Campus",
+      "summary": "Tech Zity Vilnius has opened its first two buildings inside a former textile factory in Lithuania, aiming to create Europe's largest tech campus as the local startup scene expands.",
+      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182"
+    },
+    {
+      "cat": "Business",
+      "title": "T. Rowe Price Raises Capital for Late-Stage Startups",
+      "summary": "Investment firm T. Rowe Price has raised approximately $880 million to invest in major pre-public startups such as Databricks and Anthropic before they launch their initial public offerings.",
       "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923"
     },
     {
       "cat": "Tech",
-      "title": "Nvidia CEO Faces Tough Senate Questions",
-      "summary": "Lawmakers from both political parties challenged Nvidia CEO Jensen Huang during a hearing, questioning him regarding chip smuggling to China, political ties, and personal conduct.",
+      "title": "Lawmakers Question Nvidia CEO's Credibility",
+      "summary": "Senators from both political parties challenged Nvidia CEO Jensen Huang regarding multiple issues, including potential chip smuggling to China, his relationship with Trump, and personal conduct.",
       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "Senator Calls for Nvidia CEO Prosecution",
-      "summary": "A top Democrat on the Senate Banking Committee stated she would discuss referring Nvidia CEO Jensen Huang to the Justice Department for a potential criminal prosecution following his testimony.",
+      "title": "Senator Calls for Criminal Prosecution of Jensen Huang",
+      "summary": "The top Democrat on the Senate Banking Committee announced plans to discuss referring Nvidia CEO Jensen Huang to the Justice Department for possible criminal prosecution following his testimony.",
       "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
     },
     {
-      "cat": "Tech",
-      "title": "AI Startup Baseten Raises $3 Billion",
-      "summary": "Inference startup Baseten secured a massive funding round just six months after its previous raise, doubling its valuation to reach $30 billion amid surging interest in artificial intelligence.",
+      "cat": "Business",
+      "title": "Inference Startup Baseten Secures Massive Valuation",
+      "summary": "Inference startup Baseten has raised $3 billion in a new funding round, achieving a $30 billion valuation just six months after its previous major capital raise.",
       "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900"
     },
     {
-      "cat": "Tech",
-      "title": "Trump Supports Investigation Into Nvidia CEO",
-      "summary": "President Trump expressed support for a concise and thorough congressional probe into Nvidia, whose CEO Jensen Huang has previously served as a notable ally during the administration.",
+      "cat": "World",
+      "title": "Trump Supports Congressional Probe Into Nvidia CEO",
+      "summary": "President Trump expressed support for a concise congressional investigation into Nvidia, whose CEO, Jensen Huang, has maintained a close relationship with the administration.",
       "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832"
     },
     {
       "cat": "Tech",
       "title": "AI Coding Startups Integrate Google Ads",
-      "summary": "AI coding platforms backed by major tech investors, such as Replit and Emergent, are beginning to integrate Google Ads to help their users attract new customers, raising potential spam concerns.",
+      "summary": "AI coding platforms like Replit and Emergent are integrating Google Ads to help their users attract customers, though this growth strategy raises potential concerns about spam.",
       "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "US Banks Share Social Security Numbers With Ad Firms",
-      "summary": "Researchers discovered that certain bank applications shared users' Social Security numbers and personal details with advertising platforms like Reddit and X, prompting at least one bank to remove the code.",
+      "title": "Banks Share Social Security Numbers With Ad Giants",
+      "summary": "Researchers discovered that certain US banks shared applicants' Social Security numbers and personal data with advertising and tech companies like Reddit and X through tracking code.",
       "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819"
     },
     {
-      "cat": "Business",
-      "title": "Tesla and SpaceX Are Not Merging Yet",
-      "summary": "Tesla board chair Robyn Denholm clarified that electric vehicle maker Tesla and aerospace company SpaceX are not currently close to reaching any agreement to merge their operations.",
-      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/elon-musk-tesla-shareholder-meeting-2026.jpg?resize=1200,628"
+      "cat": "World",
+      "title": "Trump Eases Stance on Nvidia CEO After Hearings",
+      "summary": "Following a two-day Senate grilling of Nvidia CEO Jensen Huang, President Trump told reporters he saw no criminal activity, seemingly softening his previous critical stance toward the executive.",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Cognition Reaches Massive $78 Billion Valuation",
-      "summary": "AI company Cognition has rapidly increased its valuation to $78 billion following another major funding round, reporting an impressive annualized revenue run rate of $1.4 billion.",
-      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+      "title": "Standard AirPods Discounted to $99 at Major Retailers",
+      "summary": "Following the holiday shopping season, standard wireless earbuds from Apple have been discounted to $99 at major retailers including Amazon, Target, and Best Buy.",
+      "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "AI Compute Market Holds Steady Amid Nvidia Scrutiny",
-      "summary": "Despite intense legislative and market scrutiny surrounding Nvidia, closely monitored GPU rental prices across the compute market have remained stable and have not yet shown signs of decline.",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
+      "title": "Sonos App Adds iPhone Home Screen Widgets",
+      "summary": "An update to the Sonos iOS application introduces three new home screen widgets, allowing users to access favorites and playback controls without fully opening the app.",
+      "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Other",
+      "title": "Animator Brad Bird Directs Sci-Fi Film for Netflix",
+      "summary": "Renowned animation director Brad Bird, known for classic films like The Incredibles and Ratatouille, has created a new sci-fi project for streaming platform Netflix.",
+      "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Nvidia CEO Blames Supply Chain Leaks for Smuggling",
-      "summary": "During a Senate hearing, Nvidia CEO Jensen Huang testified that the company cannot reliably track its semiconductor chips if customers choose to resell them to restricted regions.",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+      "title": "Lawmakers Unimpressed by Nvidia CEO's Testimony",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from members of Congress during private and public sessions in Washington, DC, which failed to satisfy lawmakers.",
+      "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "YouTube TV Increases Base Plan Price",
-      "summary": "Google-owned streaming service YouTube TV is raising the monthly price of its base subscription plan by $7, marking its first price increase in two years.",
-      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-      "image": "https://techcrunch.com/wp-content/uploads/2021/12/GettyImages-1184040131.jpg?w=1024"
-    },
-    {
-      "cat": "Business",
-      "title": "Tesla Shareholders Focus on Robots Over SpaceX",
-      "summary": "During Tesla's annual meeting, shareholders praised CEO Elon Musk's ambitious roadmap for humanoid robots and robotaxis while entirely avoiding discussion of a potential merger with SpaceX.",
-      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Google Pixel Watch 5 Retains Discount After Black Friday",
+      "summary": "The 41mm GPS-enabled Google Pixel Watch 5 remains discounted at $284.99 on Amazon, maintaining its Black Friday low price while other gadgets return to normal costs.",
+      "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Tech Leaders Warn of Encryption Vulnerabilities",
-      "summary": "Prominent tech executives and industry figures are issuing urgent warnings regarding encryption standards, urging organizations to adopt advanced security measures as soon as possible.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "DoorDash Data Breach Linked to Automated AI Tools",
+      "summary": "DoorDash disclosed a cybersecurity incident affecting user contact information and addresses, revealing that hackers utilized automated AI tools to access its systems in November.",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Key Takeaways From Nvidia CEO Senate Hearing",
-      "summary": "Nvidia CEO Jensen Huang faced lawmakers for three hours, addressing national security concerns, chip smuggling allegations, and questions regarding his personal life during a tense congressional hearing.",
-      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Canceled Steam Event Disrupts Indie Game Developers",
+      "summary": "The cancellation of Valve's virtual Steam Next Fest event has left independent game developers scrambling to find alternative platforms to showcase their upcoming titles.",
+      "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Twitch Names New CEO From Health Tech",
-      "summary": "Live streaming platform Twitch announced that Verily CEO Stephen Gillett will take over as its new chief executive officer following the departure of current CEO Dan Clancy.",
-      "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Google Chrome to Drop Certain HTTPS Certificates",
+      "summary": "Google is accelerating its timeline to phase out trust for popular HTTPS certificates as part of its transition toward post-quantum web security.",
+      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "FDA Pursues Splitting MMR Vaccine Despite Critics",
+      "summary": "The Food and Drug Administration is pursuing the separation of the MMR vaccine into individual shots, a concept that critics note is rooted in anti-vaccine misinformation.",
+      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "European Space Agency Seeks Human Spaceflight Program",
+      "summary": "European space officials have highlighted significant uncertainties regarding the continent's ability to maintain independent human space exploration missions in the future.",
+      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI Faces Human Rights Complaint Over Climate",
-      "summary": "A formal complaint filed with the United Nations Human Rights Council alleges that OpenAI fails to mitigate climate-related human rights harms driven by the energy demands of AI data centers.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Robot Dogs and Drones Win DARPA Disaster Challenge",
+      "summary": "A university team successfully combined human personnel with advanced technology like drones and robot dogs to win a DARPA challenge focused on rapid disaster triage.",
+      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
+    },
+    {
+      "cat": "Science",
+      "title": "Severe El Ni\u00f1o Threatens Global Food Security",
+      "summary": "An unprecedented El Ni\u00f1o weather pattern is exacerbating existing climate challenges, potentially pushing nearly 50 million additional people into severe food insecurity.",
+      "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "NSA Outlines Steps for Post-Quantum Security",
-      "summary": "The National Security Agency has released guidelines detailing essential steps organizations should take today to transition toward encryption standards that are safe against future quantum computing threats.",
+      "title": "NSA Outlines Steps for Post-Quantum Cryptography",
+      "summary": "The National Security Agency has published a six-step guide to help organizations secure their current systems and prepare for future post-quantum cryptography standards.",
       "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Fatal Tick-Linked Allergy Deepens Medical Mystery",
-      "summary": "Following a fatal allergic reaction linked to food consumption, researchers continue to investigate why specific tick bites trigger severe and potentially deadly red meat and dairy allergies.",
+      "title": "Tick-Linked Allergy Mystery Deepens After Fatality",
+      "summary": "Researchers continue to investigate why tick bites can trigger severe and potentially fatal allergic reactions after a man died following the consumption of a cheesesteak.",
       "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Amazon Implements Strict Rules for AI Toys",
-      "summary": "Following incidents where chatbot-powered toys exposed children to inappropriate topics, Amazon announced mandatory pre-approval processes and enhanced content filtering requirements for toy sellers.",
+      "title": "Amazon Imposes Stricter Rules on AI Toys",
+      "summary": "Amazon is requiring pre-approval and stricter content filtering for chatbot-powered toys after previous incidents involving AI toys providing inappropriate responses to children.",
       "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
     },
     {
-      "cat": "Science",
-      "title": "Intact Royal Maya Tombs Discovered in Guatemala",
-      "summary": "Archaeologists have uncovered two undisturbed royal tombs in the Guatemalan jungle, a significant discovery that could help resolve ongoing debates concerning a critical era in Maya history.",
-      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Ukraine Robot Missions and Russian Casualties Peak",
-      "summary": "Amid ongoing conflict, Ukraine is significantly increasing its deployment of combat robots while Russian forces continue to sustain record-high numbers of human troop casualties on the front lines.",
-      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg"
+      "cat": "Tech",
+      "title": "Commodore Launches Flip Phone and Cellular Plan",
+      "summary": "The historic computing brand Commodore has introduced a retro-style flip phone alongside a new cellular service plan for consumers.",
+      "link": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
+      "image": "https://www.engadget.com/img/gallery/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/l-intro-1796408917.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Microsoft Sued Over Data Center Noise Pollution",
-      "summary": "Families have filed a lawsuit against Microsoft and an associated data center in New Jersey, claiming that persistent 24/7 noise and high-pitched sounds are severely disrupting their daily lives.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "Ford Issues Major Recall After Exhaust Leaks",
-      "summary": "Automaker Ford has issued a massive vehicle recall due to cracks in catalyst intake cones that can potentially allow dangerous carbon monoxide gas to leak into the cabin.",
-      "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg"
+      "title": "Teenagers in US Given Option to Bypass Instagram Algorithm",
+      "summary": "Meta has introduced a feature allowing teenage users in the United States to opt out of the default Instagram algorithm, complying with state settlement agreements.",
+      "link": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+      "image": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796403829.jpg"
     }
   ]
 }

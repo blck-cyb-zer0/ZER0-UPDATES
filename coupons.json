@@ -1,181 +1,141 @@
 {
-  "generated_at": "2026-12-04T07:39:20.226271+00:00",
+  "generated_at": "2026-12-04T20:35:15.052127+00:00",
   "coupons": [
     {
-      "store": "Disney Store",
-      "code": "SHIPMAGIC",
-      "desc": "Stocking stuffers under $25 with free shipping on $85 or more using code SHIPMAGIC.",
-      "discount": "Free Shipping",
+      "store": "Macy's",
+      "code": "FRIEND",
+      "desc": "Extra 30% off select men's coats and jackets during the Friends & Family Sale.",
+      "discount": "30% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Stocking-Stuffers-at-Disney-Store-for-Under-25-free-shipping-w-85/22463106.html?iref=rss"
+      "link": "https://www.dealnews.com/Macys-Friends-Family-Mens-Coats-Jackets-Deals-Up-to-72-off-after-extra-30-off-free-shipping-w-39/22465355.html?iref=rss"
     },
     {
-      "store": "Perfume Giants",
-      "code": "SAVE15",
-      "desc": "Take $15 off when you purchase two or more fragrances via promo code SAVE15.",
-      "discount": "$15 off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/Perfume-Giants-Holiday-Sale-15-off-2-fragrances-free-shipping/22463092.html?iref=rss"
-    },
-    {
-      "store": "ATICA",
-      "code": "DN10",
-      "desc": "Take an extra 10% off online orders during the Black Friday sale with code DN10.",
-      "discount": "10% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/ATICA-Black-Friday-Sale-Buy-one-get-second-40-off-sitewide-free-shipping-w-150/22462312.html?iref=rss"
-    },
-    {
-      "store": "Office Depot and OfficeMax",
-      "code": "SAMSONITEBOGO",
-      "desc": "Buy one select Samsonite accessory and get a second for 50% off via promo code.",
-      "discount": "BOGO 50% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/Samsonite-Travel-Accessories-at-Office-Depot-and-Office-Max-BOGO-50-free-shipping-w-50/22463075.html?iref=rss"
-    },
-    {
-      "store": "Tanga",
-      "code": "DEALNEWS",
-      "desc": "Mattel Spirit Untamed Lucky & Spirit Ultimate Barn Playset for $40 with promo code.",
-      "discount": "$60 off",
+      "store": "Macy's",
+      "code": "FRIEND",
+      "desc": "Save on the Jeep 30-inch expandable trunk using promo code at checkout.",
+      "discount": "79% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Mattel-Spirit-Untamed-Lucky-Spirit-Ultimate-Barn-Playset-for-40-free-shipping/22463060.html?iref=rss"
+      "link": "https://www.dealnews.com/products/Jeep/Jeep-30-Expandable-2-Wheel-Trunk/568197.html?iref=rss"
     },
     {
-      "store": "Tires Easy",
-      "code": "ROAD80",
-      "desc": "Take $80 off a set of 4 Falken tires using promo code ROAD80 at checkout.",
-      "discount": "$80 off",
-      "expires": 6,
-      "link": "https://www.dealnews.com/Tires-Easy-Cyber-Monday-Falken-Tire-Savings-80-off-4-free-shipping/22463059.html?iref=rss"
+      "store": "Amazon",
+      "code": "8741WTL0",
+      "desc": "Apply coupon code to save $40 on a smart bracelet fitness tracker.",
+      "discount": "$40 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-40-free-shipping/22458886.html?iref=rss"
     },
     {
-      "store": "Tires Easy",
-      "code": "RIDE200",
-      "desc": "Take $200 off a set of four tires covering 434 tires using coupon code.",
-      "discount": "$200 off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/Tires-Easy-Cyber-Monday-Deals-200-off-free-shipping/22463055.html?iref=rss"
-    },
-    {
-      "store": "Tanga",
-      "code": "DEALNEWS",
-      "desc": "Levi's Men's 578 Baggy Fit Cargo Jeans in Light Indigo or Grey Wash for $20.",
+      "store": "High Test Gummies",
+      "code": "FAREWELL50",
+      "desc": "Get 50% off orders of 6 or more jars of hemp-derived Delta-9 THC gummies.",
       "discount": "50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Levis-Mens-578-Baggy-Fit-Cargo-Jeans-for-20-free-shipping/22463054.html?iref=rss"
+      "expires": 9,
+      "link": "https://www.dealnews.com/High-Test-Gummies-Coupon-50-off-6-or-more-free-shipping-w-50/22464476.html?iref=rss"
     },
     {
-      "store": "Durango Boots",
-      "code": "TAKE30",
-      "desc": "Durango Boots takes 30% off sitewide during its Cyber Week sale with promo code.",
+      "store": "Woot",
+      "code": "HOLIDAYHAUL",
+      "desc": "Take an extra 30% off select daily deals for new customers during Holiday Haul.",
       "discount": "30% off",
       "expires": 6,
-      "link": "https://www.dealnews.com/Durango-Boots-Cyber-Week-Deals-Up-to-60-off-free-shipping-w-99/22463049.html?iref=rss"
-    },
-    {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Singles Day promo code for $3 off $15 orders during the holiday sale event.",
-      "discount": "$3 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22464462.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "GY0MO1FM",
-      "desc": "Apply coupon code for a savings of $36 on a 3-in-1 magnetic travel charging station.",
-      "discount": "$36 off",
+      "code": "XDOG89QT",
+      "desc": "Apply coupon code for a savings of $449 on a portable digital signage display.",
+      "discount": "$449 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/25-W-3-in-1-Qi2-2-Magnetic-Travel-Charging-Station-for-24-free-shipping-w-Prime/22458901.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box for $159 down from $299 with code.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22434300.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-43-Floor-Standing-Digital-Signage-Display/529399.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "Y6O25D6A",
-      "desc": "Apply coupon code at checkout for $19.80 off a 140W 4-port USB-C fast charger.",
-      "discount": "$19.80 off",
+      "code": "C3RM32K6",
+      "desc": "Apply coupon code to save $89.70 on a HoverAir X1 selfie-style drone.",
+      "discount": "$89.70 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-40-free-shipping/22462474.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/products/HOVERAir/HOVERAir-X1-Self-Flying-Camera-Combo-Drone/499023.html?iref=rss"
     },
     {
-      "store": "eBay",
-      "code": "NICEFIND10",
-      "desc": "Quickship Electronics via eBay takes 10% off eligible new and open-box electronics with promo code.",
-      "discount": "10% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142"
+      "store": "Amazon",
+      "code": "8741WTL0",
+      "desc": "Apply coupon code for a $40 discount on a smart bracelet fitness tracker.",
+      "discount": "$40 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-40-free-shipping/22458886.html?iref=rss-c142"
+    },
+    {
+      "store": "Woot",
+      "code": "HOLIDAYHAUL",
+      "desc": "Take an extra 30% off select daily deals for new customers during Holiday Haul.",
+      "discount": "30% off",
+      "expires": 6,
+      "link": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22464462.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "9H2ZJC5V",
+      "desc": "Apply coupon code for a $30 discount on a portable car jump starter.",
+      "discount": "$30 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Yesper-1-500-A-Portable-Car-Jump-Starter-for-30-free-shipping-w-Prime/22464957.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "JGK15P2611",
+      "desc": "Apply coupon code for a savings of $25.97 on a portable car battery jump starter.",
+      "discount": "$25.97 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
+    },
+    {
+      "store": "Woot",
+      "code": "HOLIDAYHAUL",
+      "desc": "New customers can use promo code to drop starting prices on iPad Magic Keyboard cases.",
+      "discount": "Varies",
+      "expires": 6,
+      "link": "https://www.dealnews.com/Apple-iPad-Magic-Keyboard-Cases-Deals-at-Woot-for-from-90-free-shipping-w-Prime/22464687.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "BF1299",
-      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 Bundle for $13 with promo code.",
-      "discount": "$24 off",
+      "code": "DNBUNDLE12",
+      "desc": "Get Windows 11 Pro and Office 2024 Professional Plus bundle for $25 with promo code.",
+      "discount": "Varies",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     },
     {
-      "store": "T-Mobile",
-      "code": "MONTHONUS",
-      "desc": "T-Mobile 5G Home Internet bundle with a free month bill credit using promo code.",
-      "discount": "Free Month",
+      "store": "StackSocial",
+      "code": "DNMACBF",
+      "desc": "Get Microsoft Office 2024 for Mac and a habit tracker with promo code.",
+      "discount": "Varies",
       "expires": 5,
-      "link": "https://www.dealnews.com/T-Mobile-5-G-Home-Internet-Deals-for-From-35-mo-w-free-month-up-to-200-gift-card/22462314.html?iref=rss-c39"
-    },
-    {
-      "store": "Woot!",
-      "code": "WOOTPC20",
-      "desc": "MSI Crosshair i9 16\" Gaming Laptop with RTX 5070 for $1,400 using coupon code.",
-      "discount": "$299 off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/products/MSI/MSI-Crosshair-i9-16-Gaming-Laptop-w-RTX-5070/567713.html?iref=rss-c39"
-    },
-    {
-      "store": "Woot!",
-      "code": "WOOTPC20",
-      "desc": "LG gram Book Core Ultra 5 15\" Touchscreen Laptop for $480 with promo code.",
-      "discount": "Special price",
-      "expires": 7,
-      "link": "https://www.dealnews.com/products/LG/LG-gram-Book-Core-Ultra-5-15-Touchscreen-Laptop/567709.html?iref=rss-c39"
-    },
-    {
-      "store": "Woot!",
-      "code": "WOOTPC20",
-      "desc": "HP OmniBook X Flip Ryzen AI 9 laptop for $1,040 with promo code applied.",
-      "discount": "$339 off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/products/HP/HP-Omni-Book-X-Flip-Ryzen-AI-9-465-16-2-in-1-Touch-Laptop/567705.html?iref=rss-c39"
-    },
-    {
-      "store": "Woot!",
-      "code": "WOOTPC20",
-      "desc": "HP Victus 15-fa2013dx i5 laptop with RTX 3050 for $640 using coupon code.",
-      "discount": "$200 off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/products/HP/HP-Victus-15-fa2013-dx-i5-15-6-Laptop-w-RTX-3050/567700.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
       "store": "StackSocial",
       "code": "FASTDEAL",
-      "desc": "FastestVPN PRO lifetime subscription for 15 devices for $23 using promo code.",
-      "discount": "Major discount",
+      "desc": "Get a FastestVPN PRO lifetime subscription for 15 devices using promo code.",
+      "discount": "Varies",
       "expires": 6,
       "link": "https://www.dealnews.com/Fastest-VPN-PRO-Lifetime-Subscription-for-15-Devices-for-23/22424914.html?iref=rss-c39"
     },
     {
-      "store": "Woot!",
-      "code": "WOOTPC20",
-      "desc": "ASUS V16 Core 5 16\" laptop with RTX 3050 for $720 with promo code.",
-      "discount": "$380 off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/products/ASUS/ASUS-V16-Core-5-210-H-16-Laptop-w-RTX-3050/567694.html?iref=rss-c39"
+      "store": "JQ Chess Studio",
+      "code": "DEALNEWS50",
+      "desc": "Get JQ Chess Studio for Windows for $50 using coupon code at checkout.",
+      "discount": "Varies",
+      "expires": 5,
+      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "DEALNEWS15",
+      "desc": "Get a Microsoft bundle including Windows 11 Pro and Office Professional with promo code.",
+      "discount": "Varies",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
     }
   ]
 }
