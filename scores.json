@@ -1,59 +1,59 @@
 {
-  "generated_at": "2026-12-05T09:30:59.006889+00:00",
+  "generated_at": "2026-12-05T18:31:12.746186+00:00",
   "matches": [
     {
       "competition": "PL",
       "home": "Chelsea FC",
       "away": "Liverpool FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-05T12:30:00Z",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "competition": "PL",
-      "home": "Manchester United FC",
-      "away": "Coventry City FC",
-      "status": "TIMED",
-      "utc_date": "2026-12-05T15:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 3,
+      "away_score": 0
     },
     {
       "competition": "PL",
       "home": "Leeds United FC",
       "away": "Ipswich Town FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-05T15:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "competition": "PL",
       "home": "AFC Bournemouth",
       "away": "Hull City AFC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-05T15:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 2
     },
     {
       "competition": "PL",
       "home": "Aston Villa FC",
       "away": "Crystal Palace FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-05T15:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 3,
+      "away_score": 3
+    },
+    {
+      "competition": "PL",
+      "home": "Manchester United FC",
+      "away": "Coventry City FC",
+      "status": "IN_PLAY",
+      "utc_date": "2026-12-05T16:35:00Z",
+      "home_score": 3,
+      "away_score": 1
     },
     {
       "competition": "PL",
       "home": "Nottingham Forest FC",
       "away": "Brighton & Hove Albion FC",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utc_date": "2026-12-05T17:30:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "competition": "PL",
@@ -175,99 +175,79 @@
   ],
   "predictions": [
     {
-      "home": "Chelsea FC",
-      "away": "Liverpool FC",
-      "prediction": "Liverpool's attacking quality makes them slight favorites, but Chelsea's home advantage could produce a tightly contested encounter."
-    },
-    {
       "home": "Manchester United FC",
       "away": "Coventry City FC",
-      "prediction": "Manchester United are expected to control possession and dominate against a resolute Coventry side looking to exploit counter-attacks."
-    },
-    {
-      "home": "Leeds United FC",
-      "away": "Ipswich Town FC",
-      "prediction": "A competitive clash between two energetic sides that will likely be decided by fine margins in midfield."
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Hull City AFC",
-      "prediction": "Bournemouth's attacking pace at home should give them the upper hand against a determined Hull City team."
-    },
-    {
-      "home": "Aston Villa FC",
-      "away": "Crystal Palace FC",
-      "prediction": "Aston Villa will look to capitalize on home dominance, though Crystal Palace remain dangerous on the break."
+      "prediction": "Manchester United are well-positioned to maintain their advantage and close out a solid home victory."
     },
     {
       "home": "Nottingham Forest FC",
       "away": "Brighton & Hove Albion FC",
-      "prediction": "Brighton's fluid possession football will test Forest's organized defensive structure at the City Ground."
+      "prediction": "A tight encounter is likely to open up as Brighton's attacking quality tests Forest's organized defense."
     },
     {
       "home": "Brentford FC",
       "away": "Manchester City FC",
-      "prediction": "Manchester City's world-class depth and control should give them the advantage against a physical Brentford side."
+      "prediction": "Manchester City's attacking depth should give them the edge despite Brentford's reputation as tricky home opponents."
     },
     {
       "home": "Newcastle United FC",
       "away": "Sunderland AFC",
-      "prediction": "A fierce Tyne-Wear derby where Newcastle's superior quality should shine, though derby intensity always narrows the gap."
+      "prediction": "The passionate Tyne-Wear derby atmosphere favors Newcastle to secure a hard-fought win on home turf."
     },
     {
       "home": "Everton FC",
       "away": "Fulham FC",
-      "prediction": "Everton will aim to leverage their home atmosphere, but Fulham's creative midfield could make this a balanced encounter."
+      "prediction": "Everton's physical approach at Goodison Park could be enough to edge past a technically skilled Fulham side."
     },
     {
       "home": "Tottenham Hotspur FC",
       "away": "Arsenal FC",
-      "prediction": "A high-stakes North London derby expected to feature end-to-end action between two fiercely ambitious attacking sides."
+      "prediction": "A fiercely contested North London derby where Arsenal's tactical cohesion could narrowly outshine Tottenham's attacking flair."
     },
     {
       "home": "Villarreal CF",
       "away": "Sabah FK",
-      "prediction": "Villarreal possess far superior European pedigree and should comfortably dictate the tempo on home soil."
+      "prediction": "Villarreal should control possession comfortably and secure a decisive victory against the European underdogs."
     },
     {
       "home": "Viking FK",
       "away": "Feyenoord Rotterdam",
-      "prediction": "Feyenoord's continental experience and attacking firepower give them the edge in what should be a lively away fixture."
+      "prediction": "Feyenoord's continental pedigree and superior firepower make them clear favorites to take all three points in Norway."
     },
     {
       "home": "FC Barcelona",
       "away": "Manchester City FC",
-      "prediction": "A blockbuster European showdown where midfield mastery and clinical finishing from either side will likely prove decisive."
+      "prediction": "A clash of football titans that promises plenty of goals, with both sides possessing world-class creative talent."
     },
     {
       "home": "Aston Villa FC",
       "away": "Paris Saint-Germain FC",
-      "prediction": "Paris Saint-Germain bring world-class talent, but Villa Park's vibrant atmosphere will present a formidable challenge."
+      "prediction": "Villa Park will provide a hostile atmosphere, but PSG's elite individual quality gives the visitors a slight advantage."
     },
     {
       "home": "FC Bayern M\u00fcnchen",
       "away": "SK Slavia Praha",
-      "prediction": "Bayern Munich are strong favorites at the Allianz Arena and should comfortably control the match with their lethal attack."
+      "prediction": "Bayern Munich are expected to dominate from the outset and claim an emphatic European home triumph."
     },
     {
       "home": "SSC Napoli",
       "away": "Club Brugge KV",
-      "prediction": "Napoli's attacking flair at the Diego Armando Maradona Stadium should give them a distinct advantage over Club Brugge."
+      "prediction": "Napoli's formidable home record and high-tempo attack should prove too much for Club Brugge to handle."
     },
     {
       "home": "AS Roma",
       "away": "Sporting Clube de Portugal",
-      "prediction": "A tactical battle where Roma's solid home record will be tested by Sporting's sharp transition play."
+      "prediction": "A balanced tactical battle where Roma's home support might tip the scales in a low-scoring affair."
     },
     {
       "home": "Manchester United FC",
       "away": "RB Leipzig",
-      "prediction": "A high-tempo clash likely decided by whether Manchester United can contain Leipzig's dynamic pressing and quick transitions."
+      "prediction": "Leipzig's quick transitions will challenge United, but the hosts' firepower at Old Trafford could prove decisive."
     },
     {
       "home": "PAE AEK",
       "away": "Galatasaray SK",
-      "prediction": "An intense atmosphere awaits in Athens, with Galatasaray's attacking depth slightly tipping the balance in their favor."
+      "prediction": "Galatasaray's star-studded lineup faces an intense atmosphere in Athens, setting up a closely matched contest."
     }
   ]
 }
