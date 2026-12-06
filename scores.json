@@ -1,69 +1,6 @@
 {
-  "generated_at": "2026-12-05T18:31:12.746186+00:00",
+  "generated_at": "2026-12-06T00:40:49.352607+00:00",
   "matches": [
-    {
-      "competition": "PL",
-      "home": "Chelsea FC",
-      "away": "Liverpool FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-05T12:30:00Z",
-      "home_score": 3,
-      "away_score": 0
-    },
-    {
-      "competition": "PL",
-      "home": "Leeds United FC",
-      "away": "Ipswich Town FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-05T15:00:00Z",
-      "home_score": 2,
-      "away_score": 1
-    },
-    {
-      "competition": "PL",
-      "home": "AFC Bournemouth",
-      "away": "Hull City AFC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-05T15:00:00Z",
-      "home_score": 0,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Aston Villa FC",
-      "away": "Crystal Palace FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-05T15:00:00Z",
-      "home_score": 3,
-      "away_score": 3
-    },
-    {
-      "competition": "PL",
-      "home": "Manchester United FC",
-      "away": "Coventry City FC",
-      "status": "IN_PLAY",
-      "utc_date": "2026-12-05T16:35:00Z",
-      "home_score": 3,
-      "away_score": 1
-    },
-    {
-      "competition": "PL",
-      "home": "Nottingham Forest FC",
-      "away": "Brighton & Hove Albion FC",
-      "status": "IN_PLAY",
-      "utc_date": "2026-12-05T17:30:00Z",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
-      "competition": "PL",
-      "home": "Brentford FC",
-      "away": "Manchester City FC",
-      "status": "TIMED",
-      "utc_date": "2026-12-05T20:00:00Z",
-      "home_score": null,
-      "away_score": null
-    },
     {
       "competition": "PL",
       "home": "Newcastle United FC",
@@ -171,83 +108,194 @@
       "utc_date": "2026-12-08T20:00:00Z",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "Real Betis Balompi\u00e9",
+      "away": "Como 1907",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T17:45:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "\u0160K Slovan Bratislava",
+      "away": "FK Shakhtar Donetsk",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T17:45:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "Arsenal FC",
+      "away": "Real Madrid CF",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T20:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "Borussia Dortmund",
+      "away": "FC Internazionale Milano",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T20:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "PSV",
+      "away": "Club Atl\u00e9tico de Madrid",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T20:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "Liverpool FC",
+      "away": "FC Porto",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T20:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "Racing Club de Lens",
+      "away": "FK Bod\u00f8/Glimt",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T20:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "LASK Linz",
+      "away": "Fenerbah\u00e7e SK",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T20:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "CL",
+      "home": "VfB Stuttgart",
+      "away": "Lille OSC",
+      "status": "TIMED",
+      "utc_date": "2026-12-09T20:00:00Z",
+      "home_score": null,
+      "away_score": null
     }
   ],
   "predictions": [
     {
-      "home": "Manchester United FC",
-      "away": "Coventry City FC",
-      "prediction": "Manchester United are well-positioned to maintain their advantage and close out a solid home victory."
-    },
-    {
-      "home": "Nottingham Forest FC",
-      "away": "Brighton & Hove Albion FC",
-      "prediction": "A tight encounter is likely to open up as Brighton's attacking quality tests Forest's organized defense."
-    },
-    {
-      "home": "Brentford FC",
-      "away": "Manchester City FC",
-      "prediction": "Manchester City's attacking depth should give them the edge despite Brentford's reputation as tricky home opponents."
-    },
-    {
       "home": "Newcastle United FC",
       "away": "Sunderland AFC",
-      "prediction": "The passionate Tyne-Wear derby atmosphere favors Newcastle to secure a hard-fought win on home turf."
+      "prediction": "Newcastle's formidable home presence gives them the edge in a fiercely contested Tyne-Wear derby."
     },
     {
       "home": "Everton FC",
       "away": "Fulham FC",
-      "prediction": "Everton's physical approach at Goodison Park could be enough to edge past a technically skilled Fulham side."
+      "prediction": "A tightly matched tactical encounter is expected, with Everton aiming to capitalize on home advantage."
     },
     {
       "home": "Tottenham Hotspur FC",
       "away": "Arsenal FC",
-      "prediction": "A fiercely contested North London derby where Arsenal's tactical cohesion could narrowly outshine Tottenham's attacking flair."
+      "prediction": "The North London derby promises intense attacking football, with Arsenal slightly favored on recent consistency."
     },
     {
       "home": "Villarreal CF",
       "away": "Sabah FK",
-      "prediction": "Villarreal should control possession comfortably and secure a decisive victory against the European underdogs."
+      "prediction": "Villarreal's European pedigree and attacking depth should secure them a comfortable home victory."
     },
     {
       "home": "Viking FK",
       "away": "Feyenoord Rotterdam",
-      "prediction": "Feyenoord's continental pedigree and superior firepower make them clear favorites to take all three points in Norway."
+      "prediction": "Feyenoord's quality and continental experience make them favorites against an energetic Viking side."
     },
     {
       "home": "FC Barcelona",
       "away": "Manchester City FC",
-      "prediction": "A clash of football titans that promises plenty of goals, with both sides possessing world-class creative talent."
+      "prediction": "A heavyweight clash likely to deliver high-tempo possession football, with both teams capable of winning."
     },
     {
       "home": "Aston Villa FC",
       "away": "Paris Saint-Germain FC",
-      "prediction": "Villa Park will provide a hostile atmosphere, but PSG's elite individual quality gives the visitors a slight advantage."
+      "prediction": "Aston Villa's intense pressing at Villa Park will provide a severe test for PSG's star-studded lineup."
     },
     {
       "home": "FC Bayern M\u00fcnchen",
       "away": "SK Slavia Praha",
-      "prediction": "Bayern Munich are expected to dominate from the outset and claim an emphatic European home triumph."
+      "prediction": "Bayern Munich's overwhelming attacking firepower makes them strong favorites at the Allianz Arena."
     },
     {
       "home": "SSC Napoli",
       "away": "Club Brugge KV",
-      "prediction": "Napoli's formidable home record and high-tempo attack should prove too much for Club Brugge to handle."
+      "prediction": "Napoli should dictate tempo and dominate chances at the Stadio Diego Armando Maradona."
     },
     {
       "home": "AS Roma",
       "away": "Sporting Clube de Portugal",
-      "prediction": "A balanced tactical battle where Roma's home support might tip the scales in a low-scoring affair."
+      "prediction": "A balanced tactical battle where Roma's home support could prove decisive against dynamic Sporting."
     },
     {
       "home": "Manchester United FC",
       "away": "RB Leipzig",
-      "prediction": "Leipzig's quick transitions will challenge United, but the hosts' firepower at Old Trafford could prove decisive."
+      "prediction": "An open and transitional contest where Manchester United look to exploit Leipzig's high defensive line."
     },
     {
       "home": "PAE AEK",
       "away": "Galatasaray SK",
-      "prediction": "Galatasaray's star-studded lineup faces an intense atmosphere in Athens, setting up a closely matched contest."
+      "prediction": "A heated regional clash that promises intense midfield battles and very fine margins."
+    },
+    {
+      "home": "Real Betis Balompi\u00e9",
+      "away": "Como 1907",
+      "prediction": "Betis's creative flair and European experience give them the upper hand in Seville."
+    },
+    {
+      "home": "\u0160K Slovan Bratislava",
+      "away": "FK Shakhtar Donetsk",
+      "prediction": "Shakhtar Donetsk's technical superiority should give them the advantage in this competitive away fixture."
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Real Madrid CF",
+      "prediction": "A marquee showdown likely decided by clinical finishing, with Real Madrid testing Arsenal's defensive discipline."
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "FC Internazionale Milano",
+      "prediction": "Dortmund's electric home crowd will push them forward against Inter's organized, resilient structure."
+    },
+    {
+      "home": "PSV",
+      "away": "Club Atl\u00e9tico de Madrid",
+      "prediction": "PSV's free-flowing attack meets Atl\u00e9tico's trademark defensive resilience in an intriguing stylistic clash."
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "FC Porto",
+      "prediction": "Liverpool's relentless pressing at Anfield will likely pose significant problems for Porto's backline."
+    },
+    {
+      "home": "Racing Club de Lens",
+      "away": "FK Bod\u00f8/Glimt",
+      "prediction": "Lens will look to utilize their strong home atmosphere to outwork a spirited Bod\u00f8/Glimt side."
+    },
+    {
+      "home": "LASK Linz",
+      "away": "Fenerbah\u00e7e SK",
+      "prediction": "Fenerbah\u00e7e's experienced squad possesses the attacking quality required to claim an away victory."
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "Lille OSC",
+      "prediction": "Stuttgart's sharp offensive momentum should give them a slight edge in an entertaining matchup."
     }
   ]
 }
