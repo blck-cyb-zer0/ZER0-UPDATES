@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:52:08.367079+00:00",
+  "generated_at": "2026-12-06T14:50:52.780144+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -15,101 +15,90 @@
     {
       "cat": "Tech",
       "hot": true,
-      "title": "LG gram 14\" Laptop",
-      "desc": "Intel Core i5 14\u2011inch laptop for $400 with free shipping.",
-      "now": 400,
-      "was": 800,
+      "title": "Jomgand K15 Portable Car Jump Starter",
+      "desc": "Compact 2500A jump starter for cars, priced at $24 with free Prime shipping.",
+      "now": 24,
+      "was": 79,
       "expires": 5,
-      "link": "https://www.dealnews.com/LG-gram-Book-Intel-Core-5-Series-3-14-Laptop-for-400-free-shipping/22467168.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796482099-product-trimmed.jpg?h=191&w=250"
+      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796390058-draftworks_img_0ilerhn9e6g9ahaplec.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Tech",
+      "hot": false,
+      "title": "Jaszdot 32\" Android Digital Signage Kiosk",
+      "desc": "Large touchscreen display for businesses, available for $549 with free shipping.",
+      "now": 549,
+      "was": 749,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-inch-Android-Digital-Signage-Touch-Screen-Display/542293.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795019720-draftworks_img_866b7gdm19u45hdeehc.jpeg?h=250&w=209"
+    },
+    {
+      "cat": "Tech",
+      "hot": false,
+      "title": "Magic Jimmy Spark AI 3D Printer",
+      "desc": "AI\u2011enhanced desktop 3\u2011D printer offered at $184, includes free shipping.",
+      "now": 184,
+      "was": 299,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Magic-Jimmy/Magic-Jimmy-Spark-AI-3-D-Printer/564939.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795188359-draftworks_img_45u60p43bt7s0gcpncj.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Tech",
+      "hot": true,
+      "title": "SeekBox S3 Pro 4K Android Streaming Box",
+      "desc": "Stream 4K content on TV with this Android box for $159, free US shipping.",
+      "now": 159,
+      "was": 199,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795707238-seekbox_set_s3_pro.png?h=141&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": false,
+      "title": "2.5HP Incline Under\u2011Desk Treadmill",
+      "desc": "Foldable treadmill fits under desk, sold for $94 with free shipping.",
+      "now": 94,
+      "was": 199,
+      "expires": 5,
+      "link": "https://www.dealnews.com/2-5-HP-Incline-Under-Desk-Treadmill-for-94-free-shipping/22465039.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795793200-draftworks_img_qtpo143g8arr9kenppf.jpeg?h=250&w=200"
+    },
+    {
+      "cat": "Other",
+      "hot": false,
+      "title": "Lilyeve Growturn Hair Growth Care Set",
+      "desc": "Complete hair\u2011care regimen for $92.20, includes shampoo, serum, and conditioner.",
+      "now": 92.2,
+      "was": 149,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Lilyeve-Growturn-Hair-Growth-Care-Set-for-92-20-free-shipping/22464566.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796379324-draftworks_img_r9lb6c9ifnjp0iceaib.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Tech",
+      "hot": true,
+      "title": "Cadothy Amaze 5 Pro Live Streaming Studio",
+      "desc": "Professional streaming suite with camera and lighting for $2,374, free shipping.",
+      "now": 2374,
+      "was": 3499,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Cadothy/Cadothy-Amaze-5-Pro-Live-Streaming-Studio/566986.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795702491-draftworks_img_aibeb67bofinbjdgpgj.jpeg?h=250&w=250"
     },
     {
       "cat": "Audio",
-      "hot": true,
-      "title": "Samsung HW\u2011Q990H Soundbar Bundle",
-      "desc": "Dolby Atmos soundbar with subwoofer and rear speakers for $858.",
-      "now": 858,
-      "was": 1200,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Samsung-HW-Q990-H-Dolby-Atmos-Soundbar-w-Subwoofer-Rear-Speakers-for-858-free-shipping-w-Prime/22402945.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1794826533-product-trimmed.jpg?h=137&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": true,
-      "title": "LG Washer & Dryer Bundle",
-      "desc": "4.1\u2011cu\u202fft top\u2011load washer plus 7.3\u2011cu\u202fft dryer for $960, delivery included.",
-      "now": 960,
-      "was": 1400,
-      "expires": 5,
-      "link": "https://www.dealnews.com/LG-4-1-Cu-Ft-Top-Load-Washer-w-7-3-Cu-Ft-Electric-Dryer-for-960-40-delivery-or-free-pickup/22467167.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796481965-product-trimmed.png?h=166&w=250"
-    },
-    {
-      "cat": "Outdoors",
       "hot": false,
-      "title": "30\" Propane Torch Weed Burner",
-      "desc": "Heavy\u2011duty propane torch for clearing weeds, priced at $9.",
-      "now": 9,
-      "was": 20,
+      "title": "JHS Angry Charlie V3 Guitar Drive Pedal",
+      "desc": "Versatile 3\u2011channel drive pedal for guitar, priced at $149, includes free shipping.",
+      "now": 149,
+      "was": 199,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Koackl/Koackl-30-Propane-Torch-Weed-Burner/513329.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1793117540-product-trimmed.jpg?h=213&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "Magnetic Door Catch 12\u2011Pack",
-      "desc": "12 magnetic door catches for $14 with free Prime shipping.",
-      "now": 14,
-      "was": 25,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Magnetic-Door-Catch-12-Pack-for-14-free-shipping-w-Prime/22467160.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1790261319-61n0yhz4g5l.jpg?h=250&w=249"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "Quilted Northern Mega Toilet Paper 18\u2011Pack",
-      "desc": "Ultra\u2011soft strong toilet paper, 18 rolls for $11.",
-      "now": 11,
-      "was": 18,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Quilted-Northern-Ultra-Soft-Strong-Mega-Toilet-Paper-18-Pack-for-11-w-Sub-Save-free-shipping-w-Prime/22467159.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1792857886-product-trimmed.jpg?h=250&w=238"
-    },
-    {
-      "cat": "Outdoors",
-      "hot": false,
-      "title": "58\" Waterproof Gas Grill Cover",
-      "desc": "Heavy\u2011duty grill cover for $10, free Prime shipping.",
-      "now": 10,
-      "was": 20,
-      "expires": 5,
-      "link": "https://www.dealnews.com/58-Waterproof-Gas-Grill-Cover-for-10-free-shipping-w-Prime/22467158.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1793177030-product-trimmed.jpg?h=221&w=250"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Govee H5074 Bluetooth Thermometer",
-      "desc": "Bluetooth thermometer and hygrometer for $14, Prime free shipping.",
-      "now": 14,
-      "was": 25,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Govee/Govee-H5074-Bluetooth-Thermometer-Hygrometer/547802.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1792589275-61mmgxfcmwl.jpg?h=250&w=250"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Vlogging Camera with 180\u00b0 Lens",
-      "desc": "Compact vlogging camera featuring rotating lens, priced at $31.",
-      "now": 31,
-      "was": 60,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Vlogging-Camera-w-180-Rotating-Lens-for-31-free-shipping-w-Prime/22467155.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1791973533-product-trimmed.jpg?h=250&w=114"
+      "link": "https://www.dealnews.com/JHS-Angry-Charlie-V3-Channel-Drive-Pedal-for-149-free-shipping/22403945.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1794873218-432862b201pocjgnfoqmzuwz3maqr7hh7lehxgbl.jpg?h=131&w=250"
     }
   ]
 }
