@@ -1,145 +1,124 @@
 {
-  "generated_at": "2026-12-06T06:44:10.410016+00:00",
+  "generated_at": "2026-12-06T20:07:55.234768+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "OpenAI and Anthropic address newfound cryptography vulnerabilities",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research regarding cryptography vulnerabilities that recently set off alarm bells at federal security agencies. However, the companies noted that these issues are not an immediate threat.",
+      "title": "Motional CEO Discusses Robotaxis and AI",
+      "summary": "The Motional CEO recently discussed the future of autonomous transportation, highlighting the expanding role of artificial intelligence and Hyundai's involvement in scaling robotaxi operations for broader commercial deployment and future mobility markets.",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "Pangram CEO Admits AI Detector Is Not Infallible",
+      "summary": "Max Spero, CEO of Pangram, stated that people should avoid treating his startup's artificial intelligence detection software as completely infallible, emphasizing the technological limitations inherent in current automated content verification tools.",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+    },
+    {
+      "cat": "Tech",
+      "title": "OpenAI and Anthropic Address Cryptography Vulnerabilities",
+      "summary": "OpenAI and Anthropic issued a joint statement regarding newly discovered research into cryptography weaknesses that previously raised alarms within federal security agencies, though both companies noted they do not pose an immediate threat.",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
     },
     {
       "cat": "Tech",
-      "title": "YouTube excludes fully AI tracks from payouts",
-      "summary": "YouTube announced it is cutting off fully artificial intelligence-generated music tracks from its subscription payouts. Despite this significant policy change regarding monetization, the platform stopped short of entirely removing such content from its site.",
+      "title": "YouTube Cuts Fully AI Tracks From Payouts",
+      "summary": "YouTube announced plans to exclude fully artificial intelligence-generated music tracks from its subscription revenue payouts, joining other streaming platforms taking measures regarding royalty distribution for synthetic audio content.",
       "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "Nvidia CEO Jensen Huang testifies before Congress",
-      "summary": "During a closed-door congressional testimony, Nvidia CEO Jensen Huang repeatedly avoided direct answers. Records show he stated that he did not recall information 138 times and claimed that he did not know the answers 122 times.",
+      "title": "Nvidia CEO Testifies Before Congress",
+      "summary": "During a closed-door congressional testimony regarding regulatory scrutiny, Nvidia CEO Jensen Huang repeatedly responded with statements indicating a lack of recollection or knowledge to specific questioning from lawmakers.",
       "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
     },
     {
       "cat": "Tech",
-      "title": "Pebble launches AI-powered smart ring",
-      "summary": "Pebble has introduced the Index 01 ring, priced at $75, designed to bring artificial intelligence agents directly to your fingertips. The wearable device is capable of taking notes and setting reminders even for users who choose not to utilize AI.",
-      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
-    },
-    {
-      "cat": "Tech",
-      "title": "Nvidia faults leadership in new SEC filing",
-      "summary": "In a recent SEC filing explaining why its quarterly report is running late, Nvidia pointed the finger at its own bosses. The company cited an underlying problem with the leadership tone at the top as the investigation into CEO Jensen Huang continues.",
+      "title": "Nvidia Cites Leadership Issues in SEC Filing",
+      "summary": "In a recent filing with the Securities and Exchange Commission explaining a delayed quarterly report, Nvidia pointed to internal management concerns and leadership culture issues as factors contributing to the delay.",
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI reports massive annualized revenue",
-      "summary": "OpenAI's annualized revenue is reportedly hovering around $50 billion. While revenue appeared stagnant for the quarter due to billing issues with new frontier models, the company noted that its advertising revenue may be showing signs of improvement.",
+      "title": "OpenAI Annualized Revenue Hovers Around $50 Billion",
+      "summary": "OpenAI's annualized revenue reportedly remains near fifty billion dollars, with quarterly revenue holding steady amid ongoing billing adjustments for new frontier models and potential improvements in advertising income streams.",
       "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "TSMC expands Arizona factory investment",
-      "summary": "Driven by soaring global demand for semiconductors, TSMC is pumping an additional $100 billion into the construction and expansion of its major new manufacturing facility located in Arizona to help supply the thirsty tech market.",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
-    },
-    {
-      "cat": "Tech",
-      "title": "OpenAI restricts independent lab evaluators",
-      "summary": "OpenAI is facing criticism over its pilot program for hosting independent evaluators in its lab. An executive from Apollo Research reported that the company is actively restricting these external experts, leading to early complaints.",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800"
+      "title": "YouTube Demonetizes Artificial Intelligence Music",
+      "summary": "YouTube is removing fully artificial intelligence-generated music from its monetization and royalty pools, while also introducing a new likeness detection tool designed to flag unauthorized AI imitations of artists' voices.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Business",
-      "title": "India clarifies tax playbook for global investors",
-      "summary": "Following a notable setback involving Tiger Global and months of intensive industry lobbying, India has finally provided clearer guidelines on how overseas investors can properly claim tax treaty benefits within the country.",
-      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024"
-    },
-    {
-      "cat": "Business",
-      "title": "Brooklyn art space faces backlash over party",
-      "summary": "Pioneer Works, a non-profit arts venue in Brooklyn, faced intense backlash and was forced to issue an apology after hosting Palantir's holiday party. The controversy led to canceled events and vocal protests from resident artists.",
+      "title": "Brooklyn Art Space Faces Backlash Over Palantir Party",
+      "summary": "Pioneer Works, a non-profit arts venue in Brooklyn, faced severe criticism and was forced to issue an apology after hosting a holiday party for Palantir, leading to canceled events and backlash from local artists.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "AI firms identify internet cryptography weaknesses",
-      "summary": "OpenAI and Anthropic issued a joint statement revealing they independently discovered mathematical flaws in foundational internet cryptography. The frontier AI companies immediately disclosed these underlying security weaknesses to the United States government.",
+      "title": "Fortnite Launches Infinite Mode With New Mechanics",
+      "summary": "Epic Games has introduced a new era for Fortnite called Fortnite Infinite, allowing players who win a battle royale match to carry their previous loadout directly into a subsequent live match.",
+      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "OpenAI and Anthropic Find Internet Cryptography Weaknesses",
+      "summary": "OpenAI and Anthropic released a joint statement revealing they independently identified fundamental mathematical weaknesses in underlying internet cryptography systems and promptly disclosed these security flaws to the United States government.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Chamberlain updates terms to allow data use",
-      "summary": "Chamberlain Group, which manufactures a vast majority of garage door openers, is updating its terms of service. The new policy grants the company a permanent license to consumer data, raising concerns about potential AI training usage.",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
       "cat": "Science",
-      "title": "China tests advanced space weapon",
-      "summary": "A United States official revealed that China has recently tested a completely new kind of space weapon. According to the official assessment, this capability is advanced and is something the United States has not yet developed or tested.",
+      "title": "China Tests Advanced Space Weapon System",
+      "summary": "A United States official reported that China recently conducted a test involving a new type of space weapon capability that the United States military has not yet developed or tested.",
       "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Researchers highlight TikTok algorithm concerns",
-      "summary": "Researchers warn that TikTok's recommendation algorithm frequently draws teenagers into troubling rabbit holes. According to the findings, roughly one in four videos recommended to young users directly violated the platform's own safety policies.",
+      "title": "Researchers Highlight TikTok Algorithmic Content Concerns",
+      "summary": "Researchers report that a significant portion of video recommendations provided to young users on TikTok frequently violate the platform's established safety policies regarding sensitive topics and teenage well-being.",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "California mandates human agents for customers",
-      "summary": "Starting in 2027, California will require large companies to provide access to a real human agent within 15 minutes or schedule a call, offering a welcome relief to consumers who are continually frustrated by automated chatbots.",
+      "title": "California Law Grants Right to Human Agent",
+      "summary": "Starting in 2027, a new California regulation will require large companies to connect chatbot-weary customers with a real human representative within fifteen minutes or provide a scheduled call option.",
       "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
     },
     {
-      "cat": "Business",
-      "title": "Robo-soldier startup faces internal collapse",
-      "summary": "A military robotics startup is imploding following the firing of a co-founder and repeated missed payrolls. A lawsuit filed by the co-founder has accused the company's chief executive officer of operating as a serial fraudster.",
-      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
-    },
-    {
       "cat": "Tech",
-      "title": "Google Chrome to drop popular certificates",
-      "summary": "Google is rapidly accelerating its timeline for post-quantum security measures. The tech giant announced that the Chrome browser will officially stop trusting popular HTTPS security certificates starting in March.",
+      "title": "Chrome to Drop Trust in Certain HTTPS Certificates",
+      "summary": "Google is accelerating its timeline for post-quantum security measures by announcing that the Chrome browser will stop trusting specific popular HTTPS certificates starting in March.",
       "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Report questions FDA pursuit of split MMR vaccine",
-      "summary": "A new report indicates that the FDA is pursuing the separation of the MMR vaccine into individual shots. Critics point out that this concept is rooted entirely in debunked anti-vaccine misinformation rather than scientific necessity.",
+      "title": "FDA Pursues Splitting MMR Vaccine Based on Reports",
+      "summary": "Federal health authorities are reportedly pursuing the idea of splitting the combined measles, mumps, and rubella vaccine into separate shots, a concept that critics note stems from long-standing anti-vaccine misinformation.",
       "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "European Space Agency seeks human flight program",
-      "summary": "The European Space Agency is actively working to establish its own independent human spaceflight program. Officials warn that without this initiative, there is massive uncertainty regarding Europe's future in crewed space exploration.",
+      "title": "European Space Agency Seeks Independent Human Program",
+      "summary": "The European Space Agency is actively working to establish its own independent human spaceflight program to address growing uncertainties regarding Europe's long-term future in crewed space exploration missions.",
       "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "Robot dogs and drones win DARPA challenge",
-      "summary": "A university research team successfully utilized a combination of autonomous robot dogs and aerial drones to win DARPA's disaster triage challenge, effectively demonstrating how technology can help quickly prioritize medical treatment.",
-      "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
     }
   ]
 }
