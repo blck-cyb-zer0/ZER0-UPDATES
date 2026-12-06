@@ -1,114 +1,74 @@
 {
-  "generated_at": "2026-12-05T20:09:05.233720+00:00",
+  "generated_at": "2026-12-06T06:44:59.646615+00:00",
   "coupons": [
     {
       "store": "Amazon",
-      "code": "QCKYYQ33",
-      "desc": "Animal Christmas Tree Ornament Set",
-      "discount": "$13.50 off",
+      "code": "VVLFAXN9",
+      "desc": "Save $9.90 on Baleine Christmas Light Storage Bag.",
+      "discount": "$9.90 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Animal-Christmas-Tree-Ornament-Set-for-13-free-shipping-w-Prime/22462500.html?iref=rss"
+      "link": "https://www.dealnews.com/Baleine-Christmas-Light-Storage-Bag-for-23-free-shipping-w-Prime/22464615.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "ASDF888",
-      "desc": "2.5HP Incline Under Desk Treadmill",
-      "discount": "$16.66 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/2-5-HP-Incline-Under-Desk-Treadmill-for-94-free-shipping/22465039.html?iref=rss"
+      "code": "X8DASEQL",
+      "desc": "Save 30% on Baleine Garment Travel Bag.",
+      "discount": "30% off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/products/Baleine/Baleine-Garment-Travel-Bag/568025.html?iref=rss"
     },
     {
-      "store": "Amazon",
-      "code": "NL38O0EY",
-      "desc": "Kids' Video Walkie Talkies",
-      "discount": "$10.96 off",
+      "store": "LoomBasics",
+      "code": "RX14",
+      "desc": "Save $86 on two Cozy Textured Waffle Quarter-Zip Polo Shirts.",
+      "discount": "$86 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Kids-Video-Walkie-Talkies-for-16-free-shipping-w-Prime/22465389.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "NMUEA1BJ",
-      "desc": "HoverAir X1 ProMax Drone",
-      "discount": "$209.70 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Hover-Air-X1-Pro-Max-Drone-for-489-30-free-shipping/22458897.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "Y6O25D6A",
-      "desc": "140W 4-Port USB-C Fast Charger with 5ft Cable",
-      "discount": "$19.80 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-40-free-shipping/22462474.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "XDOG89QT",
-      "desc": "Jaszdot 32\" Portable Digital Signage Display on Wheels",
-      "discount": "$449 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-43-Floor-Standing-Digital-Signage-Display/529399.html?iref=rss"
+      "link": "https://www.dealnews.com/Cozy-Textured-Waffle-Quarter-Zip-Polo-Shirt-for-2-for-14-18-shipping/22464727.html?iref=rss"
     },
     {
       "store": "Woot",
       "code": "WOOTPC20",
-      "desc": "Extra discount on select laptops in sale",
+      "desc": "Take an extra 20% off all laptops in the sale.",
       "discount": "20% off",
-      "expires": 5,
+      "expires": 4,
       "link": "https://www.dealnews.com/Woot-Big-Laptop-Deals-Up-to-33-off-extra-20-off-free-shipping-w-Prime/22462023.html?iref=rss"
     },
     {
-      "store": "Nike",
-      "code": "CYBER",
-      "desc": "Nike Men's Giannis Immortality 5 Basketball Shoes",
-      "discount": "Discount at checkout",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-Giannis-Immortality-5-Basketball-Shoes-for-42-free-shipping-w-50/22467232.html?iref=rss"
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159.",
+      "discount": "$140 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss"
     },
     {
-      "store": "Nike",
-      "code": "CYBER",
-      "desc": "Nike Men's ReactX Rejuven8 Shoes",
-      "discount": "Discount at checkout",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-React-X-Rejuven8-Shoes-for-30-free-shipping-w-50/22467223.html?iref=rss"
+      "store": "Giftshire",
+      "code": "GSOFF-NEWS22",
+      "desc": "Get an extra 22% off personalized gifts on top of 20% sitewide sale.",
+      "discount": "22% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Giftshire-Christmas-Personalized-Gifts-Sale-20-off-sitewide-extra-22-off-free-w-qualifying-orders/22462096.html?iref=rss"
+    },
+    {
+      "store": "LEION",
+      "code": "HEY2BF",
+      "desc": "Save $150 on Leion Hey2 AR Translation Glasses.",
+      "discount": "$150 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Leion-Hey2-AR-Translation-Glasses-for-399-free-shipping/22431285.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
-      "code": "Y7MGS9UM",
-      "desc": "Mavis's Diary 3-Foot Artificial Cedar Tree 2-Pack",
-      "discount": "$32 off",
+      "code": "8741WTL0",
+      "desc": "Save $40 on Smart Bracelet Fitness Tracker.",
+      "discount": "$40 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Maviss-Diary-3-Foot-Artificial-Cedar-Tree-2-Pack-for-48-free-shipping/22455464.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "CYBER",
-      "desc": "Nike Jordan Airborne Festival Bag",
-      "discount": "Discount at checkout",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Jordan-Airborne-Festival-Bag-for-13-free-shipping-w-50/22467222.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "CYBER",
-      "desc": "Nike Skills Basketball",
-      "discount": "Discount at checkout",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Skills-Basketball-for-10-free-shipping-w-50/22467221.html?iref=rss"
-    },
-    {
-      "store": "Under Armour",
-      "code": "EXTRA20",
-      "desc": "Under Armour Men's Commit 4 Wide Shoes",
-      "discount": "20% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Under-Armour-Mens-Commit-4-Wide-4-E-Shoes-for-25-free-shipping/22467207.html?iref=rss"
+      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-40-free-shipping/22458886.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "NL38O0EY",
-      "desc": "Kids' Video Walkie Talkies",
+      "desc": "Save $10.96 on Kids' Video Walkie Talkies.",
       "discount": "$10.96 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Kids-Video-Walkie-Talkies-for-16-free-shipping-w-Prime/22465389.html?iref=rss-c142"
@@ -116,7 +76,7 @@
     {
       "store": "Amazon",
       "code": "Y6O25D6A",
-      "desc": "140W 4-Port USB-C Fast Charger with 5ft Cable",
+      "desc": "Save $19.80 on 140W 4-Port USB-C Fast Charger with 5ft Cable.",
       "discount": "$19.80 off",
       "expires": 5,
       "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-40-free-shipping/22462474.html?iref=rss-c142"
@@ -124,122 +84,98 @@
     {
       "store": "Amazon",
       "code": "JGK15P2611",
-      "desc": "Jomgand K15 2500A Portable Car Battery Jump Starter",
+      "desc": "Save $25.97 on Jomgand K15 Portable Car Battery Jump Starter.",
       "discount": "$25.97 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
     },
     {
-      "store": "Woot",
-      "code": "HOLIDAYHAUL",
-      "desc": "Select daily deals during Holiday Haul",
-      "discount": "30% off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22464462.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
     },
     {
-      "store": "Amazon",
-      "code": "GY0MO1FM",
-      "desc": "25W 3-in-1 Qi2.2 Magnetic Travel Charging Station",
-      "discount": "$36 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/25-W-3-in-1-Qi2-2-Magnetic-Travel-Charging-Station-for-24-free-shipping-w-Prime/22458901.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Singles Day orders over $15",
-      "discount": "$3 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "store": "eBay",
+      "code": "NICEFIND10",
+      "desc": "Take 10% off eligible new and open-box electronics.",
+      "discount": "10% off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142"
     },
     {
       "store": "Samsung",
       "code": "PAYPAL75",
-      "desc": "Select Galaxy device orders of $750 or more with PayPal",
+      "desc": "Take an extra $75 off select Galaxy device orders of $750 or more.",
       "discount": "$75 off",
-      "expires": 5,
+      "expires": 4,
       "link": "https://www.dealnews.com/Samsung-Cyber-Week-Phone-Deals-Up-to-1-075-off-w-trade-in-free-delivery/22466958.html?iref=rss-c142"
     },
     {
       "store": "Woot",
       "code": "HOLIDAYHAUL",
-      "desc": "Daily deals during Woot Holiday Haul",
+      "desc": "Take an extra 30% off daily deals for new customers.",
       "discount": "30% off",
-      "expires": 5,
+      "expires": 3,
       "link": "https://www.dealnews.com/Woot-Holiday-Haul-Deals-Extra-30-off-free-shipping-w-Prime/22466916.html?iref=rss-c142"
     },
     {
       "store": "Woot",
       "code": "WOOTPC20",
-      "desc": "Laptops in sale event",
+      "desc": "Take an extra 20% off all laptops in the sale.",
       "discount": "20% off",
-      "expires": 5,
+      "expires": 4,
       "link": "https://www.dealnews.com/Woot-Big-Laptop-Deals-Up-to-33-off-extra-20-off-free-shipping-w-Prime/22462023.html?iref=rss-c39"
     },
     {
-      "store": "StackSocial",
-      "code": "FASTDEAL",
-      "desc": "FastestVPN PRO Lifetime Subscription for 15 Devices",
-      "discount": "Discounted to $22.97",
+      "store": "Digitalkeysbox",
+      "code": "DNBUNDLE",
+      "desc": "Get three Microsoft software products for $16.99.",
+      "discount": "Bundle discount",
       "expires": 5,
-      "link": "https://www.dealnews.com/Fastest-VPN-PRO-Lifetime-Subscription-for-15-Devices-for-23/22424914.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
     },
     {
       "store": "Woot",
       "code": "WOOTPC20",
-      "desc": "MSI Crosshair i9 16\" Gaming Laptop w/ RTX 5070",
-      "discount": "20% off",
-      "expires": 5,
+      "desc": "Get MSI Crosshair 16 gaming laptop for $1,400 with promo code.",
+      "discount": "$299 off",
+      "expires": 4,
       "link": "https://www.dealnews.com/products/MSI/MSI-Crosshair-i9-16-Gaming-Laptop-w-RTX-5070/567713.html?iref=rss-c39"
     },
     {
-      "store": "Woot",
-      "code": "TENOFFCARD",
-      "desc": "Amazon Basics 64GB microSDXC Memory Card 2-Pack w/ Adapter",
-      "discount": "$10 off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Amazon-Basics-64-GB-micro-SDXC-Memory-Card-2-Pack-w-Adapter-for-18-free-shipping-w-Prime/22466938.html?iref=rss-c39"
+      "store": "Digitalkeysbox",
+      "code": "DNMACBF",
+      "desc": "Get Microsoft Office 2024 for Mac and planner bundle for $13.",
+      "discount": "$37 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
       "store": "Woot",
       "code": "HOLIDAYHAUL",
-      "desc": "Apple iPad Magic Keyboard Cases",
-      "discount": "30% off",
-      "expires": 5,
+      "desc": "Drop starting prices on Apple iPad Magic Keyboard cases to $90.",
+      "discount": "Extra savings",
+      "expires": 3,
       "link": "https://www.dealnews.com/Apple-iPad-Magic-Keyboard-Cases-Deals-at-Woot-for-from-90-free-shipping-w-Prime/22464687.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNVSPRO26",
-      "desc": "Microsoft Visual Studio 2026 Professional Lifetime License",
-      "discount": "Discounted to $29.99",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Visual-Studio-2026-Professional-Lifetime-License-1-PC-for-30-digital-delivery/22411062.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
       "code": "DNBUNDLE12",
-      "desc": "Microsoft Windows 11 Pro + Office Professional Plus 2024 Bundle",
-      "discount": "Discounted to $25",
+      "desc": "Get Windows 11 Pro, Office 2024, and Budget Planner for $25.",
+      "discount": "$12 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "BF1299",
-      "desc": "Microsoft Windows 11 Pro + Office Professional 2024 Bundle",
-      "discount": "Discounted to $12.99",
+      "desc": "Upgrade PC with Windows 11 Pro and Office 2024 for $12.99.",
+      "discount": "$24 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Microsoft Bundle: Windows 11 Pro + Office Professional 2024 + Visio",
-      "discount": "Discounted to $14.99",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
     }
   ]
 }
