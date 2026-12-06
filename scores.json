@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-06T08:23:05.376926+00:00",
+  "generated_at": "2026-12-06T17:20:52.225741+00:00",
   "matches": [
     {
       "competition": "PL",
       "home": "Newcastle United FC",
       "away": "Sunderland AFC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-06T14:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 1
     },
     {
       "competition": "PL",
       "home": "Everton FC",
       "away": "Fulham FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-06T14:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "competition": "PL",
       "home": "Tottenham Hotspur FC",
       "away": "Arsenal FC",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "utc_date": "2026-12-06T16:30:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 1,
+      "away_score": 0
     },
     {
       "competition": "CL",
@@ -193,109 +193,99 @@
   ],
   "predictions": [
     {
-      "home": "Newcastle United FC",
-      "away": "Sunderland AFC",
-      "prediction": "Newcastle's home dominance and superior top-flight pedigree give them a decisive edge in this heated Tyne-Wear derby."
-    },
-    {
-      "home": "Everton FC",
-      "away": "Fulham FC",
-      "prediction": "Expect a tightly contested battle where Everton's physical presence at home could narrowly counter Fulham's fluid counter-attacks."
-    },
-    {
       "home": "Tottenham Hotspur FC",
       "away": "Arsenal FC",
-      "prediction": "Arsenal's defensive solidity and tactical maturity make them slight favorites in what promises to be a fiery North London derby."
+      "prediction": "Tottenham will look to protect their slender lead, but Arsenal possess the attacking firepower to mount a furious comeback."
     },
     {
       "home": "Villarreal CF",
       "away": "Sabah FK",
-      "prediction": "Villarreal's vast European experience and attacking depth should comfortably overwhelm Sabah on home soil."
+      "prediction": "Villarreal's continental pedigree and superior squad depth should comfortably carry them past European debutants Sabah."
     },
     {
       "home": "Viking FK",
       "away": "Feyenoord Rotterdam",
-      "prediction": "Feyenoord's continental pedigree and superior quality should see them take control despite Viking's energetic home support."
+      "prediction": "Feyenoord's superior European experience and attacking fluency give them a distinct edge despite Viking's energetic home support."
     },
     {
       "home": "FC Barcelona",
       "away": "Manchester City FC",
-      "prediction": "A heavyweight clash of styles likely to produce a high-scoring thriller between two of Europe's most prolific attacking units."
+      "prediction": "A heavyweight tactical duel where Manchester City's clinical possession play faces a vibrant and creative Barcelona side."
     },
     {
       "home": "Aston Villa FC",
       "away": "Paris Saint-Germain FC",
-      "prediction": "Villa Park will provide a hostile atmosphere, but PSG's elite individual talent poses a constant threat on the break."
+      "prediction": "Villa Park will provide a stern test, but PSG's elite individual talent makes this an evenly matched, high-tempo contest."
     },
     {
       "home": "FC Bayern M\u00fcnchen",
       "away": "SK Slavia Praha",
-      "prediction": "Bayern M\u00fcnchen are expected to dictate the tempo and overpower Slavia Praha with their relentless attacking firepower."
+      "prediction": "Bayern Munich's formidable firepower at home is expected to overwhelm a resilient Slavia Praha defense."
     },
     {
       "home": "SSC Napoli",
       "away": "Club Brugge KV",
-      "prediction": "Napoli's disciplined structure and formidable home record make them strong favorites against a spirited Club Brugge side."
+      "prediction": "Napoli should control the tempo at home with their dynamic attack, though Club Brugge remain dangerous on the break."
     },
     {
       "home": "AS Roma",
       "away": "Sporting Clube de Portugal",
-      "prediction": "A finely poised European encounter where Roma's home advantage faces a stern test from Sporting's tactical fluidity."
+      "prediction": "A tightly contested affair where Sporting's structured system will challenge Roma's strong home record."
     },
     {
       "home": "Manchester United FC",
       "away": "RB Leipzig",
-      "prediction": "Manchester United should hold a slight advantage at Old Trafford, though Leipzig's rapid transitions will test their defensive line."
+      "prediction": "Manchester United face a tricky task against Leipzig's relentless pressing in what promises to be an open, end-to-end clash."
     },
     {
       "home": "PAE AEK",
       "away": "Galatasaray SK",
-      "prediction": "An intense atmosphere in Athens could spur AEK, but Galatasaray's star power makes this an unpredictable, close contest."
+      "prediction": "Galatasaray's firepower gives them an advantage, but AEK's intense home atmosphere should keep the contest fiercely competitive."
     },
     {
       "home": "Real Betis Balompi\u00e9",
       "away": "Como 1907",
-      "prediction": "Betis possess the technical superiority and home comfort needed to control the midfield against an ambitious Como team."
+      "prediction": "Betis are clear favorites at home, though ambitious Como have shown they can cause problems with their organized approach."
     },
     {
       "home": "\u0160K Slovan Bratislava",
       "away": "FK Shakhtar Donetsk",
-      "prediction": "Shakhtar Donetsk's superior European pedigree should give them the upper hand in a competitive away fixture."
+      "prediction": "Shakhtar Donetsk's superior technical ability and European track record should give them the upper hand over Slovan Bratislava."
     },
     {
       "home": "Arsenal FC",
       "away": "Real Madrid CF",
-      "prediction": "A monumental clash where Arsenal's energetic pressing meets Real Madrid's legendary poise and efficiency on big European nights."
+      "prediction": "A blockbuster encounter where Arsenal's organized collective faces Real Madrid's unmatched pedigree on the biggest European nights."
     },
     {
       "home": "Borussia Dortmund",
       "away": "FC Internazionale Milano",
-      "prediction": "Dortmund's electrifying home crowd will challenge Inter's renowned tactical discipline in a balanced European classic."
+      "prediction": "Inter's tactical discipline and defensive solidity will face a fierce test against Dortmund's vibrant Signal Iduna Park atmosphere."
     },
     {
       "home": "PSV",
       "away": "Club Atl\u00e9tico de Madrid",
-      "prediction": "Atl\u00e9tico Madrid's defensive resilience and tournament know-how could neutralize PSV's expansive, attacking domestic rhythm."
+      "prediction": "PSV's free-scoring home form meets Atl\u00e9tico Madrid's trademark defensive resilience in a clash of contrasting styles."
     },
     {
       "home": "Liverpool FC",
       "away": "FC Porto",
-      "prediction": "Liverpool's relentless intensity under the Anfield lights is likely to prove too much for Porto to withstand."
+      "prediction": "Liverpool's relentless intensity at Anfield typically gives them command in this classic European matchup against Porto."
     },
     {
       "home": "Racing Club de Lens",
       "away": "FK Bod\u00f8/Glimt",
-      "prediction": "Lens will rely on their vocal home support, but Bod\u00f8/Glimt's fearless European approach guarantees an engaging contest."
+      "prediction": "Lens will rely on their passionate home crowd, but Bod\u00f8/Glimt's rapid transitions will make this an entertaining encounter."
     },
     {
       "home": "LASK Linz",
       "away": "Fenerbah\u00e7e SK",
-      "prediction": "Fenerbah\u00e7e's experienced squad and attacking options give them a notable edge heading into this away encounter."
+      "prediction": "Fenerbah\u00e7e boast superior individual quality and attacking options, making them favorites to secure an away result."
     },
     {
       "home": "VfB Stuttgart",
       "away": "Lille OSC",
-      "prediction": "A balanced fixture where Stuttgart's attacking directness at home meets Lille's organized, counter-attacking setup."
+      "prediction": "An intriguing tactical clash between Stuttgart's high-pressing attack and Lille's shrewd, organized counter-attacking setup."
     }
   ]
 }
