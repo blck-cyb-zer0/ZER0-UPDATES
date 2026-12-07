@@ -1,122 +1,157 @@
 {
-  "generated_at": "2026-12-06T20:07:55.234768+00:00",
+  "generated_at": "2026-12-07T07:13:39.529527+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "Motional CEO Discusses Robotaxis and AI",
-      "summary": "The Motional CEO recently discussed the future of autonomous transportation, highlighting the expanding role of artificial intelligence and Hyundai's involvement in scaling robotaxi operations for broader commercial deployment and future mobility markets.",
-      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800"
+      "title": "Startup Anything Shuts Down AI App Builder After Reaching $100M Valuation",
+      "summary": "AI app-building startup Anything has shut down its platform just a year after achieving a $100 million valuation. The company is currently advising its customers to migrate their projects over to rival platform Replit.",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+    },
+    {
+      "cat": "Business",
+      "title": "Attorney General Todd Blanche Defends Nvidia on Sunday News Shows",
+      "summary": "U.S. Attorney General Todd Blanche appeared on several Sunday news programs to defend Nvidia, stating publicly that he does not believe the technology giant committed any crimes during its business operations.",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "Pangram CEO Admits AI Detector Is Not Infallible",
-      "summary": "Max Spero, CEO of Pangram, stated that people should avoid treating his startup's artificial intelligence detection software as completely infallible, emphasizing the technological limitations inherent in current automated content verification tools.",
+      "title": "Pangram CEO Warns Users Not to Treat AI Detection Tools as Infallible",
+      "summary": "Max Spero, the CEO of Pangram, has publicly stated that it is a mistake for users and organizations to view his company's AI detection software as completely infallible, emphasizing the limitations of such technology.",
       "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI and Anthropic Address Cryptography Vulnerabilities",
-      "summary": "OpenAI and Anthropic issued a joint statement regarding newly discovered research into cryptography weaknesses that previously raised alarms within federal security agencies, though both companies noted they do not pose an immediate threat.",
+      "title": "OpenAI and Anthropic Downplay Newly Discovered Cryptography Vulnerabilities",
+      "summary": "In a joint statement, OpenAI and Anthropic addressed recent academic research revealing vulnerabilities in internet cryptography, assuring the public that the discovered flaws do not pose an immediate threat.",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
     },
     {
       "cat": "Tech",
-      "title": "YouTube Cuts Fully AI Tracks From Payouts",
-      "summary": "YouTube announced plans to exclude fully artificial intelligence-generated music tracks from its subscription revenue payouts, joining other streaming platforms taking measures regarding royalty distribution for synthetic audio content.",
+      "title": "YouTube Cuts Off Fully AI Tracks From Subscription Revenue Payouts",
+      "summary": "YouTube announced plans to exclude fully artificial intelligence-generated music tracks from its subscription payout pools, though the platform stopped short of entirely removing or demonetizing the content.",
       "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
     },
     {
-      "cat": "Tech",
-      "title": "Nvidia CEO Testifies Before Congress",
-      "summary": "During a closed-door congressional testimony regarding regulatory scrutiny, Nvidia CEO Jensen Huang repeatedly responded with statements indicating a lack of recollection or knowledge to specific questioning from lawmakers.",
+      "cat": "Business",
+      "title": "Nvidia CEO Jensen Huang Repeats Lack of Memory During Congressional Hearing",
+      "summary": "During a closed-door congressional hearing, Nvidia CEO Jensen Huang repeatedly stated that he did not recall or did not know the answers to numerous questions asked by lawmakers regarding the company's practices.",
       "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
     },
     {
       "cat": "Tech",
-      "title": "Nvidia Cites Leadership Issues in SEC Filing",
-      "summary": "In a recent filing with the Securities and Exchange Commission explaining a delayed quarterly report, Nvidia pointed to internal management concerns and leadership culture issues as factors contributing to the delay.",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+      "title": "Pebble Introduces $75 Index 01 Smart Ring for Notes and Reminders",
+      "summary": "Pebble has launched the Index 01, a $75 smart ring designed to integrate AI agents for quick note-taking and reminders, while still retaining basic functionality for users who prefer to avoid artificial intelligence.",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675"
+    },
+    {
+      "cat": "World",
+      "title": "Trump Administration Reportedly Used TikTok Settlement for DC Projects",
+      "summary": "Reports indicate that the Trump administration utilized $300 million from a TikTok legal settlement to fund architectural and ballroom projects in Washington, D.C., bypassing standard Treasury deposit procedures.",
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI Annualized Revenue Hovers Around $50 Billion",
-      "summary": "OpenAI's annualized revenue reportedly remains near fifty billion dollars, with quarterly revenue holding steady amid ongoing billing adjustments for new frontier models and potential improvements in advertising income streams.",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+      "title": "Apple Explores Dedicated App Store Section for Third-Party AI Agents",
+      "summary": "As Apple continues developing advanced agentic capabilities for Siri, recent reports suggest the company may create a dedicated App Store ecosystem specifically for managing third-party AI agent integrations.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Science",
+      "title": "Pioneering Optical Storage Innovator James T. Russell Passes Away",
+      "summary": "James T. Russell, the uncredited inventor who originally conceived the concept of digital optical music storage using a beam of light in 1964, has died, leaving behind a legacy of foundational audio technology.",
+      "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "YouTube Demonetizes Artificial Intelligence Music",
-      "summary": "YouTube is removing fully artificial intelligence-generated music from its monetization and royalty pools, while also introducing a new likeness detection tool designed to flag unauthorized AI imitations of artists' voices.",
+      "title": "YouTube Updates Policies to Demonetize Fully AI-Generated Music Tracks",
+      "summary": "Following similar moves by Tidal and Deezer, YouTube is removing fully AI-generated music from its royalty pools and introducing new detection tools to combat unauthorized voice cloning and impersonation on the platform.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Business",
-      "title": "Brooklyn Art Space Faces Backlash Over Palantir Party",
-      "summary": "Pioneer Works, a non-profit arts venue in Brooklyn, faced severe criticism and was forced to issue an apology after hosting a holiday party for Palantir, leading to canceled events and backlash from local artists.",
+      "cat": "World",
+      "title": "Brooklyn Arts Venue Pioneer Works Faces Backlash Over Palantir Party",
+      "summary": "Non-profit art space Pioneer Works in Brooklyn issued an apology after facing intense community backlash from local artists for hosting a holiday party for defense contractor Palantir, resulting in canceled events.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Fortnite Launches Infinite Mode With New Mechanics",
-      "summary": "Epic Games has introduced a new era for Fortnite called Fortnite Infinite, allowing players who win a battle royale match to carry their previous loadout directly into a subsequent live match.",
+      "title": "Minimalist Messaging App Yo Returns A Decade After Shutting Down",
+      "summary": "The minimalist communication application Yo, which famously allowed users only to send the word \"yo\" back and forth, has relaunched ten years after originally shutting down its basic service.",
+      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Epic Games Launches Fortnite Infinite With Battle Royale Progress Carryover",
+      "summary": "Epic Games has introduced a major update called Fortnite Infinite, allowing winning players in a battle royale match to carry their current loadout directly into a brand-new live match.",
       "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI and Anthropic Find Internet Cryptography Weaknesses",
-      "summary": "OpenAI and Anthropic released a joint statement revealing they independently identified fundamental mathematical weaknesses in underlying internet cryptography systems and promptly disclosed these security flaws to the United States government.",
+      "title": "OpenAI and Anthropic Disclose Mathematical Flaws in Internet Cryptography",
+      "summary": "OpenAI and Anthropic revealed they independently discovered deep mathematical weaknesses in underlying internet cryptography systems, prompting immediate disclosures to the United States government.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Science",
-      "title": "China Tests Advanced Space Weapon System",
-      "summary": "A United States official reported that China recently conducted a test involving a new type of space weapon capability that the United States military has not yet developed or tested.",
+      "title": "U.S. Official Claims China Has Tested a Novel Space Weapon",
+      "summary": "A senior U.S. defense official stated that China recently conducted a test involving a new kind of military space weapon capabilities that the United States has not yet developed or demonstrated.",
       "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Researchers Highlight TikTok Algorithmic Content Concerns",
-      "summary": "Researchers report that a significant portion of video recommendations provided to young users on TikTok frequently violate the platform's established safety policies regarding sensitive topics and teenage well-being.",
+      "title": "Study Finds TikTok Content and Algorithms Amplify Teen Insecurities",
+      "summary": "Researchers report that recommendation algorithms on TikTok frequently lead vulnerable teenagers down problematic content rabbit holes, with a significant portion of suggested videos violating internal safety guidelines.",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg"
     },
     {
-      "cat": "Business",
-      "title": "California Law Grants Right to Human Agent",
-      "summary": "Starting in 2027, a new California regulation will require large companies to connect chatbot-weary customers with a real human representative within fifteen minutes or provide a scheduled call option.",
+      "cat": "Tech",
+      "title": "California Law Will Require Companies to Provide Human Agents by 2027",
+      "summary": "Starting in 2027, large companies operating in California will be legally required to connect customer service users with a real human representative within 15 minutes or schedule a prompt call back upon request.",
       "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
     },
     {
+      "cat": "Business",
+      "title": "Military Robotics Startup Struggles Amid Founder Dismissal and Lawsuit",
+      "summary": "A defense robotics startup is facing severe internal turmoil, including missed payrolls and the termination of a co-founder who has subsequently filed a lawsuit accusing the chief executive of fraudulent behavior.",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
+    },
+    {
       "cat": "Tech",
-      "title": "Chrome to Drop Trust in Certain HTTPS Certificates",
-      "summary": "Google is accelerating its timeline for post-quantum security measures by announcing that the Chrome browser will stop trusting specific popular HTTPS certificates starting in March.",
+      "title": "Google Chrome to End Trust in Popular HTTPS Certificates in March",
+      "summary": "Google is accelerating its timeline to phase out traditional security setups by halting trust in widely used HTTPS certificates in March as part of a broader transition toward post-quantum encryption standards.",
       "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "FDA Pursues Splitting MMR Vaccine Based on Reports",
-      "summary": "Federal health authorities are reportedly pursuing the idea of splitting the combined measles, mumps, and rubella vaccine into separate shots, a concept that critics note stems from long-standing anti-vaccine misinformation.",
+      "title": "FDA Reportedly Pursuing Proposal to Split MMR Vaccine Into Separate Shots",
+      "summary": "Health reports indicate the FDA is unexpectedly pursuing a proposal to divide the combined measles, mumps, and rubella vaccine into separate doses, a concept historically rooted in debunked anti-vaccine claims.",
       "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "European Space Agency Seeks Independent Human Program",
-      "summary": "The European Space Agency is actively working to establish its own independent human spaceflight program to address growing uncertainties regarding Europe's long-term future in crewed space exploration missions.",
+      "title": "European Space Agency Seeks Independent Program for Human Spaceflight",
+      "summary": "The European Space Agency is actively advocating for its own dedicated human spaceflight program to avoid long-term uncertainties regarding Europe's future participation in crewed space exploration missions.",
       "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg"
     }

@@ -1,201 +1,250 @@
 {
-  "generated_at": "2026-12-06T20:07:47.433163+00:00",
+  "generated_at": "2026-12-07T07:13:31.190424+00:00",
   "articles": [
     {
       "cat": "Other",
-      "title": "BBC reviews Manchester City's financial charges report",
-      "summary": "BBC Sport examines the key takeaways from an independent commission's massive 958-page judgment detailing financial breaches by Manchester City, shedding light on the powerful figures and specific details behind the ongoing deception case.",
+      "title": "BBC Sport Analyzes Manchester City Financial Verdict",
+      "summary": "BBC Sport examines the key details and powerful figures highlighted within the extensive 958-page independent commission judgement regarding Manchester City's financial breaches.",
       "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f976/live/91a1d6c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Manchester City spent heavily despite upcoming charges verdict",
-      "summary": "Newly released documents reveal that Manchester City signed five players for a total of 420 million pounds during the summer transfer window, shortly after being provided with a draft verdict regarding pending Premier League charges against the club.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/baea/live/8721e450-f1a1-11f1-b840-d5fc1d3f36fd.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "cat": "Rumor",
-      "title": "England eye Euro 2028 group stage opponents",
-      "summary": "England have been drawn to face Sweden, Romania, and Belarus in Group E for the Euro 2028 qualifiers, provided they successfully overcome Norway in their upcoming Nations League quarter-final fixture scheduled for March.",
+      "title": "Tottenham's Arsenal Draw Sparks Champions League Hope",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's impressive performance in their recent draw against Arsenal provides great encouragement for their Champions League ambitions.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/adfb/live/75096820-f1c8-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Arsenal Maintain Pace at Top After Tottenham Draw",
+      "summary": "An element of normality returns to the Premier League as Arsenal's draw away at Tottenham proves that the Gunners remain the team to beat in this season's title race.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/10ab/live/0b0cea90-f1b0-11f1-9389-99c9e5c3e7dd.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "England Learn Potential Euro 2028 Group Opponents",
+      "summary": "England will face Sweden, Romania, and Belarus in Group E of the Euro 2028 qualifiers, provided they successfully defeat Norway in the Nations League quarter-finals this coming March.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c379/live/57038dd0-f1a3-11f1-b840-d5fc1d3f36fd.jpg"
     },
     {
+      "cat": "Other",
+      "title": "Daily Sports Quizzes and Brainteasers",
+      "summary": "Test your football knowledge and general sports expertise against today's selection of interactive quizzes, including Who Am I, Five in Five, and various daily brainteasers.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "cat": "Transfer",
+      "title": "Man City Spent \u00a3420m After Learning Charges Verdict",
+      "summary": "Newly released documents reveal that Manchester City completed the signing of five players worth a total of \u00a3420m last summer after being given a draft verdict of the Premier League charges.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/baea/live/8721e450-f1a1-11f1-b840-d5fc1d3f36fd.jpg"
+    },
+    {
       "cat": "Match Report",
-      "title": "Dedic apologizes after chaotic Tyne-Wear derby cameo",
-      "summary": "Newcastle substitute Amar Dedic endured a disastrous Tyne-Wear derby appearance, conceding a penalty kick and receiving a red card during a chaotic 154-second span that left his team struggling against their rivals.",
+      "title": "Gabriel Header Secures Draw for Arsenal Against Spurs",
+      "summary": "Gabriel's crucial 74th-minute header, coming from a superb delivery by Declan Rice, earned Arsenal a hard-fought draw against Tottenham in the north London derby.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a7a1/live/dbe451a0-f1a4-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Pundits Discuss Arsenal's Premier League Title Control",
+      "summary": "Pundits Danny Murphy and Toby Alderweireld discuss whether the Premier League trophy is Arsenal's to lose this season as rival teams fail to capitalize on their recent slip in form.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Amar Dedic Apologizes After Chaotic Tyne-Wear Derby",
+      "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby appearance after the Newcastle full-back came on as a substitute, conceded a penalty, and was subsequently sent off.",
       "link": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/71b3/live/b2517b80-f19d-11f1-83d1-754153def42c.png"
     },
     {
       "cat": "Match Report",
-      "title": "Gabriel header secures crucial draw for Arsenal against Tottenham",
-      "summary": "Gabriel scored with a 74th-minute header from a precise Declan Rice delivery to earn Arsenal a 1-1 draw in the north London derby against Tottenham Hotspur, extending the Gunners' lead at the top of the Premier League table to four points.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a7a1/live/dbe451a0-f1a4-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Sunderland edge Newcastle in dramatic Tyne-Wear derby",
-      "summary": "Trai Hume scored a first-half penalty to secure a hard-fought 1-0 victory for Sunderland against Newcastle United, claiming all three points in a dramatic and closely contested Tyne-Wear derby encounter.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8cb/live/11768280-f190-11f1-99b6-a35a62fa4264.jpg"
+      "title": "Hibs and Rangers Prepare for Hampden Cup Final",
+      "summary": "Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday for a dress rehearsal ahead of their upcoming Premier Sports Cup final clash on Sunday.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d28c/live/0edae7b0-f19e-11f1-99a1-253766e7ad8b.png"
     },
     {
       "cat": "Other",
-      "title": "Avram Glazer responds to fan frustrations at Manchester United",
-      "summary": "Manchester United co-chair Avi Glazer has addressed supporter frustrations following protests that caused a significant 95-minute delay to the team's Premier League fixture against Coventry City at Old Trafford.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c650/live/8d5b7b50-f170-11f1-b77b-cf755c7e0b43.jpg"
+      "title": "Wales Await Belgium or Germany in Euro 2028",
+      "summary": "Tournament co-hosts Wales will discover their exact Euro 2028 qualifying path when they face the winner of the upcoming Nations League quarter-final tie between Belgium and Germany.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9108/live/3cdd7400-f1a5-11f1-b840-d5fc1d3f36fd.jpg"
     },
     {
       "cat": "Match Report",
-      "title": "Fulham fight back twice to draw with Everton",
-      "summary": "Fulham twice came from behind with goals from Hugo Larsson and Kenny Tete to secure a hard-earned 2-2 draw against Everton during their Premier League fixture at the Hill Dickinson Stadium.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/07a7/live/f374ee20-f18f-11f1-99b6-a35a62fa4264.jpg"
+      "title": "Pundit Praises Impressive Tottenham Under De Zerbi",
+      "summary": "Match of the Day pundit Danny Murphy speaks out on how remarkably impressive Tottenham Hotspur played during their fiercely contested match against rival side Arsenal.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dcbf/live/09926770-f1cf-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Premier League Publishes Full Verdict on Man City",
+      "summary": "The Premier League has published a 958-page document containing the full decision of an independent commission regarding more than 100 financial rule breach charges brought against Manchester City.",
+      "link": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
+      "image": "https://i.guim.co.uk/img/media/42f009f44c9c80e392a548618fac732a7b4d89b2/1061_818_2419_1935/master/2419.jpg?width=1000&quality=85&auto=format&fit=max&s=15fb95a26cfd54384dcb8e23d69f4382"
     },
     {
       "cat": "Match Report",
-      "title": "Crewe eliminate nine-man Plymouth in FA Cup thriller",
-      "summary": "League Two side Crewe advanced to the third round of the FA Cup after securing a dramatic 3-2 victory in extra-time against a Plymouth team that finished the match with only nine players.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/30ad/live/256523d0-f1a1-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Arteta praises Arsenal performance despite derby draw",
-      "summary": "Arsenal manager Mikel Arteta praised his players for an incredible performance after their 1-1 draw against Tottenham, a result that successfully extends the club's advantage at the summit of the Premier League standings.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e70a/live/d8bcc0f0-f1a6-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Jaissle slams unacceptable penalty decision in derby loss",
-      "summary": "Newcastle United head coach Matthias Jaissle expressed deep frustration following his side's 1-0 defeat to Sunderland, heavily criticizing the refereeing decision to award a penalty after Amar Dedic's challenge on Wilson Isidor.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5a24/live/9bc9bf20-f194-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Gabriel earns Arsenal a point after Kudus stunner",
-      "summary": "Tottenham dominated large portions of the north London derby and took the lead through a spectacular strike, but Gabriel's late header rescued a 1-1 draw for Mikel Arteta's league-leading Arsenal side.",
+      "title": "Gabriel Rescues Arsenal After Spectacular Spurs Strike",
+      "summary": "Tottenham entered the north London derby full of hope and good form under Roberto De Zerbi, taking the game to Arsenal before Gabriel ultimately rescued a draw for the visitors.",
       "link": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
       "image": "https://i.guim.co.uk/img/media/285fa7c3edbabfc7b5f0497ed703ba3f76c3abd3/460_0_3174_2539/master/3174.jpg?width=1000&quality=85&auto=format&fit=max&s=9abf603a9cf4bb5b1b9ebf5cd43226e1"
     },
     {
-      "cat": "Other",
-      "title": "Senior figures at Man City knew of financial sham",
-      "summary": "The full 958-page independent commission judgment reveals that at least nine senior executives at Manchester City were aware of a disguised funding scheme, though club owner Sheikh Mansour was not implicated in the wrongdoing.",
-      "link": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
-      "image": "https://i.guim.co.uk/img/media/5db7a13628bb2311cfea157b247408b422aaea2f/382_0_3234_2587/master/3234.jpg?width=1000&quality=85&auto=format&fit=max&s=f0d745938d938f6c0dc2faa84ccc4740"
-    },
-    {
       "cat": "Match Report",
-      "title": "Sunderland claim derby bragging rights over Newcastle",
-      "summary": "Sunderland extended their long unbeaten run against Newcastle United thanks to Trai Hume's decisive penalty and a costly red card for substitute Amar Dedic during a fiery Tyne-Wear derby clash.",
+      "title": "Sunderland Claim Derby Glory Against 10-Man Newcastle",
+      "summary": "Sunderland continued their impressive historical run against Tyneside rivals Newcastle, securing victory thanks to Trai Hume's decisive penalty and Amar Dedic's costly red card sending-off.",
       "link": "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report",
       "image": "https://i.guim.co.uk/img/media/fd2d01125def98be32b087ed7ae4263eee43a757/398_0_2624_2099/master/2624.jpg?width=1000&quality=85&auto=format&fit=max&s=37b7f1ac8f7b3473337bc89e81a16d68"
     },
     {
-      "cat": "Match Report",
-      "title": "Everton frustrated as Fulham fight back twice",
-      "summary": "Everton manager David Moyes faced disgruntled home fans after his dominant side allowed Fulham to twice equalize and steal a 2-2 draw at the Hill Dickinson Stadium through cheap defensive lapses.",
-      "link": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/497f8b0016cd0b662885bf67481716a75c9ece5d/296_0_2958_2366/master/2958.jpg?width=1000&quality=85&auto=format&fit=max&s=b28c5861f9c91710eec9410592cca74b"
-    },
-    {
-      "cat": "Rumor",
-      "title": "England await Euro 2028 qualification path against Sweden",
-      "summary": "Thomas Tuchel's England side will discover in March whether they face Graham Potter's Sweden team in the Euro 2028 qualifiers, or an alternative qualifying path involving Israel.",
+      "cat": "Injury",
+      "title": "Tuchel Optimistic Over Kane Fitness and Euro Draw",
+      "summary": "England manager Thomas Tuchel expects Harry Kane to return for the Nations League match against Norway, admitting it was painful to lose his captain to ankle surgery for months.",
       "link": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
       "image": "https://i.guim.co.uk/img/media/bb6157513c2d4eb37179f660bb3b69e7a106bbe8/506_0_4623_3700/master/4623.jpg?width=1000&quality=85&auto=format&fit=max&s=a8749e3b3b69c02b1f9fa2c275e39f08"
     },
     {
+      "cat": "Match Report",
+      "title": "Real Betis Seal Wild 6-5 Victory Over Atletico",
+      "summary": "Ez Abde scored in the final seconds to cap off one of the wildest matches in La Liga history, sealing a sensational 6-5 victory for Real Betis against Atletico Madrid.",
+      "link": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+      "image": "https://i.guim.co.uk/img/media/4338ffcf28bc1ef615c1c4958c4e7c1c18e871e1/336_0_4182_3347/master/4182.jpg?width=1000&quality=85&auto=format&fit=max&s=57237e086b22636a0f3fb9781dcdc6ac"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Fulham Battle Back as Boos Ring Out at Everton",
+      "summary": "Everton dominated Fulham but had to settle for a frustrating draw after conceding two cheap equalisers, leading to loud boos from the home supporters at the final whistle.",
+      "link": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
+      "image": "https://i.guim.co.uk/img/media/497f8b0016cd0b662885bf67481716a75c9ece5d/296_0_2958_2366/master/2958.jpg?width=1000&quality=85&auto=format&fit=max&s=b28c5861f9c91710eec9410592cca74b"
+    },
+    {
       "cat": "Other",
-      "title": "Glazer acknowledges fan frustrations after protest delays",
-      "summary": "Manchester United co-owner Avram Glazer stated he understood fan frustrations after a group of supporters attempted to block the team coach, causing a 95-minute delay to their match against Coventry.",
+      "title": "Avram Glazer Responds to Manchester United Protests",
+      "summary": "Manchester United co-owner Avram Glazer stated he does not blame protesting fans for feeling frustrated, though he expressed disappointment regarding actions taken outside the Carrington training ground.",
       "link": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
       "image": "https://i.guim.co.uk/img/media/16a8ef47a7ccb5078dc44b94ffef63556ee64ca7/742_0_4363_3488/master/4363.jpg?width=1000&quality=85&auto=format&fit=max&s=8f071635a943768cb320b79fc0e84c20"
     },
     {
-      "cat": "Match Report",
-      "title": "Ten-man Real Madrid held to draw by Athletic Club",
-      "summary": "Real Madrid played most of their match with ten men following Aurelien Tchouameni's first-half red card, resulting in a 1-1 draw against Athletic Club that leaves them eight points behind Barcelona.",
-      "link": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
-      "image": "https://i.guim.co.uk/img/media/33857f46b621a56772c705482877d3ad2c309b29/21_0_2334_1868/master/2334.jpg?width=1000&quality=85&auto=format&fit=max&s=85d246a3afdcea8d99870918421f7d34"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Calvert-Lewin winner boosts Leeds' European ambitions",
-      "summary": "Dominic Calvert-Lewin scored a decisive injury-time header to seal a narrow victory for Leeds United against Ipswich Town, keeping manager Daniel Farke's dreams of European qualification alive.",
-      "link": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/aae08a07da01fa94102dd82456acae6a00714b06/173_0_1913_1530/master/1913.jpg?width=1000&quality=85&auto=format&fit=max&s=a5974af9a100de0b0dc6f00821a8dee9"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Inter salvage wild draw as Barcelona clear at top",
-      "summary": "Inter Milan fought back from a three-goal halftime deficit to secure a dramatic 4-4 draw against Frosinone, courtesy of a late double from substitute Pio Esposito in a chaotic Serie A encounter.",
-      "link": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
-      "image": "https://i.guim.co.uk/img/media/01a482686e232b52c3607091189527d49311885a/443_50_1631_1305/master/1631.jpg?width=1000&quality=85&auto=format&fit=max&s=6e811cfa9fe870a552ae247470d0334a"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Chelsea dominate Liverpool following Barcola red card",
-      "summary": "Xabi Alonso suffered a difficult outing as Liverpool manager against his former club, with Chelsea producing a dominant and cohesive performance to comfortably defeat the Reds after Bradley Barcola's dismissal.",
-      "link": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/9dd605753f23574dfdee1fcc1f8ff9a6d57cc806/110_0_4318_3455/master/4318.jpg?width=1000&quality=85&auto=format&fit=max&s=0c0ca02cdc36b828e9c79e1c7f77c9c6"
+      "cat": "Rumor",
+      "title": "Rodri Faces City Reunion on Journey With Barcelona",
+      "summary": "As former club Manchester City come to town, veteran midfielder Rodrigo Hern\u00e1ndez reflects on his career and his current chapter playing for Barcelona in the Champions League.",
+      "link": "https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league",
+      "image": "https://i.guim.co.uk/img/media/94be124727dd71fbfb88a62a9817537ca31e4b43/189_116_1595_1276/master/1595.jpg?width=1000&quality=85&auto=format&fit=max&s=8aa6a3696eae550ddd604c0ec02a4d0c"
     },
     {
       "cat": "Other",
-      "title": "Lawrie and Giuliani claim WDF Darts titles",
-      "summary": "Mitchell Lawrie successfully defended his WDF World Darts youth title at Lakeside, while Franko Giuliani triumphed in the senior men's championship final after defeating Lawrie earlier in the tournament.",
+      "title": "Lionesses Face Challenge Blending Squad for World Cup",
+      "summary": "Sarina Wiegman must successfully integrate younger players into the England squad as the European champions prepare for high expectations at the upcoming 2027 World Cup in Brazil.",
+      "link": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
+      "image": "https://i.guim.co.uk/img/media/9b16790d5e52d2df378719f2b55dabd72598df05/360_0_3596_2877/master/3596.jpg?width=1000&quality=85&auto=format&fit=max&s=11ac65fff2c0bd9ad6b204608396d2b4"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Williams-Barnett Shines in Spirited North London Derby",
+      "summary": "Tottenham's sparkling teenager outshone opposing young talent Max Dowman in an entertaining north London derby that highlighted ambition and tactical battles against cautious reigning champions.",
+      "link": "https://www.theguardian.com/football/2026/dec/06/luca-williams-barnett-tottenham-arsenal-premier-league-mikel-arteta",
+      "image": "https://i.guim.co.uk/img/media/7539a687eb7ea7b45bce3e42720e4b89817a1f18/529_0_2998_2398/master/2998.jpg?width=1000&quality=85&auto=format&fit=max&s=43256ff0f8463a0b9fa493e67539869b"
+    },
+    {
+      "cat": "Other",
+      "title": "Man United Fans Send Powerful Message Despite Delay",
+      "summary": "Manchester United supporters staged a protest outside the Carrington training ground that delayed the team's match against Coventry, successfully sending a powerful message to the club's owners.",
+      "link": "https://www.theguardian.com/football/2026/dec/05/breaking-point-manchester-united-fans-protest-club-contempt",
+      "image": "https://i.guim.co.uk/img/media/d470547bbd0a45e333e4ac836c007dc4d1f23b80/2073_1145_3122_2498/master/3122.jpg?width=1000&quality=85&auto=format&fit=max&s=6db64be64bc341636db60a37b891721c"
+    },
+    {
+      "cat": "Other",
+      "title": "Directors of Football Prove Increasingly Expendable Roles",
+      "summary": "Recent departures show that the modern director of football role provides no safety shield for club owners, proving just as expendable as traditional managerial positions in the dugout.",
+      "link": "https://www.theguardian.com/football/2026/dec/05/jason-wilcoxs-directors-box-expendable-as-managers",
+      "image": "https://i.guim.co.uk/img/media/4b0c234b6ec00a8234389298699e2c12034ab7c1/1435_158_2511_2010/master/2511.jpg?width=1000&quality=85&auto=format&fit=max&s=debe3732b4b62bdeb31bb5d777e30943"
+    },
+    {
+      "cat": "Other",
+      "title": "Kimi Antonelli Dominates 2026 Formula One Season",
+      "summary": "With the Formula One season officially concluded, a retrospective look highlights Mercedes driver Kimi Antonelli's dominant performances to become the youngest ever world champion.",
+      "link": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-motorsport-f1_7426298.jpg?20261206160810"
+    },
+    {
+      "cat": "Other",
+      "title": "O'Sullivan to Face Wilson in 2027 Masters Opener",
+      "summary": "Record eight-time Masters champion Ronnie O'Sullivan has been drawn to play against reigning tournament champion Kyren Wilson in the opening round of the 2027 competition.",
+      "link": "https://www.skysports.com/snooker/news/12040/13620950/masters-2027-snooker-ronnie-osullivan-drawn-against-defending-champion-kyren-wilson-in-first-round",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-ronnie-o-sullivan_7419831.jpg?20261129171522"
+    },
+    {
+      "cat": "Other",
+      "title": "Tiger Woods Aims to Improve After Golf Return",
+      "summary": "Tiger Woods has stated he wants to climb the rankings again after returning to professional golf following a two-year absence, despite finishing last at the Hero World Challenge.",
+      "link": "https://www.skysports.com/golf/news/12040/13621014/tiger-woods-wants-to-climb-again-but-knows-there-is-lots-of-work-to-do-after-finishing-last-on-pga-tour-golf-return",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tiger-woods-hero-world-challenge_7426647.jpg?20261206215630"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Experts Give Predictions for Fury vs Joshua Fight",
+      "summary": "Boxing champions, fighters, and industry experts break down the upcoming all-British heavyweight mega-fight between Tyson Fury and Anthony Joshua, offering their official predictions.",
+      "link": "https://www.skysports.com/boxing/news/12040/13620701/tyson-fury-vs-anthony-joshua-big-fight-predictions-who-will-win-all-british-heavyweight-megafight-in-cardiff",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7426614.jpg?20261206210104"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Judd Trump Wins Third UK Championship Title",
+      "summary": "Judd Trump successfully held off a brave fightback from opponent Wu Yize to clinch his third career UK Championship snooker title with a 10-6 victory in York.",
+      "link": "https://www.skysports.com/snooker/news/12040/13620962/judd-trump-wins-third-uk-championship-title-as-he-holds-off-fightback-from-world-champion-wu-yize",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-judd-trump-uk-championship_7426668.jpg?20261206224709"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Scheffler Wins Hero World Challenge as Woods Struggles",
+      "summary": "Scottie Scheffler comfortably secured his third Hero World Challenge title in four years, while returning legend Tiger Woods finished last overall following a final-round 75.",
+      "link": "https://www.skysports.com/golf/news/12040/13621008/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tiger-woods-pga-tour-golf-sunday_7426326.jpg?20261206163424"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Lawrie and Giuliani Claim WDF Darts Titles",
+      "summary": "Mitchell Lawrie successfully retained his WDF World Darts youth title, while Franko Giuliani went on to win the men's championship final at Lakeside.",
       "link": "https://www.skysports.com/darts/news/12040/13620964/mitchell-lawrie-16-retains-wdf-world-darts-youth-title-as-franko-giuliani-claims-mens-championship",
       "image": "https://e0.365dm.com/26/10/1920x1080/skysports-lawrie-darts_7388262.jpg?20261026210457"
     },
     {
+      "cat": "Other",
+      "title": "Tom Brady Reacts to Clever Giants Trick Play",
+      "summary": "NFL legend and broadcaster Tom Brady expressed his clear excitement after commentating on a clever 57-yard trick play executed by the New York Giants to Darnell Mooney.",
+      "link": "https://www.skysports.com/watch/video/13620993/nfl-new-york-giants-pull-off-clever-trick-play-to-darnell-mooney",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-tom-brady_7426622.jpg?20261206210852"
+    },
+    {
+      "cat": "Other",
+      "title": "NFL Sunday Review Highlights Action and Surprises",
+      "summary": "A comprehensive review of the latest NFL Sunday action highlights standout performances, unexpected upsets, and major talking points from around the league.",
+      "link": "https://www.skysports.com/nfl/news/12040/13620998/shedeur-sanders-just-shook-up-the-mvp-race-brock-purdy-crowns-perfect-week-and-justin-jefferson-is-back-nfl-sunday-review",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-shedeur-sanders-cleveland-browns_7426672.jpg?20261206225707"
+    },
+    {
+      "cat": "Other",
+      "title": "Arteta Defends Arsenal Run Amid Transfer Calls",
+      "summary": "Mikel Arteta has vigorously defended Arsenal's five-match winless streak following a draw at Tottenham, challenging critics to name another European side with just one loss by December.",
+      "link": "https://www.skysports.com/football/news/12040/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-arteta-mikel-arsenal_7426619.jpg?20261206210634"
+    },
+    {
       "cat": "Match Report",
-      "title": "Mayes stars as England Lions seal series win",
-      "summary": "Nineteen-year-old batsman Ben Mayes scored an impressive 175 runs to help the England Lions secure a thrilling last-ball victory over South Africa A, clinching the 50-over series 2-1.",
+      "title": "Mayes Hits 175 as England Lions Win Series",
+      "summary": "Nineteen-year-old Ben Mayes scored a magnificent 175 runs for England Lions, securing a dramatic last-ball thriller and a 2-1 series victory over South Africa A.",
       "link": "https://www.skysports.com/cricket/news/12040/13620869/ben-mayes-hits-175-for-england-lions-vs-south-africa-a-as-tourists-clinch-50-over-series-win",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ben-mayes-england-lions_7426380.jpg?20261206171242"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Redknapp praises Tottenham's growing stature",
-      "summary": "Pundit Jamie Redknapp suggested that Tottenham Hotspur are finally beginning to act like a major football club following their resilient 1-1 draw against rival Arsenal in the north London derby.",
-      "link": "https://www.skysports.com/football/news/12040/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tottenham-spurs-james-maddison_7426569.jpg?20261206194041"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Gabriel denies Spurs with derby equalizing header",
-      "summary": "Gabriel canceled out a stunning acrobatic goal from Mohammed Kudus to earn Arsenal a 1-1 draw at Tottenham, preventing their fierce rivals from securing a first home derby win in four years.",
-      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gabriel-arsenal-premier-league_7426470.jpg?20261206181357"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Sale stage comeback to draw with Exeter",
-      "summary": "Sale Sharks produced an impressive second-half fightback after trailing 21-7, battling back to share the spoils with Exeter Chiefs in an entertaining Gallagher Premiership rugby clash.",
-      "link": "https://www.skysports.com/rugby-union/news/12040/13620871/gallagher-prem-rugby-sale-draw-with-exeter-after-second-half-fightback",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-exeter-chiefs-sale-sharks_7426457.jpg?20261206180639"
-    },
-    {
-      "cat": "Other",
-      "title": "Norris penalty drops McLaren behind Red Bull",
-      "summary": "McLaren dropped to fourth place in the Constructors' Championship behind Red Bull after Lando Norris was handed a post-race time penalty at the conclusion of the Abu Dhabi Grand Prix.",
-      "link": "https://www.skysports.com/f1/news/12040/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025"
-    },
-    {
-      "cat": "Other",
-      "title": "Hamilton warns Ferrari of significant deficit",
-      "summary": "Lewis Hamilton described the season-ending Abu Dhabi Grand Prix as a harsh reminder of the substantial performance gap that Ferrari must work hard to bridge over the winter break.",
-      "link": "https://www.skysports.com/f1/news/12040/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-lewis-hamilton_7426397.jpg?20261206172220"
     }
   ]
 }
