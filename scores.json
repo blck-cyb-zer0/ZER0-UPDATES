@@ -1,33 +1,6 @@
 {
-  "generated_at": "2026-12-06T23:33:36.186033+00:00",
+  "generated_at": "2026-12-07T04:28:34.597593+00:00",
   "matches": [
-    {
-      "competition": "PL",
-      "home": "Newcastle United FC",
-      "away": "Sunderland AFC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-06T14:00:00Z",
-      "home_score": 0,
-      "away_score": 1
-    },
-    {
-      "competition": "PL",
-      "home": "Everton FC",
-      "away": "Fulham FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-06T14:00:00Z",
-      "home_score": 2,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Tottenham Hotspur FC",
-      "away": "Arsenal FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-06T16:30:00Z",
-      "home_score": 1,
-      "away_score": 1
-    },
     {
       "competition": "CL",
       "home": "Villarreal CF",
