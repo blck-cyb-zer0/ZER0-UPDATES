@@ -3,6 +3,7 @@
   "fdroid:com.anchor.software",
   "fdroid:com.aradia.audiobook",
   "fdroid:com.autismprime.animationmaker",
+  "fdroid:com.binaryunit.aodled",
   "fdroid:com.eden.alarmplus",
   "fdroid:com.filestech.agenda_tech",
   "fdroid:com.saschl.cameragps",
@@ -40,6 +41,7 @@
   "github:c3lang/c3c",
   "github:calebycj/codex-rehome",
   "github:catimaloyalty/android",
+  "github:centrifugal/centrifugo",
   "github:circleci-public/circleci-cli",
   "github:cloudposse/atmos",
   "github:clozure/ccl",
@@ -61,6 +63,7 @@
   "github:iodn/android-ir-blaster",
   "github:ironclad/rivet",
   "github:jonasbernard/fakestandby",
+  "github:jr4dh3y/boxbox",
   "github:kaegi/alass",
   "github:kemalai/freecrawl-seo-tool",
   "github:kilian/fromscratch",
@@ -83,12 +86,14 @@
   "github:simonschubert/braincup",
   "github:soodok/deepseek-harness-local-android",
   "github:sosauce/chocola",
+  "github:srevinsaju/firefox-appimage",
   "github:subhamtyagi/android-ocr",
   "github:sunshinestream/sunshine",
   "github:tanookistudios/decomp-buddy",
   "github:teamamaze/amazefilemanager",
   "github:teamamaze/amazefileutilities",
   "github:tribixbite/cleverkeys",
-  "github:wsk-build/dshbox"
+  "github:wsk-build/dshbox",
+  "github:xiaochangxu/avbox"
  ]
 }
