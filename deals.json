@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:50:52.780144+00:00",
+  "generated_at": "2026-12-07T17:49:21.964467+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -13,92 +13,103 @@
       "image": ""
     },
     {
+      "cat": "Other",
+      "hot": false,
+      "title": "4D Cloud Memory Foam Insoles",
+      "desc": "Arch support insoles with cloud\u2011like memory foam for comfortable shoes.",
+      "now": 6,
+      "was": 12,
+      "expires": 5,
+      "link": "https://www.dealnews.com/4-D-Cloud-Memory-Foam-Arch-Support-Insoles-for-6-free-shipping-w-Prime/22462476.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796312253-draftworks_img_h9f3i5vcvmde9ncbeej.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": true,
+      "title": "HexClad Hybrid Frying Pan",
+      "desc": "7\u2011inch nonstick pan with hybrid stainless steel and ceramic coating.",
+      "now": 65,
+      "was": 100,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Hex-Clad-Hybrid-7-Nonstick-Frying-Pan-for-65-free-shipping/22473088.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796664939-product-trimmed.jpg?h=250&w=217"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": false,
+      "title": "Mizuno Hot Metal Tee Ball Bat",
+      "desc": "12\u2011inch big\u2011barrel bat designed for youth tee\u2011ball players.",
+      "now": 55.2,
+      "was": 75,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Mizuno/Mizuno-Hot-Metal-12-Big-Barrel-USA-Tee-Bat-24-Inch/534356.html?iref=rss",
+      "image": ""
+    },
+    {
+      "cat": "Other",
+      "hot": false,
+      "title": "adidas Purechill Slides",
+      "desc": "Lightweight summer slides with breathable Purechill technology.",
+      "now": 19,
+      "was": 30,
+      "expires": 5,
+      "link": "https://www.dealnews.com/adidas-Purechill-Slides-for-19-free-shipping/22473071.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796664218-product-trimmed.jpg?h=215&w=250"
+    },
+    {
+      "cat": "Other",
+      "hot": false,
+      "title": "Armani Acqua di Gio Profondo Eau de Parfum",
+      "desc": "3.3\u2011oz fragrance featuring fresh marine notes for men.",
+      "now": 85,
+      "was": 115,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Giorgio-Armani-Acqua-di-Gio-Profondo-3-3-oz-Eau-de-Parfum-for-85-for-members-free-shipping/22473070.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796664159-4000420472-847-1.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Other",
+      "hot": false,
+      "title": "La Mer Creme de la Mer Moisturizing Cream",
+      "desc": "Luxury 3.4\u2011oz moisturizing cream for deep skin hydration.",
+      "now": 335,
+      "was": 550,
+      "expires": 5,
+      "link": "https://www.dealnews.com/La-Mer-Creme-de-la-Mer-3-4-oz-Moisturizing-Cream-for-335-free-shipping/22473052.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796663661-1373107-847-1.jpeg?h=250&w=250"
+    },
+    {
       "cat": "Tech",
       "hot": true,
-      "title": "Jomgand K15 Portable Car Jump Starter",
-      "desc": "Compact 2500A jump starter for cars, priced at $24 with free Prime shipping.",
-      "now": 24,
-      "was": 79,
+      "title": "Thinkcar ThinkScan Plus S7 OBD2 Scanner",
+      "desc": "Bluetooth OBD2 diagnostic tool with live data and code reading.",
+      "now": 140,
+      "was": 200,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796390058-draftworks_img_0ilerhn9e6g9ahaplec.jpeg?h=250&w=250"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Jaszdot 32\" Android Digital Signage Kiosk",
-      "desc": "Large touchscreen display for businesses, available for $549 with free shipping.",
-      "now": 549,
-      "was": 749,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-inch-Android-Digital-Signage-Touch-Screen-Display/542293.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1795019720-draftworks_img_866b7gdm19u45hdeehc.jpeg?h=250&w=209"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Magic Jimmy Spark AI 3D Printer",
-      "desc": "AI\u2011enhanced desktop 3\u2011D printer offered at $184, includes free shipping.",
-      "now": 184,
-      "was": 299,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Magic-Jimmy/Magic-Jimmy-Spark-AI-3-D-Printer/564939.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1795188359-draftworks_img_45u60p43bt7s0gcpncj.jpeg?h=250&w=250"
+      "link": "https://www.dealnews.com/products/Thinkcar/Thinkcar-Thinkscan-Plus-S7-OBD2-Diagnostic-Scanner/550106.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1793024957-draftworks_img_q5q6patemmvefaendop.jpeg?h=226&w=250"
     },
     {
       "cat": "Tech",
       "hot": true,
-      "title": "SeekBox S3 Pro 4K Android Streaming Box",
-      "desc": "Stream 4K content on TV with this Android box for $159, free US shipping.",
+      "title": "SeekBox S3 Pro 4K Streaming Box",
+      "desc": "Android TV box streaming 4K video with built\u2011in Wi\u2011Fi.",
       "now": 159,
-      "was": 199,
+      "was": 250,
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss",
       "image": "https://d.dlnws.com/64599/1795707238-seekbox_set_s3_pro.png?h=141&w=250"
     },
     {
-      "cat": "Home",
-      "hot": false,
-      "title": "2.5HP Incline Under\u2011Desk Treadmill",
-      "desc": "Foldable treadmill fits under desk, sold for $94 with free shipping.",
-      "now": 94,
-      "was": 199,
-      "expires": 5,
-      "link": "https://www.dealnews.com/2-5-HP-Incline-Under-Desk-Treadmill-for-94-free-shipping/22465039.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1795793200-draftworks_img_qtpo143g8arr9kenppf.jpeg?h=250&w=200"
-    },
-    {
       "cat": "Other",
       "hot": false,
-      "title": "Lilyeve Growturn Hair Growth Care Set",
-      "desc": "Complete hair\u2011care regimen for $92.20, includes shampoo, serum, and conditioner.",
-      "now": 92.2,
-      "was": 149,
+      "title": "National Geographic Magic Advent Calendar",
+      "desc": "24\u2011day calendar with magic tricks and science experiments for kids.",
+      "now": 20,
+      "was": 30,
       "expires": 5,
-      "link": "https://www.dealnews.com/Lilyeve-Growturn-Hair-Growth-Care-Set-for-92-20-free-shipping/22464566.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796379324-draftworks_img_r9lb6c9ifnjp0iceaib.jpeg?h=250&w=250"
-    },
-    {
-      "cat": "Tech",
-      "hot": true,
-      "title": "Cadothy Amaze 5 Pro Live Streaming Studio",
-      "desc": "Professional streaming suite with camera and lighting for $2,374, free shipping.",
-      "now": 2374,
-      "was": 3499,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Cadothy/Cadothy-Amaze-5-Pro-Live-Streaming-Studio/566986.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1795702491-draftworks_img_aibeb67bofinbjdgpgj.jpeg?h=250&w=250"
-    },
-    {
-      "cat": "Audio",
-      "hot": false,
-      "title": "JHS Angry Charlie V3 Guitar Drive Pedal",
-      "desc": "Versatile 3\u2011channel drive pedal for guitar, priced at $149, includes free shipping.",
-      "now": 149,
-      "was": 199,
-      "expires": 5,
-      "link": "https://www.dealnews.com/JHS-Angry-Charlie-V3-Channel-Drive-Pedal-for-149-free-shipping/22403945.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1794873218-432862b201pocjgnfoqmzuwz3maqr7hh7lehxgbl.jpg?h=131&w=250"
+      "link": "https://www.dealnews.com/National-Geographic-Magic-Advent-Calendar-w-24-Magic-Tricks-Science-Experiments-for-20-free-shipping-w-Prime/22473048.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796663460-91gl7tsypgl.jpg?h=250&w=250"
     }
   ]
 }
