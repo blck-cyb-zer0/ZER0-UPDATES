@@ -186,7 +186,7 @@
   {
     "title": "ytdlnis",
     "category": "ANDROID",
-    "description": "Full-featured audio/video downloader for Android using yt-dlp\n\nYTDLnis is a free and open source video/audio downloader using yt-dlp for Android 7.0 and above. YTDLnis orchestrates plugins so users can freely upgrade and downgrade components such as: You can install ytdlnis packages from this repository ytdlnis-packages or through the updating section in the application. For more information refer to the repo's README. Join our Discord or Telegram channel for announcements, discussion and releases. Please read the contributing section if you would like to contribute. The app's package name is \"com.deniscerri.ytdl\".\n\nWhat's new in 1.9.1.1:\n• Fix bottom navigation bar hiding the More button, sorry\n• Register application in lrclib lyrics api so its not throttled, also added retry policy\n• Made restore settings only accept json files\n• Translations update from Hosted Weblate by @weblate in https://github.com/deniscerri/ytdlnis/pull/1429",
+    "description": "Full-featured audio/video downloader for Android using yt-dlp\n\nYTDLnis is a free and open source video/audio downloader using yt-dlp for Android 7.0 and above. YTDLnis orchestrates plugins so users can freely upgrade and downgrade components such as: By default the app uses the newer of the bundled and downloaded version of each package. You can install ytdlnis packages from this repository ytdlnis-packages or through the updating section in the application. For more information refer to the repo's README. Join our Discord or Telegram channel for announcements, discussion and releases. Please read the contributing section if you would like to contribute.\n\nWhat's new in 1.9.1.1:\n• Fix bottom navigation bar hiding the More button, sorry\n• Register application in lrclib lyrics api so its not throttled, also added retry policy\n• Made restore settings only accept json files\n• Translations update from Hosted Weblate by @weblate in https://github.com/deniscerri/ytdlnis/pull/1429",
     "url": "https://github.com/deniscerri/ytdlnis/releases/download/v1.9.1.1/YTDLnis-1.9.1.1-universal-release-github.apk",
     "size": "208.1 MB",
     "version": "1.9.1.1",
@@ -342,7 +342,7 @@
     "version": "",
     "image": "https://avatars.githubusercontent.com/u/22552083?v=4",
     "license": "MIT",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "homepage": "https://github.com/ohmyzsh/ohmyzsh",
     "file": "install.sh",
     "tag": "SCRIPT • MIT",
