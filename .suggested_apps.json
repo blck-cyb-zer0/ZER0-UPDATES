@@ -6,6 +6,7 @@
   "fdroid:com.binaryunit.aodled",
   "fdroid:com.eden.alarmplus",
   "fdroid:com.filestech.agenda_tech",
+  "fdroid:com.hermesagent.hermes_android",
   "fdroid:com.saschl.cameragps",
   "fdroid:com.tokyoxpa3.socksclient",
   "fdroid:com.zoffcc.applications.aod",
@@ -50,6 +51,7 @@
   "github:dannagle/packetsender",
   "github:dota2modmanager/dota2-mod-manager",
   "github:ekristen/aws-nuke",
+  "github:enjoyerofslop/droidplay-core",
   "github:euanriggans/bulkurlopener",
   "github:fatedier/frp",
   "github:fetacore/infinitex",
@@ -64,6 +66,7 @@
   "github:ironclad/rivet",
   "github:jonasbernard/fakestandby",
   "github:jr4dh3y/boxbox",
+  "github:julien-cpsn/atac",
   "github:kaegi/alass",
   "github:kemalai/freecrawl-seo-tool",
   "github:kilian/fromscratch",
@@ -76,6 +79,7 @@
   "github:motalim-ai/adawat",
   "github:mumu-lhl/ciyue",
   "github:orhun/binsider",
+  "github:pa-jesusf/kikoflu",
   "github:pool-of-tears/greenstash",
   "github:prateekmedia/appimagepool",
   "github:ramazankara/nightjar",
@@ -94,6 +98,7 @@
   "github:teamamaze/amazefileutilities",
   "github:tribixbite/cleverkeys",
   "github:wsk-build/dshbox",
-  "github:xiaochangxu/avbox"
+  "github:xiaochangxu/avbox",
+  "github:yogeshpaliyal/keypass"
  ]
 }
