@@ -1,103 +1,208 @@
 {
-  "generated_at": "2026-12-08T01:37:55.541507+00:00",
+  "generated_at": "2026-12-08T17:55:51.802606+00:00",
   "articles": [
     {
+      "cat": "Other",
+      "title": "Manchester City prepare legal defense against Premier League financial charges",
+      "summary": "Manchester City are organizing their legal arguments as they prepare to appeal the Premier League's decision charging the club with more than 100 financial rule breaches. The independent commission recently published its findings, prompting club officials and their legal team to formulate a comprehensive defense ahead of the upcoming appeal hearings.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Manchester United fans rule out Carrington protest before Leipzig match",
+      "summary": "A Manchester United supporter group confirmed they will not stage a protest at the Carrington training ground prior to the Champions League fixture against RB Leipzig. Despite dropping plans for a physical demonstration, the fans emphasized that they will persist with peaceful campaigns against the club's current ownership structure moving forward.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg"
+    },
+    {
+      "cat": "Transfer",
+      "title": "Declan Rice signs long-term contract extension with Arsenal",
+      "summary": "Arsenal midfielder Declan Rice has committed his future to the club by signing a lucrative new long-term contract that runs until 2031. The England international has established himself as an influential figure within Mikel Arteta's squad since arriving, securing his place at the Emirates Stadium for the foreseeable future.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg"
+    },
+    {
       "cat": "Match Report",
-      "title": "Rangers Edge Hibernian in Scottish League Cup Preview",
-      "summary": "VAR decisions took center stage at Easter Road as Rangers narrowly defeated Hibernian in a dress rehearsal for the upcoming Scottish League Cup final. Both teams tested each other in a competitive fixture that highlighted the growing importance of video review technology in domestic Scottish football, giving supporters a glimpse of what to expect in the showpiece match.",
+      "title": "Manchester United secure impressive Premier League victory against Coventry",
+      "summary": "Manchester United delivered one of their most impressive performances under manager Mauricio Pochettino by defeating Coventry in the Premier League. The match highlighted subtle tactical adjustments implemented by the coaching staff, showcasing positive early signs as the team adapts to the manager's attacking philosophies and overall playing style.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5beb/live/b45d6f80-f24a-11f1-9dd6-fbf6818d6ef3.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Wayne Rooney experiences career renaissance and successful television appearance",
+      "summary": "Former Manchester United and England captain Wayne Rooney has experienced a notable professional renaissance this year. His profile received an additional boost following a successful appearance on the popular reality television program I'm a Celebrity... Get Me Out of Here!, which has significantly elevated his public brand.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/75a2/live/bb2326d0-f24e-11f1-ab47-41c52e61b6df.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Football clubs face rising financial threats from climate change",
+      "summary": "Football clubs are facing a developing financial threat as the sport deals with increasing weather-related operational costs, escalating insurance pressures, and the complex challenge of adapting to a changing climate. These emerging environmental factors could potentially impact the long-term economic stability of professional sports organizations.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Antonio Nusa prepares for Champions League clash against Manchester United",
+      "summary": "RB Leipzig winger Antonio Nusa is enjoying strong form ahead of his side's crucial Champions League fixture against Manchester United. The young player credited lessons learned from observing experienced professionals like Ronaldo and Nani for helping him elevate his performance levels to the elite European stage.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ee8d/live/b85a6c20-ef28-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Barcelona target Rodri ahead of upcoming Champions League encounter",
+      "summary": "La Liga leaders Barcelona prepare to face Manchester City in a high-profile European fixture that places former player Rodri in the spotlight. The Catalan club hopes to translate their strong domestic form into continental success by targeting top-tier additions to bolster their squad for the Champions League campaign.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cb6d/live/8b0222e0-f2ed-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Nottingham honors Tom Gordon Savage for inspiring Juventus kit",
+      "summary": "Tom Gordon Savage, the man responsible for Juventus adopting their iconic black and white striped kit, was honored in his home city of Nottingham. Historical accounts highlight how his influence permanently shaped the visual identity and traditions of the famous Italian football club.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f516/live/32c85180-ece9-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Transfer gossip links Erling Haaland with a move to Barcelona",
+      "summary": "Transfer speculation suggests Erling Haaland has set his sights on a future move to Barcelona, according to the latest Tuesday gossip reports. Additional rumors indicate that both Arsenal and Brighton are monitoring AC Milan player Alphadjo Cisse as clubs plan potential squad reinforcements for upcoming transfer windows.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Ibrahim Mbaye aims to impact Aston Villa's Champions League match",
+      "summary": "Young talent Ibrahim Mbaye has provided Aston Villa supporters with promising glimpses of his potential during his early appearances. The forward now prepares for a high-stakes Champions League encounter against his former club, Paris Saint-Germain, where he hopes to make a decisive impact on the pitch.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7085/live/26e8fa10-f264-11f1-96a0-edd3735fea89.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Rangers edge past Hibernian in Scottish League Cup rehearsal",
+      "summary": "Rangers secured a narrow victory against Hibernian at Easter Road during a fixture that served as a dress rehearsal for the Scottish League Cup final. Video Assistant Referee decisions dominated the post-match discussions following a series of significant refereeing calls made during the competitive encounter.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2adb/live/c6e81cc0-f297-11f1-ba82-438fb2deb8de.jpg"
     },
     {
       "cat": "Other",
-      "title": "Manchester United Drawn Away to Chelsea in FA Cup",
-      "summary": "Manchester United have been handed a tough away fixture against Chelsea in the third round of the FA Cup. The Stamford Bridge showdown stands out as one of six all-Premier League ties in the historic tournament's third round, promising an entertaining encounter between two of English football's heavyweight clubs early next year.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/edc6/live/ec874e80-f272-11f1-bd79-bb64d71299ee.jpg"
+      "title": "Mauricio Pochettino maintains match preparations despite fan protest",
+      "summary": "Manchester United manager Mauricio Pochettino confirmed that his team's preparations for their Champions League match against RB Leipzig remained unchanged despite recent fan demonstrations. Protestors had previously blocked the team bus from leaving the Carrington training ground, though police intervention safely escorted the squad through.",
+      "link": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+      "image": "https://i.guim.co.uk/img/media/689c301e8aeca0e849c1f5835823b93391383d50/746_709_4114_3291/master/4114.jpg?width=1000&quality=85&auto=format&fit=max&s=88ba06bad73c40ba1ca18ced79e2ed1a"
     },
     {
-      "cat": "Injury",
-      "title": "Pochettino Blames Premier League for Leny Yoro Injury",
-      "summary": "Manchester United manager Mauricio Pochettino has pointed the finger at the Premier League following a muscle injury sustained by defender Leny Yoro. The club believes the issue was caused by the league's refusal to grant adequate warm-up time before a delayed fixture against Coventry City, forcing players into unfavorable physical conditions.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg"
+      "cat": "Other",
+      "title": "Publication reveals latest rankings in women's football world list",
+      "summary": "The countdown for the world's best female footballers has commenced with the release of players ranked from 100 to 71. Talents such as Signe Gaupset, Sofia Cantore, and Bernadette Kakounan were among the first group of athletes featured in the comprehensive global ranking announcement.",
+      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "image": "https://i.guim.co.uk/img/media/096fb01a1ebc71cc36602a29616ecc877e817d36/0_0_1250_1000/master/1250.jpg?width=1000&quality=85&auto=format&fit=max&s=1f3e08984820acdbc5d9f6a82467e7b5"
+    },
+    {
+      "cat": "Other",
+      "title": "Enzo Maresca maintains trust in Manchester City hierarchy",
+      "summary": "Manchester City manager Enzo Maresca stated that he maintains full confidence in the club's hierarchy following the release of an independent commission's extensive report. The 958-page document detailed numerous breaches of Premier League financial regulations, but the manager insisted his perspective on the club remains completely unchanged.",
+      "link": "https://www.theguardian.com/football/2026/dec/07/enzo-maresca-manchester-city-hierarchy-financial-rule-breach-publication-premier-league",
+      "image": "https://i.guim.co.uk/img/media/20aeb3262e0bf53a2f6a43e6febe50a4c02d91d1/468_0_4680_3744/master/4680.jpg?width=1000&quality=85&auto=format&fit=max&s=7f6385ed7ef1cd63ca3c54d8263d492c"
     },
     {
       "cat": "Transfer",
-      "title": "Jeff Bezos Consortium Approved for Liverpool Stake",
-      "summary": "A high-profile investment consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin has received regulatory approval to purchase a significant minority stake in Liverpool. The deal brings new financial backing to the Premier League club from prominent technology figures, marking another major American investment in English football.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Erling Haaland Linked With Sensational Move to Barcelona",
-      "summary": "Transfer gossip indicates that Manchester City striker Erling Haaland reportedly has his heart set on a future transfer to Barcelona. Meanwhile, Arsenal and Brighton are rumored to be keeping a close eye on AC Milan's Alphadjo Cisse, with winter window speculations beginning to heat up across European football.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png"
+      "title": "Declan Rice signs lucrative contract extension to remain at Arsenal",
+      "summary": "Declan Rice has secured his long-term future with Arsenal by signing an extension keeping him at the Emirates Stadium until 2031. The agreement includes an option for an additional year and places the England midfielder among the club's highest earners following his stellar performances under Mikel Arteta.",
+      "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+      "image": "https://i.guim.co.uk/img/media/e4e87c3a53bc41227eeb6820dd961ac8f0c6d4f7/995_509_6180_4944/master/6180.jpg?width=1000&quality=85&auto=format&fit=max&s=b85b58773ebbeeb261d2ecd4653b4255"
     },
     {
       "cat": "Other",
-      "title": "Somali Referee Omar Artan Appointed to Conference League",
-      "summary": "Somali referee Omar Artan has been appointed to officiate an upcoming match in the UEFA Conference League. This milestone represents a historic moment for African officiating in European club football competitions, showcasing increasing diversity and global opportunities for top-flight match officials on the international stage.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e587/live/c2541be0-f27a-11f1-afc8-1fa1277e7603.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Notts County Hold Off Guiseley to Reach FA Cup Round",
-      "summary": "League One side Notts County advanced to the FA Cup third round with a hard-fought 4-2 victory over seventh-tier Guiseley. Despite Guiseley mounting a spirited second-half comeback with two penalties scored within five minutes to narrow a 3-0 deficit, Notts County successfully defended their lead to secure progress in the historic knockout competition.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0838/live/68d803d0-f287-11f1-a094-5fdc692f3e33.jpg"
+      "title": "East Asian federations support Gianni Infantino's FIFA re-election bid",
+      "summary": "Eight East Asian football federations, including China and South Korea, have announced their backing for Gianni Infantino's re-election as FIFA president. This collective endorsement serves as a significant setback for rival candidate Kozo Tashima as campaigning continues ahead of the upcoming presidential vote.",
+      "link": "https://www.theguardian.com/football/2026/dec/08/east-asian-football-federations-fifa-infantino-tashima",
+      "image": "https://i.guim.co.uk/img/media/e8eab0f393f7d96cabb7f26caa17ed82febeb43d/462_0_5729_4583/master/5729.jpg?width=1000&quality=85&auto=format&fit=max&s=e7a7c1f96390081769ca21589a07fca6"
     },
     {
       "cat": "Other",
-      "title": "FA Cup Third-Round Draw Sets Up Potential Giantkillings",
-      "summary": "The FA Cup third-round draw has produced exciting prospects for lower-league clubs, with non-league Barrow facing an away trip to Coventry and Exeter hosting Manchester City. In addition to these potential giantkilling ties, several high-profile Premier League clashes were drawn, headlined by Chelsea hosting Manchester United at Stamford Bridge.",
-      "link": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
-      "image": "https://i.guim.co.uk/img/media/d38c2a6567bdae4dbc1e3fd92134b03a02912b57/418_0_4191_3352/master/4191.jpg?width=1000&quality=85&auto=format&fit=max&s=47ce226845583c77bc3a7b8e5a42d47d"
+      "title": "Syrians work to restore historical Abbasiyyin Stadium in Damascus",
+      "summary": "Local residents and former sports figures in Damascus are undertaking restoration efforts to bring sporting events back to the historic Abbasiyyin Stadium. Two years following the fall of Bashar al-Assad, community members are striving to revive the venue where generations of athletes once celebrated their careers.",
+      "link": "https://www.theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war",
+      "image": "https://i.guim.co.uk/img/media/35196d96b0c6788f48518dab27fdde04803d7e80/0_0_5000_4000/master/5000.jpg?width=1000&quality=85&auto=format&fit=max&s=485d324d3af87b45b00b6c7cdfe5d6f0"
+    },
+    {
+      "cat": "Other",
+      "title": "Marseille supporters rally behind player amid fan violence scrutiny",
+      "summary": "Marseille's ultra group, the South Winners, displayed supportive banners during their dramatic Mediterranean derby victory to back an individual following recent fan violence. The demonstration drew renewed attention to security concerns surrounding club supporters following clashes involving visiting fans in recent weeks.",
+      "link": "https://www.theguardian.com/football/2026/dec/08/marseille-ultras-anti-racism-violence-levski-sofia",
+      "image": "https://i.guim.co.uk/img/media/63b7c3babe52899a679a887b758b161608c3305f/95_0_2500_2000/master/2500.jpg?width=1000&quality=85&auto=format&fit=max&s=d02540ba7291ddaccb35d5f859ec04f1"
+    },
+    {
+      "cat": "Other",
+      "title": "Carla Ward leads Republic of Ireland to Women's World Cup",
+      "summary": "The Republic of Ireland secured historic qualification for the 2027 Women's World Cup under the guidance of head coach Carla Ward. A landmark victory over Poland in front of a record-breaking crowd in Dublin capped off a decade of remarkable growth for the national women's football team.",
+      "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
+      "image": "https://i.guim.co.uk/img/media/63f76aec6eb6e380addec0157234b8fc9901fd93/256_0_3970_3175/master/3970.jpg?width=1000&quality=85&auto=format&fit=max&s=1111f90f1c56b4b5033cc2060f73749f"
+    },
+    {
+      "cat": "Other",
+      "title": "Manchester City prepare legal appeal against unprecedented financial ruling",
+      "summary": "Manchester City executives and their legal representatives are preparing an appeal against the independent commission's comprehensive ruling on financial rule breaches. The club's legal strategy is expected to challenge the conclusions reached within the massive disciplinary document during the upcoming appellate hearings.",
+      "link": "https://www.theguardian.com/football/2026/dec/08/defiant-manchester-city-defence-financial-charges-crown-prince-abu-dhabi",
+      "image": "https://i.guim.co.uk/img/media/a0999a27c9e6255e4b49f4d729e2af6fc9eea71b/446_0_5000_4000/master/5000.jpg?width=1000&quality=85&auto=format&fit=max&s=ef0aabb574741efef6e3b00ba3204fd4"
+    },
+    {
+      "cat": "Other",
+      "title": "Newly published emails detail Manchester City financial account plans",
+      "summary": "Recently uncovered emails published within an independent disciplinary commission report reveal that Manchester City's plan to falsify accounts began in 2010. Senior executives reportedly recognized that operational expenditures heavily outweighed commercial income, prompting strategies to address their financial reporting.",
+      "link": "https://www.skysports.com/football/news/12040/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
+      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-manchester-city-man-city_7365014.jpg?20260930153117"
+    },
+    {
+      "cat": "Other",
+      "title": "Billy Loughnane breaks historical British flat racing win record",
+      "summary": "Jockey Billy Loughnane made horse racing history at Southwell by securing his 270th winner of the calendar year aboard The Anthony Gover. This victory allowed Loughnane to surpass the long-standing British flat racing record previously held by Sir Gordon Richards since 1947.",
+      "link": "https://www.skysports.com/watch/video/13621597/history-maker-loughnane-breaks-flat-record-for-most-wins-in-a-calendar-year",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-billy-loughnane-record_7428012.jpg?20261208154039"
+    },
+    {
+      "cat": "Other",
+      "title": "Aidan O'Brien enters runner at Lingfield Park to chase title",
+      "summary": "Trainer Aidan O'Brien has scheduled a runner to compete at Lingfield Park as part of his strategy to secure the British flat Trainers' Championship. O'Brien aims to fend off strong competition from rival trainer Andrew Balding in the closing stages of the title race.",
+      "link": "https://www.skysports.com/racing/news/12040/13621613/aidan-obrien-is-out-to-make-a-stand-at-lingfield-park",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-andrew-balding-aidan-obrien_7428081.jpg?20261208165540"
+    },
+    {
+      "cat": "Other",
+      "title": "PDC announces key dates and schedule for 2027 darts season",
+      "summary": "The Professional Darts Corporation has released its official schedule and key tournament dates for the upcoming 2027 season. Top professional players like Luke Littler, Luke Humphries, and Gerwyn Price prepare to compete across various high-profile events for championship success.",
+      "link": "https://www.skysports.com/darts/news/12040/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action",
+      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-world-grand-prix-darts_7360994.jpg?20260925112437"
+    },
+    {
+      "cat": "Other",
+      "title": "Kaya Baysal responds to Luke Littler over international allegiance choice",
+      "summary": "Teenage darts prodigy Kaya Baysal responded to comments from Luke Littler regarding his decision to represent Turkey instead of England at the World Darts Championship. Baysal stated that the world number one is entitled to his perspective while remaining focused on his international career.",
+      "link": "https://www.skysports.com/darts/news/12040/13621499/kaya-baysal-says-luke-littler-is-entitled-to-his-opinion-after-deciding-to-represent-turkey-at-the-world-darts-championship",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-kaya-baysal-darts_7428070.jpg?20261208163951"
+    },
+    {
+      "cat": "Other",
+      "title": "Isack Hadjar leads post-season Formula 1 test as Ferrari face issues",
+      "summary": "Red Bull driver Isack Hadjar posted the fastest lap during the Formula 1 post-season testing session in Abu Dhabi. Meanwhile, Ferrari encountered power unit difficulties that significantly limited track time for drivers Lewis Hamilton and Charles Leclerc.",
+      "link": "https://www.skysports.com/f1/news/12040/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-f1-isack-hadjar_7427981.jpg?20261208151339"
+    },
+    {
+      "cat": "Other",
+      "title": "Tyson Fury and Anthony Joshua take precautions against seasonal illness",
+      "summary": "Heavyweight boxers Tyson Fury and Anthony Joshua are implementing strict preventative health measures to avoid contracting the flu. Both athletes are prioritizing their well-being to ensure their upcoming high-profile bout in Cardiff proceeds without health complications.",
+      "link": "https://www.skysports.com/boxing/news/12040/13621538/fury-vs-joshua-high-risk-of-illness-a-concern-for-both-tyson-fury-and-anthony-joshua-amid-record-flu-diagnoses-in-uk",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-boxing_7427560.jpg?20261208080009"
     },
     {
       "cat": "Transfer",
-      "title": "Bezos-Backed Group Approved for Liverpool Takeover Path",
-      "summary": "A consortium featuring Amazon founder Jeff Bezos has received formal clearance from regulators and the Premier League to buy a 38% stake in Liverpool through 1892 Holdings. The agreed investment, initially announced in August, includes provisions that could pave the way for a complete club takeover by the new investors in the future.",
-      "link": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
-      "image": "https://i.guim.co.uk/img/media/cc66d9fe7934f5467c442e53947402b9aff8f76d/458_0_4583_3667/master/4583.jpg?width=1000&quality=85&auto=format&fit=max&s=c9b5bdb2ac5735c1c5872341714ad30e"
-    },
-    {
-      "cat": "Injury",
-      "title": "Jalen Hurts Making Positive Progress From Blood Clots",
-      "summary": "Philadelphia Eagles quarterback Jalen Hurts is making encouraging progress in his recovery from blood clots. An update shared on social media by his agent confirmed the positive health update, offering relief to the NFL franchise and its supporters as they monitor the star player's ongoing medical rehabilitation and potential return timeline.",
-      "link": "https://www.skysports.com/nfl/news/12040/13621370/jalen-hurts-making-positive-progress-in-blood-clots-recovery-according-to-agent-of-philadelphia-eagles-quarterback",
-      "image": "https://e2.365dm.com/26/10/1920x1080/skysports-jalen-hurts-philadelphia-eagles_7377791.jpg?20261015191840"
-    },
-    {
-      "cat": "Other",
-      "title": "Former England Cricket Captain Heather Knight Retires",
-      "summary": "Former England women's cricket captain Heather Knight has officially announced her retirement from all forms of the sport at the age of 35. Knight leaves behind a legacy as one of the most respected figures in modern international cricket, having led the national team through numerous successful campaigns over a distinguished career.",
-      "link": "https://www.skysports.com/cricket/news/12040/13621358/heather-knight-former-england-womens-captain-retires-from-all-forms-of-cricket",
-      "image": "https://e2.365dm.com/26/07/1920x1080/skysports-heather-knight-england_7296052.jpg?20260712165657"
-    },
-    {
-      "cat": "Other",
-      "title": "Ollie Robinson Considered Retirement Before England Recall",
-      "summary": "Fast bowler Ollie Robinson has revealed that being dropped from the England Test team in 2024 left him contemplating retirement from cricket altogether. Now 33 years old, Robinson has overcome those doubts and is preparing to lead the England bowling attack during the upcoming three-Test tour of South Africa.",
-      "link": "https://www.skysports.com/cricket/news/12040/13621305/ollie-robinson-felt-like-retiring-after-england-axe-but-now-welcomes-south-africa-challenge-after-dream-return",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-ollie-robinson_7325716.jpg?20260819144334"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Rangers Beat Hibernian to Go Top of Scottish Table",
-      "summary": "Rangers climbed back to the summit of the Scottish Premiership following a dramatic and chaotic away match against Hibernian. Ryan Naderi played a decisive role by scoring twice from the penalty spot, securing a 2-1 victory for Rangers in a fiery encounter filled with contentious moments and intense competition.",
-      "link": "https://www.skysports.com/football/hibernian-vs-rangers/report/558432",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-gers-ryan-naderi_7427374.jpg?20261207204129"
-    },
-    {
-      "cat": "Other",
-      "title": "Los Angeles Chargers Fire Offensive Coordinator Mike McDaniel",
-      "summary": "The Los Angeles Chargers have dismissed offensive coordinator Mike McDaniel following a disappointing 1-11 start to the 2026 NFL season. The franchise announced the coaching change on Monday in response to their offensive struggles and the team's dismal record during the ongoing campaign, looking for a fresh direction moving forward.",
-      "link": "https://www.skysports.com/nfl/news/12040/13621291/los-angeles-chargers-fire-offensive-coordinator-mike-mcdaniel-after-woeful-1-11-start-to-2026-season",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-mike-mcdaniel-los-angeles-chargers_7427268.jpg?20261207173001"
+      "title": "Ben Stokes signs flexible one-year contract extension with Durham",
+      "summary": "England cricket star Ben Stokes has agreed to a flexible one-year contract with Durham county. The specialized agreement allows the all-rounder to balance his commitments with the county side alongside opportunities to participate in global franchise cricket leagues.",
+      "link": "https://www.skysports.com/cricket/news/12040/13621595/ben-stokes-former-england-captain-signs-one-year-flexible-contract-with-durham-that-will-allow-him-to-play-in-the-ipl",
+      "image": "https://e0.365dm.com/26/09/1920x1080/skysports-ben-stokes-durham_7342440.jpg?20260905190443"
     }
   ]
 }

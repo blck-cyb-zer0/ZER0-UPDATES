@@ -1,243 +1,215 @@
 {
-  "generated_at": "2026-12-08T01:38:08.471790+00:00",
+  "generated_at": "2026-12-08T17:56:19.584990+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "Instinct and DoorDash Partner for Automated Deliveries",
-      "summary": "Instinct and DoorDash have announced a new partnership aimed at introducing advanced automation to the food delivery sector, potentially allowing artificial intelligence systems to place and manage food orders directly for users.",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
+      "title": "Three men charged with illegally diverting Nvidia GPUs to Megaspeed",
+      "summary": "Three individuals face federal charges for violating the Export Control Reform Act, smuggling goods, and conspiring to defraud the United States by diverting Nvidia graphics processing units to an entity named Megaspeed.",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801"
     },
     {
       "cat": "Tech",
-      "title": "Allstate CEO Calls Major Tech Outage Intentional",
-      "summary": "In an internal video obtained by media outlets, Allstate leadership discussed ongoing security threats and described a recent widespread technological outage as both intentional and necessary, though they stopped short of confirming a cyberattack.",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640"
+      "title": "Google launches Nano Banana 3 for professional image editing",
+      "summary": "Google has introduced its Nano Banana 3 model, which improves object differentiation, breaks down pictures into distinct layers, and handles multi-turn edits better than previous versions to compete in pro image editing.",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680"
     },
     {
       "cat": "Tech",
-      "title": "Nvidia Secret Deal Helped Chinese Labs Train AI",
-      "summary": "DeepSeek revealed it utilized technology tied to a secret agreement between Nvidia and the Chinese government to successfully train a frontier large language model in 2024, bypassing certain standard restrictions.",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
+      "title": "Startup Formal raises $35M to secure AI agent networks",
+      "summary": "Crypto-backed startup Formal has secured $35 million from investors like a16z and Thrive. Founded by Mokhtar Bacha, the company restricts AI agent permissions at the network layer and is rapidly acquiring major enterprise customers.",
+      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818"
     },
     {
       "cat": "Tech",
-      "title": "Suno Launches New Label for AI Music",
-      "summary": "Music platform Suno is attempting to redefine perceptions of artificial intelligence in the music industry by launching a dedicated new record label, despite the creation process relying significantly on AI tools.",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
+      "title": "Nothing releases $199 notetaking earbuds for AI productivity",
+      "summary": "Nothing has launched a pair of $199 notetaking earbuds, marking the company's first major foray into AI-driven productivity tools by utilizing a form factor that users are already accustomed to carrying daily.",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
+    },
+    {
+      "cat": "Tech",
+      "title": "Nori introduces SuperNori AI agent for family management",
+      "summary": "Nori has launched an AI assistant called SuperNori designed to help families handle daily tasks. The agent can plan meals, order groceries, make phone calls, and organize important family documents.",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593"
+    },
+    {
+      "cat": "Tech",
+      "title": "Nvidia executives reportedly learned of chip diversion from journalists",
+      "summary": "Despite internal issues regarding smuggled hardware, many senior Nvidia executives apparently discovered the chip diversion involving Megaspeed only after reading a New York Times investigative report published in October 2025.",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
+    },
+    {
+      "cat": "Tech",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "summary": "Roblox is rolling out its Build AI creation tool in the United States. The company reports that over 1.3 million players have already used the feature to generate more than 300,000 games.",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "The New York Times sues SpaceXAI over Grok training data",
+      "summary": "The New York Times has filed a lawsuit against SpaceXAI, alleging the company used copyrighted journalistic work to train the Grok AI model, following similar legal actions against OpenAI, Microsoft, and Perplexity.",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "TeamViewer urges software updates following critical device takeover bug",
+      "summary": "TeamViewer is strongly advising users to immediately update their software after a newly discovered security flaw allowed hackers to gain control of user devices, prompting the company to implement server-side fixes.",
+      "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802"
+    },
+    {
+      "cat": "Tech",
+      "title": "AI-native food delivery startup Bites secures $6 million",
+      "summary": "Bites, an AI food ordering startup founded by a Grubhub co-founder, has raised $6 million. The app connects consumers directly to restaurants through AI assistants, bypassing traditional third-party delivery marketplaces.",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677"
+    },
+    {
+      "cat": "Tech",
+      "title": "Commodore returns with the Callback 8020 flip phone",
+      "summary": "Under new ownership, the Commodore brand is relaunching to combat smartphone addiction with the release of the Commodore Callback 8020, a functional and nostalgic flip phone designed to reduce constant connectivity.",
+      "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/starlight_charm.jpg?resize=1200,488"
+    },
+    {
+      "cat": "Tech",
+      "title": "Startup Inco AI raises $45M to speed up AI inference",
+      "summary": "Six-month-old startup Inco has raised $45 million to deploy AI agents that make other AI models run faster and cheaper, betting that its proprietary engineering expertise will maintain its competitive edge.",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "Streamer Kai Cenat signs massive $125M deal with Amazon",
+      "summary": "Top live streamer Kai Cenat has signed a multi-year agreement worth up to $125 million with Amazon. The partnership spans Twitch, Prime Video, Amazon MGM Studios, and podcast network Wondery for exclusive streaming events.",
+      "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Google updates Nano Banana 3 with custom style creation",
+      "summary": "Google has integrated its new Nano Banana 3 image generation model into the Gemini app, allowing users to build custom artistic styles and perform advanced edits directly within the interface.",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Apple Watch Series 12 drops to all-time low price of $299",
+      "summary": "As part of returning holiday sales, the Apple Watch Series 12 has dropped to an all-time low price of $299, offering a $100 discount at major retailers including Amazon and Best Buy.",
+      "link": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Nothing introduces Ear Note headphones for meeting recording",
+      "summary": "Expanding into the life-recording hardware trend, Nothing has launched the Ear Note headphones, a device designed to record meetings and help users easily keep track of essential spoken information.",
+      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Amazon begins testing four-legged delivery robots for doorsteps",
+      "summary": "Amazon is testing four-legged robots designed to carry packages from delivery vans parked at the curb directly to a customer's front doorstep, helping delivery drivers manage their routes more efficiently.",
+      "link": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Roblox rolls out Build AI game creation tool in the US",
+      "summary": "Roblox is releasing its Build feature in the US, allowing verified users aged nine and older to create games on mobile devices using simple text prompts and AI technology.",
+      "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Life360 launches Apple Watch app to track young children",
+      "summary": "Life360 is releasing a new US app for the Apple Watch, enabling parents to track the real-time location of children who do not yet own a standard smartphone directly on the Life360 map.",
+      "link": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/life360-apple-watch.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Laptops face stark divide in 2026 amid rising RAM costs",
+      "summary": "The 2026 laptop market features intense competition and diverse high-end choices, but severe industry-wide RAM price hikes have driven up costs and forced consumers to pay significantly more for personal computers.",
+      "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LAPTOPS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "AI chip shortage expected to increase car prices by $200",
+      "summary": "A persistent global memory chip shortage driven by AI demand is predicted to add approximately $300 to the cost of new vehicle purchases by the year 2027, according to industry reports.",
+      "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Google unveils Nano Banana 3 model with layer support",
+      "summary": "Google has officially launched its Nano Banana 3 image model across the Gemini ecosystem, bringing advanced transparency features and layer-based editing capabilities to everyday users.",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
     },
     {
       "cat": "Science",
-      "title": "Quantum Diamond Microscope Could Scan Human Brains",
-      "summary": "Developers at Lucid Matter are currently working on a novel quantum diamond microscope designed to detect electrical signals inside the human brain with unprecedented levels of speed and accuracy.",
-      "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675"
+      "title": "Mapping reveals remaining magma plumbing beneath Toba supervolcano",
+      "summary": "New geological mapping of the Toba supervolcano's plumbing system has identified fresh magma reserves capable of fueling future eruptions, though scientists note they are unlikely to match past historical cataclysms.",
+      "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Wing and DoorDash Expand Drone Delivery Plans",
-      "summary": "Alphabet subsidiary Wing and DoorDash are expanding their ongoing drone delivery partnership, with formal plans to launch operations across 50 communities spanning 10 major metropolitan areas in the United States by 2027.",
-      "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801"
+      "title": "Unistellar Envision smart binoculars reviewed as overpriced",
+      "summary": "The Unistellar Envision smart binoculars offer a few intriguing technological features, but reviewers argue that their exceptionally high retail price makes them a poor value for most consumers.",
+      "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header-1152x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "Blue Origin Secures Ten Billion in Funding",
-      "summary": "Jeff Bezos's space venture, Blue Origin, has raised ten billion dollars in its first external funding round. The massive investment features backing from major tech companies, Wall Street firms, and prominent venture capitalists.",
-      "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941"
-    },
-    {
-      "cat": "Business",
-      "title": "Bitcoin Price Drop Triggers Trump Media Margin Call",
-      "summary": "Trump Media & Technology Group faces financial pressure after borrowing millions backed by its bitcoin stockpile. The recent plummet in cryptocurrency prices has triggered a margin call, forcing the company to pay up.",
-      "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798"
-    },
-    {
-      "cat": "Tech",
-      "title": "Reddit Restricts Teen Access to Chats and Profiles",
-      "summary": "Social platform Reddit is implementing stricter safety measures for teenagers by disabling public profiles and follower counts. Teens will also face new limits regarding initiating and receiving chat requests from other users.",
-      "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "Kindle Introduces Author Notes Feature",
-      "summary": "Amazon's Kindle is rolling out a new Author Notes feature that provides readers with behind-the-scenes insights, favorite quotes, and commentary directly from well-known authors regarding their published works.",
-      "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?resize=1200,675"
-    },
-    {
-      "cat": "Tech",
-      "title": "OpenAI Seeks Dismissal in School Shooting Lawsuits",
-      "summary": "OpenAI has asked a court to dismiss lawsuits related to a school shooting and deny legal responsibility, following a federal judge's decision to reject the company's request to keep specific ChatGPT conversation excerpts under seal.",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Business",
-      "title": "New York Times Acquires Film Site Letterboxd",
-      "summary": "The New York Times has agreed to acquire Letterboxd, a popular social networking platform where film enthusiasts rate and discuss movies. The platform will reportedly remain free to access while maintaining optional paid subscription tiers.",
-      "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "Lego Begins Shipping 3D-Printed Plastic Parts",
-      "summary": "The Lego Group has started shipping its third-ever 3D-printed plastic element, utilizing lasers to fuse material together to create complex, tiny working mechanisms like functional clock gearboxes inside new toy bricks.",
-      "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Acer and Best Buy Handheld Gaming Price Confirmed",
-      "summary": "A heavily discounted price for a new high-end gaming handheld from Acer and Best Buy proved to be extremely limited, as only the initial batch sold out instantly before standard pricing took effect.",
-      "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Lucid shifts platform strategy to prioritize manufacturing cost",
+      "summary": "Following a strong focus on vehicle efficiency and performance, EV maker Lucid is now prioritizing production cost efficiency to remain competitive in the evolving automotive marketplace.",
+      "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "NASA Releases First Images From Roman Space Telescope",
-      "summary": "NASA has published the first set of high-resolution images captured by the Nancy Grace Roman Space Telescope, featuring expansive views of the Milky Way center, the Carina Nebula, and the Fornax A galaxy.",
-      "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Fitbit Edge Introduces Automatic Bedtime Mode",
-      "summary": "The Fitbit Edge is receiving an update that automatically turns off its display, silences notifications, and disables tilt-to-wake features when it detects that the user has fallen asleep, mirroring similar features on other modern smartwatches.",
-      "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Business",
-      "title": "Amazon Discounts Echo Devices Back to Holiday Prices",
-      "summary": "Amazon has brought back deep discounts on several of its smart home devices, lowering the prices of popular items like the Echo Spot smart alarm clock and the latest Echo Show displays to previous holiday sales levels.",
-      "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Amazon Brings Author Commentary to Kindle Books",
-      "summary": "Amazon's new Author Notes feature allows readers to view personal commentary, favorite quotes, and creative inspirations directly from writers embedded within popular digital books available on the Kindle platform.",
-      "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Business",
-      "title": "PlayStation 5 Briefly Restocked at Direct Store",
-      "summary": "High demand driven by major video game releases has severely constrained retail console supplies, though Sony briefly restocked the digital edition PlayStation 5 at its standard manufacturer suggested retail price online.",
-      "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Analogue Rereleases DAC to Connect Retro Consoles",
-      "summary": "Analogue is bringing back its specialized digital-to-analog converter device, allowing retro gaming enthusiasts to connect classic hardware like the Game Boy directly to traditional cathode-ray tube televisions using native signals.",
-      "link": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "NASA's Roman telescope begins capturing deep space wonders",
+      "summary": "NASA's Roman space telescope has officially started operations, capturing breathtaking, highly detailed views of distant galaxies and deep space phenomena designed to leave observers in awe.",
+      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg"
     },
     {
       "cat": "World",
-      "title": "Recovered Files Reveal Arkansas Bar Exam Tampering",
-      "summary": "Newly recovered digital files have exposed an alleged bar exam tampering scheme in Arkansas that reportedly persisted continuously over a period of five years before being brought to light.",
+      "title": "Recovered files reveal five-year bar exam tampering in Arkansas",
+      "summary": "Newly recovered digital files have exposed an alleged scheme involving the tampering of bar exam results in Arkansas that reportedly continued undetected for a period of five years.",
       "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg"
     },
     {
       "cat": "Science",
-      "title": "Retatrutide Proves Most Powerful Obesity Drug Yet",
-      "summary": "Clinical trial results confirm that the experimental weight-loss drug retatrutide outperforms previous treatments, with participants losing up to twenty-nine percent of their body weight during head-to-head comparisons.",
+      "title": "Retatrutide confirmed as most powerful obesity drug in trial",
+      "summary": "Clinical head-to-head trials have confirmed retatrutide as the most potent obesity treatment yet, with patients losing up to 29% of their body weight compared to 23.5% for those taking tirzepatide.",
       "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "California Requires Accurate Wireless Coverage Maps",
-      "summary": "California regulators have ordered major wireless carriers including AT&T, Verizon, and T-Mobile to publish accurate signal strength maps, overruling the companies' attempts to keep their internal coverage data confidential.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Iran Claims Capture of Beached US Drone Boat",
-      "summary": "Iranian state media published photos and video footage showing a beached United States Saronic Corsair drone boat that was reportedly involved in rescuing an F-16 pilot near the Strait of Hormuz.",
-      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Paradox Admits Using AI Writing in Crusader Kings 3",
-      "summary": "Game developer Paradox has acknowledged using AI-assisted writing tools after suspicious fans raised questions, highlighting ongoing concerns about whether digital distribution platforms adequately enforce artificial intelligence disclosure rules.",
-      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Formula 1 Concludes Season in Abu Dhabi",
-      "summary": "The Formula 1 racing season has concluded with the Grand Prix in Abu Dhabi, wrapping up a competitive year of racing despite ongoing criticisms and flaws concerning the sport's technical regulations.",
-      "link": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308393305-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Panel to Discuss Ensuring AI Benefits Society",
-      "summary": "Industry experts and policymakers, including former government advisor Alondra Nelson who helped draft an artificial intelligence Bill of Rights, are hosting a live discussion focused on keeping AI safe and beneficial for society.",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Lucid Unveils 2027 Gravity GT-S Electric SUV",
-      "summary": "Lucid has offered a first drive of its upcoming 2027 Gravity GT-S, showcasing a new thousand-horsepower electric utility vehicle designed with a heavy emphasis on high-performance driving dynamics over standard touring comfort.",
-      "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "New Documentary Explores History of Video Arcades",
-      "summary": "A retrospective project titled Arcade Dreams explores the cultural history of coin-operated entertainment, tracing its evolution from early mechanical amusements and pinball machines through to modern video arcade cabinets.",
-      "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png"
-    },
-    {
-      "cat": "Tech",
-      "title": "Tidal Purges Millions of Unlistened AI Tracks",
-      "summary": "Music streaming platform Tidal is removing tens of millions of low-quality, artificial intelligence-generated songs after discovering that the vast majority of these daily uploads never receive a single listen from users.",
-      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg"
-    },
-    {
       "cat": "Business",
-      "title": "SpaceX and Tesla Call Off Merger Discussions",
-      "summary": "Elon Musk and corporate stakeholders have abandoned potential plans to merge SpaceX and Tesla after failing to reach a consensus regarding the overall financial valuation of the electric vehicle manufacturer.",
-      "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "New Trailer Released for Spider-Verse Sequel",
-      "summary": "A brand new preview trailer has been released for the upcoming animated film Beyond the Spider-Verse, highlighting key character dilemmas and continuing the critically acclaimed superhero film franchise.",
-      "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg"
+      "title": "Looking back at why IBM exited the personal computer market",
+      "summary": "An industry retrospective examines the complex business history behind why IBM ultimately decided to stop manufacturing personal computers, including the ThinkPad line, amid shifting copycat competition and corporate control.",
+      "link": "https://www.engadget.com/2335589/why-ibm-stopped-making-pcs-thinkpads/",
+      "image": "https://www.engadget.com/img/gallery/why-ibm-stopped-making-its-pcs-including-the-thinkpad/l-intro-1796307694.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Wi-Fi Routers Show Resilience to Extreme Heat",
-      "summary": "While excessive environmental temperatures can occasionally cause network connectivity troubles and hardware failures in networking equipment, heat is rarely the primary culprit behind standard home Wi-Fi router issues.",
-      "link": "https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/",
-      "image": "https://www.engadget.com/img/gallery/your-wi-fi-router-can-withstand-more-extreme-temperatures-than-you-think/l-intro-1796312497.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "NASA Unveils Early Roman Space Telescope Photos",
-      "summary": "NASA has surprised astronomers by releasing early scientific images from the Nancy Grace Roman Space Telescope much earlier than initial projections, which had previously suggested no visual data would be available until 2027.",
-      "link": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
-      "image": "https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/l-intro-1796687848.jpg"
+      "title": "Building a high-powered gaming PC using pre-owned hardware",
+      "summary": "With new computer components becoming increasingly expensive, savvy consumers can successfully cobble together pre-owned hardware to construct a powerful, high-performance gaming rig on a budget.",
+      "link": "https://www.engadget.com/2335580/used-parts-for-great-gaming-pc/",
+      "image": "https://www.engadget.com/img/gallery/used-parts-can-make-for-a-great-gaming-pc-if-you-know-what-youre-doing/l-intro-1796237971.jpg"
     }
   ]
 }
