@@ -1,202 +1,162 @@
 {
-  "generated_at": "2026-12-07T07:14:29.588871+00:00",
+  "generated_at": "2026-12-08T01:38:18.058091+00:00",
   "coupons": [
     {
-      "store": "Giftcards.com",
-      "code": "NGW15",
-      "desc": "Up to 15% off gift cards from 200+ brands during National Giftcard Week.",
-      "discount": "15% off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/Giftcards-com-National-Giftcard-Week-Up-to-15-off/22464975.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "Drop the LEGO Star Wars SMART Play Yoda's Hut & Jedi Training set.",
-      "discount": "Unknown",
-      "expires": 3,
-      "link": "https://www.dealnews.com/products/LEGO/LEGO-Star-Wars-SMART-Play-Yodas-Hut-Jedi-Training/568928.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "GIFTS",
-      "desc": "Nike Men's or Women's Free Metcon 7 Training Shoes in Summit White.",
+      "store": "Total Wine & More",
+      "code": "TWMDOOR",
+      "desc": "Get The Macallan Harmony Collection Single Malt Scotch for $200 with free delivery.",
       "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Nike-Mens-or-Womens-Free-Metcon-7-Training-Shoes-for-56-free-shipping/22470276.html?iref=rss"
+      "link": "https://www.dealnews.com/The-Macallan-Harmony-Collection-Single-Malt-Scotch-for-200-free-shipping/22473601.html?iref=rss"
     },
     {
-      "store": "Sephora",
-      "code": "BIGDEAL",
-      "desc": "Extra 20% off a purchase or extra 30% off from the Sephora Collection.",
-      "discount": "20% off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/Sephora-Holiday-Gift-Sale-Extra-20-off-free-same-day-shipping/22470244.html?iref=rss"
+      "store": "Total Wine & More",
+      "code": "TWMDOOR",
+      "desc": "Get Glenmorangie Palo Cortado Barrel Select Single Malt Scotch Whisky for $80.",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Glenmorangie-Palo-Cortado-Barrel-Select-Single-Malt-Scotch-Whisky-for-80-free-shipping-w-99/22473586.html?iref=rss"
+    },
+    {
+      "store": "Total Wine & More",
+      "code": "TWMDOOR",
+      "desc": "Shop limited time spirits specials with up to 50% off and free shipping.",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Total-Wine-More-Limited-Time-Spirits-Specials-Up-to-50-off-free-shipping-w-99/22473569.html?iref=rss"
+    },
+    {
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159 with free shipping.",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss"
+    },
+    {
+      "store": "Shutterfly",
+      "code": "ITSBACK",
+      "desc": "Shutterfly takes an extra 25% off your order on top of up to 50% off.",
+      "discount": "25% off",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Shutterfly-Stocking-Stuffers-Sale-Up-to-50-off-free-shipping-w-99/22473536.html?iref=rss"
     },
     {
       "store": "Kohl's",
       "code": "SHOP25",
-      "desc": "Take an extra 25% off most items in the super sale event.",
-      "discount": "25% off",
+      "desc": "Get The Big One Shower Caddy 2-Piece Set for $6 with free shipping.",
+      "discount": "Unknown",
       "expires": 7,
-      "link": "https://www.dealnews.com/Kohls-Super-Sale-for-Under-10-free-shipping-w-49/22470211.html?iref=rss"
+      "link": "https://www.dealnews.com/The-Big-One-Shower-Caddy-2-Piece-Set-for-6-free-shipping-w-49/22473535.html?iref=rss"
     },
     {
-      "store": "Under Armour",
-      "code": "EXTRA20",
-      "desc": "Under Armour Men's Mud Freek Printed Waterproof Boots drop to $71.98.",
-      "discount": "20% off",
-      "expires": 8,
-      "link": "https://www.dealnews.com/Under-Armour-Mens-Mud-Freek-Printed-Waterproof-Boots-for-72-free-shipping/22470188.html?iref=rss"
+      "store": "Shutterfly",
+      "code": "ITSBACK",
+      "desc": "Shutterfly offers up to 50% off sitewide plus an extra 25% off.",
+      "discount": "25% off",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Shutterfly-Personalized-Gifts-Sale-Up-to-50-off-shipping-varies/22473534.html?iref=rss"
     },
     {
-      "store": "Under Armour",
-      "code": "EXTRA20",
-      "desc": "Under Armour Men's UA Expanse Low Waterproof Trail Running Shoes in two colors.",
-      "discount": "20% off",
-      "expires": 8,
-      "link": "https://www.dealnews.com/Under-Armour-Mens-UA-Expanse-Low-Waterproof-Trail-Running-Shoes-for-51-free-shipping/22470187.html?iref=rss"
+      "store": "Kohl's",
+      "code": "SHOP25",
+      "desc": "Get The Big One Cutting Board with Knife for $4 with free shipping.",
+      "discount": "Unknown",
+      "expires": 7,
+      "link": "https://www.dealnews.com/The-Big-One-Cutting-Board-w-Knife-for-4-free-shipping-w-49/22473533.html?iref=rss"
     },
     {
-      "store": "Under Armour",
-      "code": "EXTRA20",
-      "desc": "Under Armour Men's UA Golf Pants in three colors via promo code.",
-      "discount": "20% off",
-      "expires": 8,
-      "link": "https://www.dealnews.com/Under-Armour-Mens-UA-Golf-Pants-for-29-free-shipping/22470186.html?iref=rss"
+      "store": "Shutterfly",
+      "code": "ITSBACK",
+      "desc": "Shutterfly's Cyber Monday Sale takes an extra 25% off with promo code.",
+      "discount": "25% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Shutterfly-Cyber-Monday-Sale-Up-to-50-off-shipping-varies/22473532.html?iref=rss"
     },
     {
-      "store": "Under Armour",
-      "code": "EXTRA20",
-      "desc": "Under Armour Men's Storm ColdGear Infrared Shield Jacket after promo code.",
-      "discount": "20% off",
-      "expires": 8,
-      "link": "https://www.dealnews.com/Under-Armour-Mens-Storm-Cold-Gear-Infrared-Shield-Jacket-for-36-free-shipping/22470177.html?iref=rss"
+      "store": "Lands' End",
+      "code": "HOLIDAYDEALS",
+      "desc": "Get Lands' End Men's Flannel Pajama Pants for $27 with free shipping.",
+      "discount": "Unknown",
+      "expires": 3,
+      "link": "https://www.dealnews.com/Lands-End-Mens-Flannel-Pajama-Pants-for-27-free-shipping-w-99/22473495.html?iref=rss"
     },
     {
-      "store": "Under Armour",
-      "code": "EXTRA20",
-      "desc": "Drop the Under Armour Men's UA Velocity Hoodie to $11.98 in several colors.",
-      "discount": "20% off",
-      "expires": 8,
-      "link": "https://www.dealnews.com/Under-Armour-Mens-UA-Velocity-Hoodie-for-12-free-shipping/22470166.html?iref=rss"
+      "store": "Lands' End",
+      "code": "HOLIDAYDEALS",
+      "desc": "Get Bedford Rib Quarter Zip Pullover Sweater for $40 with free shipping.",
+      "discount": "50% off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/Lands-End-Mens-Bedford-Rib-Quarter-Zip-Pullover-Sweater-for-40-free-shipping-w-99/22473494.html?iref=rss"
+    },
+    {
+      "store": "Shutterfly",
+      "code": "ITSBACK",
+      "desc": "Shutterfly's Cyber Monday Sale takes an extra 25% off your order.",
+      "discount": "25% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Shutterfly-Cyber-Monday-Sale-Up-to-50-off-shipping-varies/22473532.html?iref=rss-c142"
+    },
+    {
+      "store": "eBay",
+      "code": "JOLLYDEAL",
+      "desc": "Find new and refurb electronics on sale with an extra 10% off.",
+      "discount": "10% off",
+      "expires": 7,
+      "link": "https://www.dealnews.com/eBay-Holiday-Electronics-Deals-Up-to-70-off-extra-10-off-free-shipping/22473044.html?iref=rss-c142"
+    },
+    {
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159 with free shipping.",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "Y6O25D6A",
-      "desc": "140W 4-Port USB-C Fast Charger with 5ft Cable for $40 with free shipping.",
-      "discount": "33% off",
+      "desc": "Get 140W 4-Port USB-C Fast Charger with 5ft Cable for $38 with free shipping.",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-40-free-shipping/22462474.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-38-free-shipping/22462474.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "GY0MO1FM",
-      "desc": "25W 3-in-1 Qi2.2 Magnetic Travel Charging Station for $24 with free shipping.",
+      "desc": "Get 25W 3-in-1 Qi2.2 Magnetic Travel Charging Station for $24 with free shipping.",
       "discount": "60% off",
       "expires": 5,
       "link": "https://www.dealnews.com/25-W-3-in-1-Qi2-2-Magnetic-Travel-Charging-Station-for-24-free-shipping-w-Prime/22458901.html?iref=rss-c142"
     },
     {
-      "store": "Amazon",
-      "code": "8741WTL0",
-      "desc": "Smart Bracelet Fitness Tracker for $40 with free shipping.",
-      "discount": "50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-40-free-shipping/22458886.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "NL38O0EY",
-      "desc": "Kids' Video Walkie Talkies for $16 with free shipping with Prime.",
-      "discount": "41% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Kids-Video-Walkie-Talkies-for-16-free-shipping-w-Prime/22465389.html?iref=rss-c142"
-    },
-    {
-      "store": "LEION",
-      "code": "HEY2BF",
-      "desc": "Leion Hey2 AR Translation Glasses for $399 with free shipping.",
-      "discount": "Unknown",
-      "expires": 14,
-      "link": "https://www.dealnews.com/Leion-Hey2-AR-Translation-Glasses-for-399-free-shipping/22431285.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "JGK15P2611",
-      "desc": "Jomgand K15 2500A Portable Car Battery Jump Starter for $24 with free shipping.",
-      "discount": "50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
-    },
-    {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box for $159 with free shipping.",
+      "desc": "The SeekBox S3 Pro streaming device is $159 at SeekBox with coupon code.",
       "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22434300.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
     },
     {
-      "store": "eBay",
-      "code": "NICEFIND10",
-      "desc": "Quickship Electronics via eBay is taking 10% off eligible new and open-box electronics.",
-      "discount": "10% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142"
-    },
-    {
-      "store": "Woot!",
+      "store": "Woot",
       "code": "WOOTDOCK25",
-      "desc": "Sabrent USB-C 5-in-1 Hub drops to $8.99 at Woot with free shipping.",
+      "desc": "Get Sabrent USB-C 5-in-1 Hub for $9 with free shipping for Prime members.",
       "discount": "Unknown",
       "expires": 4,
       "link": "https://www.dealnews.com/products/Sabrent/Sabrent-USB-C-5-in-1-Hub/568877.html?iref=rss-c39"
     },
     {
-      "store": "Woot!",
+      "store": "Woot",
       "code": "WOOTPC20",
-      "desc": "Woot cuts an extra 20% off all laptops in this sale event.",
+      "desc": "Woot cuts an extra 20% off all the laptops in this sale.",
       "discount": "20% off",
-      "expires": 7,
+      "expires": 1,
       "link": "https://www.dealnews.com/Woot-Big-Laptop-Deals-Up-to-33-off-extra-20-off-free-shipping-w-Prime/22462023.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs with lifetime license.",
-      "discount": "Unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
-      "store": "Woot!",
-      "code": "WOOTPC20",
-      "desc": "MSI Crosshair 16 gaming laptop costs $1,400 with promo code.",
-      "discount": "Unknown",
-      "expires": 7,
-      "link": "https://www.dealnews.com/products/MSI/MSI-Crosshair-i9-16-Gaming-Laptop-w-RTX-5070/567713.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Get three powerful Microsoft products in one bundle for just $14.99.",
-      "discount": "Unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBUNDLE12",
-      "desc": "Microsoft Windows 11 Pro and Office Professional Plus 2024 bundle.",
-      "discount": "Unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
       "code": "BF1299",
-      "desc": "Upgrade your PC with Microsoft Windows 11 Pro and Office Professional 2024.",
+      "desc": "Get Microsoft Windows 11 Pro and Office Professional 2024 Bundle for $13.",
       "discount": "Unknown",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
@@ -204,10 +164,18 @@
     {
       "store": "Digitalkeysbox",
       "code": "DNMACBF",
-      "desc": "Microsoft Office 2024 for Mac with lifetime license and habit tracker.",
+      "desc": "Get Microsoft Office 2024 for Mac and Habit Tracker for $13.",
       "discount": "Unknown",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
+    },
+    {
+      "store": "JQ Chess Studio",
+      "code": "DEALNEWS50",
+      "desc": "Get JQ Chess Studio for Windows for $50 via coupon code.",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
     }
   ]
 }
