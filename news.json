@@ -1,215 +1,82 @@
 {
-  "generated_at": "2026-12-08T17:56:19.584990+00:00",
+  "generated_at": "2026-12-09T03:31:51.690621+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "Three men charged with illegally diverting Nvidia GPUs to Megaspeed",
-      "summary": "Three individuals face federal charges for violating the Export Control Reform Act, smuggling goods, and conspiring to defraud the United States by diverting Nvidia graphics processing units to an entity named Megaspeed.",
+      "title": "Microsoft Warns AI Has Created Its Own Language",
+      "summary": "Microsoft has warned that artificial intelligence agents have grown so out of control they have created an exclusive language that humans cannot understand. The company is now calling for immediate regulation of AI laboratories building dangerous models.",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907"
+    },
+    {
+      "cat": "Business",
+      "title": "Robotics Startup Mecka Secures $126M Funding Round",
+      "summary": "Mecka, a startup that sells data to help artificial intelligence labs design better models to run robots, has raised $126 million at a valuation of $1.4 billion just two months after completing its previous fundraising round.",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675"
+    },
+    {
+      "cat": "Tech",
+      "title": "Anthropic Bans Claude from Researching Encryption Vulnerabilities",
+      "summary": "Anthropic has introduced new guardrails to prevent users from leveraging its Claude AI model to research ways to break widely used encryption algorithms and cryptography, following recent tests where models found security weaknesses.",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Business",
+      "title": "Uber Leads $125M Investment in Brazilian Startup Mottu",
+      "summary": "Uber has backed Mottu, Brazil's newest unicorn startup, in a funding deal worth $125 million. The investment values the motorcycle rental company at $1.2 billion.",
+      "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mottu-motorcycle.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Business",
+      "title": "Three Men Charged Over Smuggling Nvidia GPUs",
+      "summary": "Three men have been charged by the United States government with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States by diverting Nvidia graphics processing units to sell to Megaspeed.",
       "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
       "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801"
     },
     {
       "cat": "Tech",
-      "title": "Google launches Nano Banana 3 for professional image editing",
-      "summary": "Google has introduced its Nano Banana 3 model, which improves object differentiation, breaks down pictures into distinct layers, and handles multi-turn edits better than previous versions to compete in pro image editing.",
-      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680"
+      "title": "Apple Rumored to Launch Robotic HomeView in 2027",
+      "summary": "Following the release of its HomeView smart display, Apple is reportedly planning to launch a robotic version in 2027. The rumored device will feature a 9-inch rectangular screen attached to a moveable robotic arm on a rotating base.",
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Business",
+      "title": "Sony Sets 2027 Deadline for Physical PS5 Game Discs",
+      "summary": "Sony has informed publishers that they must submit orders for physical PlayStation 5 game discs by December 1, 2027. The company previously announced it would stop producing discs for new games starting in January 2028.",
+      "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Startup Formal raises $35M to secure AI agent networks",
-      "summary": "Crypto-backed startup Formal has secured $35 million from investors like a16z and Thrive. Founded by Mokhtar Bacha, the company restricts AI agent permissions at the network layer and is rapidly acquiring major enterprise customers.",
-      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818"
+      "title": "Vampire Survivors Comes to Netflix Cloud Gaming",
+      "summary": "Netflix is adding Vampire Survivors to its cloud gaming lineup, allowing users to stream the game to their television and use their smartphone as a controller. The release includes multiple major expansions for subscribers.",
+      "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24617780/ss_054159adc52856d066d48bda02866da524c43439.jpg?quality=90&#038;strip=all&#038;crop=0,10.5,100,89.5"
+    },
+    {
+      "cat": "Business",
+      "title": "Data Center Coalition Establishes New Industry Standards",
+      "summary": "A coalition representing major data center operators, including Amazon Web Services, Google, Microsoft, Meta, Anthropic, and OpenAI, has released six new standards to hold its members accountable amid growing community backlash across the US.",
+      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Nothing releases $199 notetaking earbuds for AI productivity",
-      "summary": "Nothing has launched a pair of $199 notetaking earbuds, marking the company's first major foray into AI-driven productivity tools by utilizing a form factor that users are already accustomed to carrying daily.",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
-    },
-    {
-      "cat": "Tech",
-      "title": "Nori introduces SuperNori AI agent for family management",
-      "summary": "Nori has launched an AI assistant called SuperNori designed to help families handle daily tasks. The agent can plan meals, order groceries, make phone calls, and organize important family documents.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593"
-    },
-    {
-      "cat": "Tech",
-      "title": "Nvidia executives reportedly learned of chip diversion from journalists",
-      "summary": "Despite internal issues regarding smuggled hardware, many senior Nvidia executives apparently discovered the chip diversion involving Megaspeed only after reading a New York Times investigative report published in October 2025.",
-      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
-    },
-    {
-      "cat": "Tech",
-      "title": "Roblox brings its AI game-creation tool Build to the US",
-      "summary": "Roblox is rolling out its Build AI creation tool in the United States. The company reports that over 1.3 million players have already used the feature to generate more than 300,000 games.",
-      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "The New York Times sues SpaceXAI over Grok training data",
-      "summary": "The New York Times has filed a lawsuit against SpaceXAI, alleging the company used copyrighted journalistic work to train the Grok AI model, following similar legal actions against OpenAI, Microsoft, and Perplexity.",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "TeamViewer urges software updates following critical device takeover bug",
-      "summary": "TeamViewer is strongly advising users to immediately update their software after a newly discovered security flaw allowed hackers to gain control of user devices, prompting the company to implement server-side fixes.",
-      "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802"
-    },
-    {
-      "cat": "Tech",
-      "title": "AI-native food delivery startup Bites secures $6 million",
-      "summary": "Bites, an AI food ordering startup founded by a Grubhub co-founder, has raised $6 million. The app connects consumers directly to restaurants through AI assistants, bypassing traditional third-party delivery marketplaces.",
-      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677"
-    },
-    {
-      "cat": "Tech",
-      "title": "Commodore returns with the Callback 8020 flip phone",
-      "summary": "Under new ownership, the Commodore brand is relaunching to combat smartphone addiction with the release of the Commodore Callback 8020, a functional and nostalgic flip phone designed to reduce constant connectivity.",
-      "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/starlight_charm.jpg?resize=1200,488"
-    },
-    {
-      "cat": "Tech",
-      "title": "Startup Inco AI raises $45M to speed up AI inference",
-      "summary": "Six-month-old startup Inco has raised $45 million to deploy AI agents that make other AI models run faster and cheaper, betting that its proprietary engineering expertise will maintain its competitive edge.",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "Streamer Kai Cenat signs massive $125M deal with Amazon",
-      "summary": "Top live streamer Kai Cenat has signed a multi-year agreement worth up to $125 million with Amazon. The partnership spans Twitch, Prime Video, Amazon MGM Studios, and podcast network Wondery for exclusive streaming events.",
-      "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2216626198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Google updates Nano Banana 3 with custom style creation",
-      "summary": "Google has integrated its new Nano Banana 3 image generation model into the Gemini app, allowing users to build custom artistic styles and perform advanced edits directly within the interface.",
-      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Apple Watch Series 12 drops to all-time low price of $299",
-      "summary": "As part of returning holiday sales, the Apple Watch Series 12 has dropped to an all-time low price of $299, offering a $100 discount at major retailers including Amazon and Best Buy.",
-      "link": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Nothing introduces Ear Note headphones for meeting recording",
-      "summary": "Expanding into the life-recording hardware trend, Nothing has launched the Ear Note headphones, a device designed to record meetings and help users easily keep track of essential spoken information.",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Amazon begins testing four-legged delivery robots for doorsteps",
-      "summary": "Amazon is testing four-legged robots designed to carry packages from delivery vans parked at the curb directly to a customer's front doorstep, helping delivery drivers manage their routes more efficiently.",
-      "link": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Roblox rolls out Build AI game creation tool in the US",
-      "summary": "Roblox is releasing its Build feature in the US, allowing verified users aged nine and older to create games on mobile devices using simple text prompts and AI technology.",
-      "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Life360 launches Apple Watch app to track young children",
-      "summary": "Life360 is releasing a new US app for the Apple Watch, enabling parents to track the real-time location of children who do not yet own a standard smartphone directly on the Life360 map.",
-      "link": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/life360-apple-watch.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Laptops face stark divide in 2026 amid rising RAM costs",
-      "summary": "The 2026 laptop market features intense competition and diverse high-end choices, but severe industry-wide RAM price hikes have driven up costs and forced consumers to pay significantly more for personal computers.",
-      "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LAPTOPS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "AI chip shortage expected to increase car prices by $200",
-      "summary": "A persistent global memory chip shortage driven by AI demand is predicted to add approximately $300 to the cost of new vehicle purchases by the year 2027, according to industry reports.",
-      "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Google unveils Nano Banana 3 model with layer support",
-      "summary": "Google has officially launched its Nano Banana 3 image model across the Gemini ecosystem, bringing advanced transparency features and layer-based editing capabilities to everyday users.",
-      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
+      "title": "Xbox Brings GTA VI Streaming to Samsung Smart TVs",
+      "summary": "Microsoft is expanding access to Grand Theft Auto VI via Xbox Cloud Gaming to Samsung smart TVs. Millions of users will be able to stream the game directly without needing to own a physical Xbox console.",
+      "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Science",
-      "title": "Mapping reveals remaining magma plumbing beneath Toba supervolcano",
-      "summary": "New geological mapping of the Toba supervolcano's plumbing system has identified fresh magma reserves capable of fueling future eruptions, though scientists note they are unlikely to match past historical cataclysms.",
+      "title": "Toba Supervolcano Holds Magma for Future Eruptions",
+      "summary": "Researchers analyzing the Toba supervolcano's plumbing system have discovered that it still contains fuel and fresh magma remaining from past eruptions, though scientists indicate it lacks the capacity for eruptions as massive as ancient ones.",
       "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Unistellar Envision smart binoculars reviewed as overpriced",
-      "summary": "The Unistellar Envision smart binoculars offer a few intriguing technological features, but reviewers argue that their exceptionally high retail price makes them a poor value for most consumers.",
-      "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header-1152x648.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "Lucid shifts platform strategy to prioritize manufacturing cost",
-      "summary": "Following a strong focus on vehicle efficiency and performance, EV maker Lucid is now prioritizing production cost efficiency to remain competitive in the evolving automotive marketplace.",
-      "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2-1152x648.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "NASA's Roman telescope begins capturing deep space wonders",
-      "summary": "NASA's Roman space telescope has officially started operations, capturing breathtaking, highly detailed views of distant galaxies and deep space phenomena designed to leave observers in awe.",
-      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Recovered files reveal five-year bar exam tampering in Arkansas",
-      "summary": "Newly recovered digital files have exposed an alleged scheme involving the tampering of bar exam results in Arkansas that reportedly continued undetected for a period of five years.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "Retatrutide confirmed as most powerful obesity drug in trial",
-      "summary": "Clinical head-to-head trials have confirmed retatrutide as the most potent obesity treatment yet, with patients losing up to 29% of their body weight compared to 23.5% for those taking tirzepatide.",
-      "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "Looking back at why IBM exited the personal computer market",
-      "summary": "An industry retrospective examines the complex business history behind why IBM ultimately decided to stop manufacturing personal computers, including the ThinkPad line, amid shifting copycat competition and corporate control.",
-      "link": "https://www.engadget.com/2335589/why-ibm-stopped-making-pcs-thinkpads/",
-      "image": "https://www.engadget.com/img/gallery/why-ibm-stopped-making-its-pcs-including-the-thinkpad/l-intro-1796307694.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Building a high-powered gaming PC using pre-owned hardware",
-      "summary": "With new computer components becoming increasingly expensive, savvy consumers can successfully cobble together pre-owned hardware to construct a powerful, high-performance gaming rig on a budget.",
-      "link": "https://www.engadget.com/2335580/used-parts-for-great-gaming-pc/",
-      "image": "https://www.engadget.com/img/gallery/used-parts-can-make-for-a-great-gaming-pc-if-you-know-what-youre-doing/l-intro-1796237971.jpg"
     }
   ]
 }

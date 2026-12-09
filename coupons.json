@@ -1,181 +1,157 @@
 {
-  "generated_at": "2026-12-08T01:38:18.058091+00:00",
+  "generated_at": "2026-12-09T03:32:40.843617+00:00",
   "coupons": [
     {
-      "store": "Total Wine & More",
-      "code": "TWMDOOR",
-      "desc": "Get The Macallan Harmony Collection Single Malt Scotch for $200 with free delivery.",
-      "discount": "Unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/The-Macallan-Harmony-Collection-Single-Malt-Scotch-for-200-free-shipping/22473601.html?iref=rss"
-    },
-    {
-      "store": "Total Wine & More",
-      "code": "TWMDOOR",
-      "desc": "Get Glenmorangie Palo Cortado Barrel Select Single Malt Scotch Whisky for $80.",
-      "discount": "Unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Glenmorangie-Palo-Cortado-Barrel-Select-Single-Malt-Scotch-Whisky-for-80-free-shipping-w-99/22473586.html?iref=rss"
-    },
-    {
-      "store": "Total Wine & More",
-      "code": "TWMDOOR",
-      "desc": "Shop limited time spirits specials with up to 50% off and free shipping.",
-      "discount": "50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Total-Wine-More-Limited-Time-Spirits-Specials-Up-to-50-off-free-shipping-w-99/22473569.html?iref=rss"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159 with free shipping.",
-      "discount": "Unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss"
-    },
-    {
-      "store": "Shutterfly",
-      "code": "ITSBACK",
-      "desc": "Shutterfly takes an extra 25% off your order on top of up to 50% off.",
-      "discount": "25% off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/Shutterfly-Stocking-Stuffers-Sale-Up-to-50-off-free-shipping-w-99/22473536.html?iref=rss"
-    },
-    {
-      "store": "Kohl's",
-      "code": "SHOP25",
-      "desc": "Get The Big One Shower Caddy 2-Piece Set for $6 with free shipping.",
-      "discount": "Unknown",
-      "expires": 7,
-      "link": "https://www.dealnews.com/The-Big-One-Shower-Caddy-2-Piece-Set-for-6-free-shipping-w-49/22473535.html?iref=rss"
-    },
-    {
-      "store": "Shutterfly",
-      "code": "ITSBACK",
-      "desc": "Shutterfly offers up to 50% off sitewide plus an extra 25% off.",
-      "discount": "25% off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/Shutterfly-Personalized-Gifts-Sale-Up-to-50-off-shipping-varies/22473534.html?iref=rss"
-    },
-    {
-      "store": "Kohl's",
-      "code": "SHOP25",
-      "desc": "Get The Big One Cutting Board with Knife for $4 with free shipping.",
-      "discount": "Unknown",
-      "expires": 7,
-      "link": "https://www.dealnews.com/The-Big-One-Cutting-Board-w-Knife-for-4-free-shipping-w-49/22473533.html?iref=rss"
-    },
-    {
-      "store": "Shutterfly",
-      "code": "ITSBACK",
-      "desc": "Shutterfly's Cyber Monday Sale takes an extra 25% off with promo code.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Shutterfly-Cyber-Monday-Sale-Up-to-50-off-shipping-varies/22473532.html?iref=rss"
-    },
-    {
-      "store": "Lands' End",
-      "code": "HOLIDAYDEALS",
-      "desc": "Get Lands' End Men's Flannel Pajama Pants for $27 with free shipping.",
-      "discount": "Unknown",
+      "store": "Old Navy",
+      "code": "EXTRA",
+      "desc": "Get Old Navy x Disney Men's Mickey Mouse Oversized Crew Sweatshirt for $22.49 with promo code.",
+      "discount": "$28 savings",
       "expires": 3,
-      "link": "https://www.dealnews.com/Lands-End-Mens-Flannel-Pajama-Pants-for-27-free-shipping-w-99/22473495.html?iref=rss"
+      "link": "https://www.dealnews.com/Old-Navy-x-Disney-Mens-Mickey-Mouse-Oversized-Crew-Sweatshirt-for-22-free-shipping-w-50/22478138.html?iref=rss"
     },
     {
-      "store": "Lands' End",
-      "code": "HOLIDAYDEALS",
-      "desc": "Get Bedford Rib Quarter Zip Pullover Sweater for $40 with free shipping.",
-      "discount": "50% off",
+      "store": "Old Navy",
+      "code": "EXTRA",
+      "desc": "Get Old Navy x Disney Graphic Baseball Hat for $8.99 with promo code.",
+      "discount": "55% off",
       "expires": 3,
-      "link": "https://www.dealnews.com/Lands-End-Mens-Bedford-Rib-Quarter-Zip-Pullover-Sweater-for-40-free-shipping-w-99/22473494.html?iref=rss"
+      "link": "https://www.dealnews.com/Old-Navy-x-Disney-Graphic-Baseball-Hat-for-9-free-shipping-w-50/22478122.html?iref=rss"
     },
     {
-      "store": "Shutterfly",
-      "code": "ITSBACK",
-      "desc": "Shutterfly's Cyber Monday Sale takes an extra 25% off your order.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Shutterfly-Cyber-Monday-Sale-Up-to-50-off-shipping-varies/22473532.html?iref=rss-c142"
-    },
-    {
-      "store": "eBay",
-      "code": "JOLLYDEAL",
-      "desc": "Find new and refurb electronics on sale with an extra 10% off.",
+      "store": "Old Navy",
+      "code": "EXTRA",
+      "desc": "Take an extra 10% off during the Let It Sale event using the promo code.",
       "discount": "10% off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/eBay-Holiday-Electronics-Deals-Up-to-70-off-extra-10-off-free-shipping/22473044.html?iref=rss-c142"
+      "expires": 3,
+      "link": "https://www.dealnews.com/Old-Navy-Let-It-Sale-50-to-60-off-extra-10-off-free-shipping-w-50/22478105.html?iref=rss"
+    },
+    {
+      "store": "Musician's Friend",
+      "code": "JOY",
+      "desc": "Save 10% on On-Stage Low-Volume Cymbals orders of $99 or more using the promo code.",
+      "discount": "10% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/products/On-Stage-Stands/On-Stage-Low-Volume-Cymbals/569804.html?iref=rss"
+    },
+    {
+      "store": "Musician's Friend",
+      "code": "JOY",
+      "desc": "Get Kustom PA KPM4 powered monitor for $15 off using the promo code.",
+      "discount": "$15 off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Kustom-PA-KPM4-50-W-4-2-Way-Compact-Powered-Monitor-for-135-free-shipping/22478102.html?iref=rss"
+    },
+    {
+      "store": "Musician's Friend",
+      "code": "JOY",
+      "desc": "Save 15% on eligible holiday orders of $199 or more using the promo code.",
+      "discount": "15% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Musicians-Friend-Holiday-Sale-for-15-off-199-free-shipping/22478089.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "8741WTL0",
+      "desc": "Save $40 on the Smart Bracelet Fitness Tracker using the coupon code at checkout.",
+      "discount": "$40 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-40-free-shipping/22458886.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "Y6O25D6A",
+      "desc": "Save $22 on the 140W 4-Port USB-C Fast Charger with code at checkout.",
+      "discount": "$22 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-38-free-shipping/22462474.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159 with free shipping.",
-      "discount": "Unknown",
+      "desc": "Get SeekBox S3 Pro streaming box for $159 using the promo code at checkout.",
+      "discount": "$140 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
-      "code": "Y6O25D6A",
-      "desc": "Get 140W 4-Port USB-C Fast Charger with 5ft Cable for $38 with free shipping.",
-      "discount": "Unknown",
+      "code": "JGK15P2611",
+      "desc": "Save $25.97 on Jomgand K15 Portable Car Battery Jump Starter using coupon code.",
+      "discount": "approx. 50% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-38-free-shipping/22462474.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
     },
     {
-      "store": "Amazon",
-      "code": "GY0MO1FM",
-      "desc": "Get 25W 3-in-1 Qi2.2 Magnetic Travel Charging Station for $24 with free shipping.",
-      "discount": "60% off",
+      "store": "AliExpress",
+      "code": "DBDEAL3",
+      "desc": "Save $3 on orders of $15 or more during the Singles Day Sale using promo code.",
+      "discount": "$3 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/25-W-3-in-1-Qi2-2-Magnetic-Travel-Charging-Station-for-24-free-shipping-w-Prime/22458901.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "The SeekBox S3 Pro streaming device is $159 at SeekBox with coupon code.",
-      "discount": "Unknown",
+      "store": "AliExpress",
+      "code": "USAFF5",
+      "desc": "Save $5 on orders of $29 or more during the Singles Day Sale using promo code.",
+      "discount": "$5 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
-      "store": "Woot",
-      "code": "WOOTDOCK25",
-      "desc": "Get Sabrent USB-C 5-in-1 Hub for $9 with free shipping for Prime members.",
-      "discount": "Unknown",
-      "expires": 4,
-      "link": "https://www.dealnews.com/products/Sabrent/Sabrent-USB-C-5-in-1-Hub/568877.html?iref=rss-c39"
-    },
-    {
-      "store": "Woot",
-      "code": "WOOTPC20",
-      "desc": "Woot cuts an extra 20% off all the laptops in this sale.",
-      "discount": "20% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Woot-Big-Laptop-Deals-Up-to-33-off-extra-20-off-free-shipping-w-Prime/22462023.html?iref=rss-c39"
+      "store": "AliExpress",
+      "code": "USAFF58",
+      "desc": "Get Eco-Worthy Solar Inverter Charger for $375 using the promo code at checkout.",
+      "discount": "$125 off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/Eco-Worthy-3500-W-48-V-Pure-Sine-Wave-Solar-Inverter-Charger-w-80-A-MPPT-Controller-for-375-free-shipping/22477235.html?iref=rss-c142"
     },
     {
       "store": "Digitalkeysbox",
       "code": "BF1299",
-      "desc": "Get Microsoft Windows 11 Pro and Office Professional 2024 Bundle for $13.",
-      "discount": "Unknown",
+      "desc": "Get Microsoft Windows 11 Pro and Office 2024 Bundle for $12.99 using promo code.",
+      "discount": "65% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     },
     {
+      "store": "Amazon",
+      "code": "TSLUSTECH1",
+      "desc": "Save $12 on 30W 4-Port USB Fast Charging Docking Station using coupon code at checkout.",
+      "discount": "$12 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/30-W-4-Port-USB-Fast-Charging-Docking-Station-for-Tesla-Model-3-Y-for-18-free-shipping-w-Prime/22477322.html?iref=rss-c39"
+    },
+    {
       "store": "Digitalkeysbox",
       "code": "DNMACBF",
-      "desc": "Get Microsoft Office 2024 for Mac and Habit Tracker for $13.",
-      "discount": "Unknown",
+      "desc": "Get Microsoft Office 2024 for Mac and Habit Tracker bundle for $12.99 with code.",
+      "discount": "74% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
-      "store": "JQ Chess Studio",
-      "code": "DEALNEWS50",
-      "desc": "Get JQ Chess Studio for Windows for $50 via coupon code.",
-      "discount": "Unknown",
+      "store": "Digitalkeysbox",
+      "code": "DNBUNDLE12",
+      "desc": "Get Windows 11 Pro and Office Professional Plus 2024 bundle for $25 with code.",
+      "discount": "32% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "DEALNEWS15",
+      "desc": "Get Windows 11 Pro, Office 2024, and Visio Professional bundle for $14.99 with code.",
+      "discount": "62% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
+    },
+    {
+      "store": "Amazon",
+      "code": "IX9DEALSBF",
+      "desc": "Get VZMORE iX9 Max Mini Desktop PC for $797.16 using the promo code.",
+      "discount": "$302 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/VZMORE-iX9-Max-Intel-Core-Ultra-9-Mini-Desktop-PC-for-797-free-shipping/22411449.html?iref=rss-c39"
     }
   ]
 }
