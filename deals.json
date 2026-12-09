@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:24:28.308583+00:00",
+  "generated_at": "2026-12-09T19:37:18.178293+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -15,101 +15,101 @@
     {
       "cat": "Home",
       "hot": true,
-      "title": "Dyson Ball Animal Corded Vacuum",
-      "desc": "High\u2011performance vacuum for pet hair, now $153 with free shipping.",
-      "now": 153,
-      "was": 399,
+      "title": "Lifesmart Plus 2\u2011Person Spa",
+      "desc": "Plug\u2011and\u2011play spa with 17 jets and underwater LED lighting.",
+      "now": 3289,
+      "was": 4698,
       "expires": 5,
-      "link": "https://www.dealnews.com/Dyson-Ball-Animal-Origin-Corded-Vacuum-for-153-free-shipping/22477594.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796750526-product-trimmed.jpg?h=250&w=152"
-    },
-    {
-      "cat": "Tech",
-      "hot": true,
-      "title": "LG 27\u2011Inch 155Hz IPS Gaming Monitor",
-      "desc": "Fast 155\u202fHz 1080p IPS display, discounted to $89.",
-      "now": 89,
-      "was": 199,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/LG/LG-27-G41-WB-27-1080-p-155-Hz-IPS-Gaming-Monitor/569660.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796749077-product-trimmed.jpg?h=188&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": true,
-      "title": "Worx Pegasus Folding Work Table",
-      "desc": "Portable work table with sawhorse and storage bins for $100.",
-      "now": 100,
-      "was": 180,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Worx-Tools/Worx-Pegasus-Folding-Work-Table-Sawhorse-w-Storage-Bins/569659.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796748682-product-trimmed.jpg?h=250&w=236"
+      "link": "https://www.dealnews.com/products/Life-SMART/Lifesmart-Plus-2-Person-17-Jet-Plug-Play-Spa-w-Underwater-LED-Light/570166.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796844574-lifesmart-ls300-plus-2-person-17-jet-110v-plug-and-play-spa-with-underwater-led-light.webp?h=250&w=250"
     },
     {
       "cat": "Tech",
       "hot": false,
-      "title": "Niimbot D110 Portable Label Maker",
-      "desc": "Thermal label printer for home office, priced at $7.",
-      "now": 7,
-      "was": 30,
+      "title": "Mini Projector with Wi\u2011Fi & Bluetooth",
+      "desc": "Portable 1080p projector supporting wireless streaming and Bluetooth audio.",
+      "now": 60,
+      "was": 120,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Niimbot/NIIMBOT-D110-Portable-Thermal-Label-Maker/553463.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796400860-draftworks_img_bf2gihhavd5t1dngjok.jpeg?h=213&w=250"
+      "link": "https://www.dealnews.com/Mini-Projector-w-Wi-Fi-Bluetooth-and-1080-P-Input-for-60-free-shipping/22462478.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796312563-home-theater-projector-bundle-1080p-input-supported-40-170-in-image-with-screen-and-tripod-hdmi-usb-type-c_99a34972-900c-412a-8a1b-97064d8816b8-cf21bdcdb04d1e73e22bb9024dda56c8.avif?h=250&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": false,
+      "title": "3.0HP Walking Pad Treadmill",
+      "desc": "Compact treadmill with handlebar, ideal for home office workouts.",
+      "now": 133,
+      "was": 200,
+      "expires": 5,
+      "link": "https://www.dealnews.com/3-0-HP-Walking-Pad-Treadmill-with-Handlebar-for-133-free-shipping/22481999.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795793222-draftworks_img_f4t1m6el8q1qeodadlc.jpeg?h=250&w=199"
     },
     {
       "cat": "Outdoors",
       "hot": false,
-      "title": "PrunePro 8.2\" Bypass Pruning Shears",
-      "desc": "Sharp garden shears for clean cuts, now $9.",
-      "now": 9,
-      "was": 30,
+      "title": "Bellerose 11\u00d77\u2011Foot Cedar Greenhouse Kit",
+      "desc": "Pre\u2011cut cedar greenhouse kit for year\u2011round gardening.",
+      "now": 2999,
+      "was": 3800,
       "expires": 5,
-      "link": "https://www.dealnews.com/Prune-Pro-8-2-Bypass-Pruning-Shears-for-9-free-shipping-w-Prime/22458883.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1788063074-draftworks_img_suc7brpdvofr2nhehlb.jpeg?h=250&w=250"
+      "link": "https://www.dealnews.com/Backyard-Discovery-Bellerose-11-x7-Foot-Cedar-Greenhouse-Kit-for-2-999-free-shipping/22481990.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796843815-backyard-discovery-bellerose-11x7-cedar-greenhouse-kit_2c-4-wall-pc.webp?h=250&w=250"
+    },
+    {
+      "cat": "Software",
+      "hot": true,
+      "title": "Microsoft Office Professional 2024",
+      "desc": "One\u2011time purchase for two PCs plus 10 essential Excel templates.",
+      "now": 13,
+      "was": 199,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796828166-office_2024_2pc.jpg?h=250&w=250"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": false,
+      "title": "Birdfy Smart Bird Feeder",
+      "desc": "Wi\u2011Fi bird feeder with camera and lifetime free bird identification.",
+      "now": 45,
+      "was": 80,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Birdfy-Smart-Bird-Feeder-with-Camera-and-Lifetime-Free-Bird-ID-for-45-free-shipping/22481980.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796842995-birdfy-bird-feeder-camera-smart-bird-feeder-camera-ai-recognition-solar-powered-60fps-slow-motion-video-30-day-free-cloud-storage-terra_f4d8f604-7569-45a9-8b93-c07ee07fac10-fe835781d972340a50b33336ff6546e2.avif?h=250&w=250"
     },
     {
       "cat": "Home",
       "hot": false,
-      "title": "Chef Preserve Reusable Vacuum Bags 30\u2011Pack",
-      "desc": "Eco\u2011friendly vacuum sealer bags, discounted to $29.",
-      "now": 29,
-      "was": 55,
+      "title": "Costway 7\u2011Foot Pencil Christmas Tree",
+      "desc": "Artificial pencil\u2011style Christmas tree with sturdy stand.",
+      "now": 27,
+      "was": 60,
       "expires": 5,
-      "link": "https://www.dealnews.com/Chef-Preserve-Reusable-Vacuum-Sealer-Bags-30-Pack-for-29-free-shipping-w-Prime/22477540.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796748266-61jkybfjsml.jpg?h=250&w=250"
+      "link": "https://www.dealnews.com/Costway-7-Foot-Artificial-Pencil-Christmas-Tree-w-Stand-for-27-free-shipping-w-35/22481964.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796842822-costway-7ft-pvc-artificial-pencil-christmas-tree-slim-stand-green_c908cec9-7ad8-45bf-bd24-3ca46df3c0.avif?h=250&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": false,
+      "title": "DWVO 54\" Christmas Cat Tree Tower",
+      "desc": "Festive cat tower with multiple platforms and scratching posts.",
+      "now": 30,
+      "was": 70,
+      "expires": 5,
+      "link": "https://www.dealnews.com/DWVO-54-Christmas-Cat-Tree-Tower-for-30-free-shipping/22481963.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796842695-81_uz1orn2l.jpg?h=250&w=250"
     },
     {
       "cat": "Other",
-      "hot": false,
-      "title": "Dearfoams Jeremiah Cozy Slippers",
-      "desc": "Men's comfortable house slippers for $8 with free shipping.",
-      "now": 8,
-      "was": 25,
+      "hot": true,
+      "title": "7\u2011Night Alaska Northern Passages Cruise",
+      "desc": "All\u2011inclusive cruise exploring Alaska\u2019s Inside Passage for two travelers.",
+      "now": 12600,
+      "was": 15000,
       "expires": 5,
-      "link": "https://www.dealnews.com/Dearfoams-Mens-Cozy-Comfort-Jeremiah-Scuff-Slippers-for-8-00-free-shipping-w-35/22477580.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796749840-product-trimmed.jpg?h=151&w=250"
-    },
-    {
-      "cat": "Other",
-      "hot": false,
-      "title": "Athletic Works Rudy Low\u2011Top Sneakers",
-      "desc": "Casual men\u2019s sneakers on sale for $10.",
-      "now": 10,
-      "was": 35,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Athletic-Works-Mens-Rudy-Low-Top-Sneakers-for-10-free-shipping-w-35/22477538.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796748022-product-trimmed.jpg?h=118&w=250"
-    },
-    {
-      "cat": "Other",
-      "hot": false,
-      "title": "Dynamo Duo 10\u2011Cigar Sampler",
-      "desc": "Assorted cigar pack for $23, includes free shipping.",
-      "now": 23,
-      "was": 45,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Dynamo-Duo-10-Cigar-Sampler-for-23-free-shipping/22472442.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796635643-product-trimmed.jpg?h=250&w=250"
+      "link": "https://www.dealnews.com/Un-Cruise-Adventures-7-Night-Alaska-Northern-Passages-Cruise-for-From-12-600-for-2/22481369.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796817480-white-black-cruise-ship-side-view-ravn.jpeg?h=249&w=250"
     }
   ]
 }
