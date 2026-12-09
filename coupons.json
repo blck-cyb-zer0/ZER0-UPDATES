@@ -1,157 +1,205 @@
 {
-  "generated_at": "2026-12-09T03:32:40.843617+00:00",
+  "generated_at": "2026-12-09T16:38:51.666371+00:00",
   "coupons": [
     {
-      "store": "Old Navy",
-      "code": "EXTRA",
-      "desc": "Get Old Navy x Disney Men's Mickey Mouse Oversized Crew Sweatshirt for $22.49 with promo code.",
-      "discount": "$28 savings",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Old-Navy-x-Disney-Mens-Mickey-Mouse-Oversized-Crew-Sweatshirt-for-22-free-shipping-w-50/22478138.html?iref=rss"
-    },
-    {
-      "store": "Old Navy",
-      "code": "EXTRA",
-      "desc": "Get Old Navy x Disney Graphic Baseball Hat for $8.99 with promo code.",
-      "discount": "55% off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Old-Navy-x-Disney-Graphic-Baseball-Hat-for-9-free-shipping-w-50/22478122.html?iref=rss"
-    },
-    {
-      "store": "Old Navy",
-      "code": "EXTRA",
-      "desc": "Take an extra 10% off during the Let It Sale event using the promo code.",
-      "discount": "10% off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Old-Navy-Let-It-Sale-50-to-60-off-extra-10-off-free-shipping-w-50/22478105.html?iref=rss"
-    },
-    {
-      "store": "Musician's Friend",
-      "code": "JOY",
-      "desc": "Save 10% on On-Stage Low-Volume Cymbals orders of $99 or more using the promo code.",
-      "discount": "10% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/products/On-Stage-Stands/On-Stage-Low-Volume-Cymbals/569804.html?iref=rss"
-    },
-    {
-      "store": "Musician's Friend",
-      "code": "JOY",
-      "desc": "Get Kustom PA KPM4 powered monitor for $15 off using the promo code.",
-      "discount": "$15 off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Kustom-PA-KPM4-50-W-4-2-Way-Compact-Powered-Monitor-for-135-free-shipping/22478102.html?iref=rss"
-    },
-    {
-      "store": "Musician's Friend",
-      "code": "JOY",
-      "desc": "Save 15% on eligible holiday orders of $199 or more using the promo code.",
-      "discount": "15% off",
+      "store": "Amazon",
+      "code": "7B8Q9TLW",
+      "desc": "Elongated Electric Bidet Toilet Seat",
+      "discount": "$150 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Musicians-Friend-Holiday-Sale-for-15-off-199-free-shipping/22478089.html?iref=rss"
+      "link": "https://www.dealnews.com/Elongated-Electric-Bidet-Toilet-Seat-w-Digital-Display-for-150-free-shipping/22434121.html?iref=rss"
+    },
+    {
+      "store": "ATICA",
+      "code": "DN10",
+      "desc": "ATICA menswear sitewide savings with extra percentage off",
+      "discount": "10% off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/ATICA-Sitewide-Savings-Buy-one-get-second-40-off-free-shipping-w-150/22476912.html?iref=rss"
+    },
+    {
+      "store": "Cheryl's",
+      "code": "BOGODEAL",
+      "desc": "Holiday cookie gifts buy one get one 50% off",
+      "discount": "50% off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/Cheryls-Holiday-Cookie-Deals-Buy-one-get-one-50-off-shipping-varies/22481746.html?iref=rss"
+    },
+    {
+      "store": "Samsung",
+      "code": "PAYPAL75",
+      "desc": "Samsung Galaxy Tab S12 Ultra with trade-in and PayPal",
+      "discount": "$75 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Samsung-Galaxy-Tab-S12-Ultra-256-GB-14-6-Wi-Fi-Tablet-w-S-Pen-for-From-775-w-trade-in-free-shipping/22481744.html?iref=rss"
+    },
+    {
+      "store": "Macy's",
+      "code": "FRIEND",
+      "desc": "Macy's Friends & Family Jewelry Sale extra discount",
+      "discount": "30% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Macys-Friends-Family-Jewelry-Sale-Up-to-87-off-after-extra-30-off-free-shipping-w-39/22481724.html?iref=rss"
+    },
+    {
+      "store": "Samsung",
+      "code": "PAYPAL75",
+      "desc": "Unlocked Samsung Galaxy S26 Ultra smartphone with PayPal payment",
+      "discount": "$75 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-S26-Ultra-Smartphone-Up-to-720-off-w-trade-more-free-shipping/22481723.html?iref=rss"
+    },
+    {
+      "store": "Macy's",
+      "code": "FRIEND",
+      "desc": "Dyson Big Ball Turbine Canister Vacuum discount",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Dyson-Big-Ball-Turbine-Canister-Vacuum-for-171-free-shipping/22481708.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "0ST8USJM",
+      "desc": "Niimbot D110 Portable Thermal Label Maker",
+      "discount": "$8.80 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Niimbot/NIIMBOT-D110-Portable-Thermal-Label-Maker/553463.html?iref=rss"
+    },
+    {
+      "store": "Macy's",
+      "code": "FRIEND",
+      "desc": "Macy's Friends & Family Sale extra discount",
+      "discount": "30% off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/Macys-Friends-Family-Sale-Up-to-extra-30-off-free-shipping-w-39/22481700.html?iref=rss"
+    },
+    {
+      "store": "Samsung",
+      "code": "PAYPAL75",
+      "desc": "Unlocked Samsung Galaxy S26 Ultra smartphone with PayPal payment",
+      "discount": "$75 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-S26-Ultra-Smartphone-Up-to-720-off-w-trade-more-free-shipping/22481723.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "NL38O0EY",
+      "desc": "Kids' Video Walkie Talkies",
+      "discount": "$13 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Kids-Video-Walkie-Talkies-for-14-free-shipping-w-Prime/22465389.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "E40IQXWB",
+      "desc": "1,000x Handheld Digital Microscope",
+      "discount": "$16.80 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/1-000-x-Handheld-Digital-Microscope-for-16-free-shipping-w-Prime/22481661.html?iref=rss-c142"
+    },
+    {
+      "store": "LEION",
+      "code": "HEY2BF",
+      "desc": "Leion Hey2 AR Translation Glasses",
+      "discount": "$150 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Leion-Hey2-AR-Translation-Glasses-for-399-free-shipping/22431285.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "4IF826CR",
+      "desc": "Rechargeable Magnetic Hand Warmers 2-Pack",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Rechargeable-Magnetic-Hand-Warmers-2-Pack-for-11-free-shipping-w-Prime/22481473.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "8741WTL0",
-      "desc": "Save $40 on the Smart Bracelet Fitness Tracker using the coupon code at checkout.",
-      "discount": "$40 off",
+      "desc": "Smart Bracelet Fitness Tracker",
+      "discount": "50% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-40-free-shipping/22458886.html?iref=rss-c142"
     },
     {
-      "store": "Amazon",
-      "code": "Y6O25D6A",
-      "desc": "Save $22 on the 140W 4-Port USB-C Fast Charger with code at checkout.",
-      "discount": "$22 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-38-free-shipping/22462474.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "Get SeekBox S3 Pro streaming box for $159 using the promo code at checkout.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "JGK15P2611",
-      "desc": "Save $25.97 on Jomgand K15 Portable Car Battery Jump Starter using coupon code.",
-      "discount": "approx. 50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Save $3 on orders of $15 or more during the Singles Day Sale using promo code.",
-      "discount": "$3 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "USAFF5",
-      "desc": "Save $5 on orders of $29 or more during the Singles Day Sale using promo code.",
-      "discount": "$5 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
-    },
-    {
       "store": "AliExpress",
       "code": "USAFF58",
-      "desc": "Get Eco-Worthy Solar Inverter Charger for $375 using the promo code at checkout.",
-      "discount": "$125 off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Eco-Worthy-3500-W-48-V-Pure-Sine-Wave-Solar-Inverter-Charger-w-80-A-MPPT-Controller-for-375-free-shipping/22477235.html?iref=rss-c142"
+      "desc": "DJI Osmo Action 6 Adventure Combo camera",
+      "discount": "special discount",
+      "expires": 6,
+      "link": "https://www.dealnews.com/DJI-Osmo-Action-6-Adventure-Combo-8-K-Waterproof-Action-Camera-w-2-Batteries-for-384-free-shipping/22481451.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "Y6O25D6A",
+      "desc": "140W 4-Port USB-C Fast Charger with cable",
+      "discount": "$26 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss-c142"
+    },
+    {
+      "store": "eBay",
+      "code": "NICEFIND10",
+      "desc": "eBay Holiday Tech Promo Code for electronics",
+      "discount": "10% off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142"
+    },
+    {
+      "store": "Samsung",
+      "code": "PAYPAL75",
+      "desc": "Samsung Galaxy Tab S12 Ultra with trade-in and PayPal",
+      "discount": "$75 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Samsung-Galaxy-Tab-S12-Ultra-256-GB-14-6-Wi-Fi-Tablet-w-S-Pen-for-From-775-w-trade-in-free-shipping/22481744.html?iref=rss-c39"
+    },
+    {
+      "store": "Woot!",
+      "code": "LOGITECH10",
+      "desc": "Logitech MK850 Performance Wireless Keyboard & Mouse Combo",
+      "discount": "special discount",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Logitech-MK850-Performance-Wireless-Keyboard-Mouse-Combo-for-63-free-shipping-w-Prime/22481385.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "HOLIDAYOFFICE",
+      "desc": "Microsoft Office Professional 2024 for Windows",
+      "discount": "special discount",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "BF1299",
-      "desc": "Get Microsoft Windows 11 Pro and Office 2024 Bundle for $12.99 using promo code.",
-      "discount": "65% off",
+      "desc": "Microsoft Windows 11 Pro + Office Professional 2024 Bundle",
+      "discount": "special discount",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     },
     {
       "store": "Amazon",
       "code": "TSLUSTECH1",
-      "desc": "Save $12 on 30W 4-Port USB Fast Charging Docking Station using coupon code at checkout.",
+      "desc": "30W 4-Port USB Fast Charging Docking Station for Tesla",
       "discount": "$12 off",
       "expires": 5,
       "link": "https://www.dealnews.com/30-W-4-Port-USB-Fast-Charging-Docking-Station-for-Tesla-Model-3-Y-for-18-free-shipping-w-Prime/22477322.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
+      "code": "DNBUNDLE",
+      "desc": "Microsoft Office 2024 Professional Plus + Project + Visio Bundle",
+      "discount": "special discount",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
       "code": "DNMACBF",
-      "desc": "Get Microsoft Office 2024 for Mac and Habit Tracker bundle for $12.99 with code.",
-      "discount": "74% off",
+      "desc": "Microsoft Office 2024 for Mac + Habit Tracker & Life Planner",
+      "discount": "special discount",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBUNDLE12",
-      "desc": "Get Windows 11 Pro and Office Professional Plus 2024 bundle for $25 with code.",
-      "discount": "32% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Get Windows 11 Pro, Office 2024, and Visio Professional bundle for $14.99 with code.",
-      "discount": "62% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
-    },
-    {
-      "store": "Amazon",
-      "code": "IX9DEALSBF",
-      "desc": "Get VZMORE iX9 Max Mini Desktop PC for $797.16 using the promo code.",
-      "discount": "$302 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/VZMORE-iX9-Max-Intel-Core-Ultra-9-Mini-Desktop-PC-for-797-free-shipping/22411449.html?iref=rss-c39"
     }
   ]
 }
