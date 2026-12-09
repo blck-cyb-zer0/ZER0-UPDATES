@@ -19,6 +19,7 @@
   "fdroid:io.github.probecat.airplanescheduler",
   "fdroid:io.github.xtratter.appshelf",
   "fdroid:org.anonomi.postbox",
+  "fdroid:org.arkikeskus.launcher",
   "fdroid:si.jakobkreft.aftergleam",
   "fdroid:space.nish.stlviewer",
   "github:1remote/1remote",
@@ -49,6 +50,8 @@
   "github:concourse/concourse",
   "github:coreply/coreply",
   "github:dannagle/packetsender",
+  "github:denislupookov/altersend",
+  "github:dineshsoudagar/local-llms-on-android",
   "github:dota2modmanager/dota2-mod-manager",
   "github:ekristen/aws-nuke",
   "github:enjoyerofslop/droidplay-core",
@@ -82,6 +85,7 @@
   "github:pa-jesusf/kikoflu",
   "github:pool-of-tears/greenstash",
   "github:prateekmedia/appimagepool",
+  "github:pvolok/dekit",
   "github:ramazankara/nightjar",
   "github:roxycon-dev/ciallo-reader",
   "github:rozpierog/cofi",
@@ -99,6 +103,7 @@
   "github:tribixbite/cleverkeys",
   "github:wsk-build/dshbox",
   "github:xiaochangxu/avbox",
+  "github:yashoncode/meetube",
   "github:yogeshpaliyal/keypass"
  ]
 }
