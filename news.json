@@ -1,257 +1,166 @@
 {
-  "generated_at": "2026-12-10T13:50:54.419130+00:00",
+  "generated_at": "2026-12-11T09:01:29.888716+00:00",
   "articles": [
     {
-      "cat": "News",
-      "title": "Government immigration systems around the world exposed millions of people\u2019s passports and travel data",
-      "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
-      "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/altman-passport.jpg?resize=1200,705"
+      "cat": "Tech",
+      "title": "Meta Bans AI Agents Like Instinct from WhatsApp",
+      "summary": "Meta is removing general-purpose artificial intelligence assistants, including Instinct and Twin, from its WhatsApp messaging platform, according to statements from startup founders affected by the abrupt policy change and enforcement.",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800"
     },
     {
-      "cat": "News",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800"
+      "cat": "Business",
+      "title": "Military Veterans Startup Raises $24.5M to Fight Wildfires",
+      "summary": "Prime Minute, a startup founded by military veterans, has secured $24.5 million to deploy military-style tactics against natural disasters. The company aims to extinguish wildfires early by dropping self-steering water and foam canisters from high altitudes.",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Prime-Minute.png?w=1184"
     },
     {
-      "cat": "News",
-      "title": "Uber launches EV charging features to get more drivers to go electric",
-      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
-      "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/EAxUber-1.jpg?resize=1200,900"
+      "cat": "Business",
+      "title": "Nvidia Stock Loses Recent Gains Following Jensen Huang Event",
+      "summary": "Nvidia's stock has surrendered virtually all the market gains it acquired following a positive reception for CEO Jensen Huang on November 23, erasing those specific valuation bumps in less than three weeks.",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
     },
     {
-      "cat": "News",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675"
+      "cat": "Business",
+      "title": "Runlayer Secures $90M in Preemptive Funding Round",
+      "summary": "Startup Runlayer raised $90 million in a preemptive funding round backed by high-profile investors including Iconiq, Satya Nadella, and Mustafa Suleyman. This marks the company's third funding round within a single year, reaching $132 million in total.",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
     },
     {
-      "cat": "News",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+      "cat": "Business",
+      "title": "Rocket Money Settles FTC Claims for $27.5 Million",
+      "summary": "Subscription-cancellation app Rocket Money agreed to pay $27.5 million to settle Federal Trade Commission claims. The platform allegedly forced users to navigate up to 15 different screens just to cancel subscriptions through its own service.",
+      "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923"
     },
     {
-      "cat": "News",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200"
+      "cat": "Tech",
+      "title": "Google Veteran Resigns Over AI Development Pace and Weapons",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned. He cited the company's departure from its previous stance on building artificial intelligence weapons and criticized what he termed a reckless pace of AI development.",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
     },
     {
-      "cat": "News",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676"
+      "cat": "Business",
+      "title": "AI Fintech Rogo Reaches $3.75B Valuation After New Raise",
+      "summary": "Rogo, a provider of artificial intelligence tools for financial analysis in investment banking, has secured a $400 million Series E funding round. The massive investment values the company at $3.75 billion, co-led by Bessemer and General Catalyst.",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829"
     },
     {
-      "cat": "News",
-      "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+      "cat": "World",
+      "title": "Lawmaker Alleges FBI Data Breach Exposed 100,000 Individuals",
+      "summary": "Representative Jamie Raskin has publicly accused the FBI director of attempting to cover up a second significant data breach at the agency this year, which reportedly exposed the personal information of approximately 100,000 people.",
+      "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=1200,894"
     },
     {
-      "cat": "News",
-      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
-      "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
-      "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/07/uh-ring-air-hand.jpg?resize=1200,924"
+      "cat": "Tech",
+      "title": "Allstate Website and Internal Software Suffer Continued Outages",
+      "summary": "Allstate experienced another website outage while company agents reported that their internal software tools remain heavily impacted by ongoing technical difficulties affecting the insurance provider's digital infrastructure.",
+      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
     },
     {
-      "cat": "News",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800"
+      "cat": "Tech",
+      "title": "HomeView Update Adds Support for ChatGPT and Claude",
+      "summary": "Apple released Software Version 27.3 for its HomeView smart display, introducing the ability to converse directly with third-party artificial intelligence assistants like ChatGPT, Gemini, and Claude through automatically appearing voice applications.",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800"
+      "cat": "Tech",
+      "title": "Nvidia to Retain Cloud System Ownership to Prevent Smuggling",
+      "summary": "In prepared testimony for a US House Intelligence Committee hearing, Nvidia CEO Jensen Huang stated that the company will retain ownership of AI computer systems supplied to regional cloud providers to combat illegal chip diversion and smuggling.",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "You might be able to get an iPhone Duo for the holidays after all",
-      "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
-      "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Apple-iPhone-Duo-display-sizes-260909_big.jpg.large_2x.jpg?resize=1200,675"
+      "cat": "Tech",
+      "title": "Google Integrates New Gemini Audio Transcription Models",
+      "summary": "Google is introducing two new audio transcription models directly into the Gemini app. The company claims these models offer higher accuracy and allow users to incorporate up to 1,000 custom terms into their transcriptions.",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "Xiaomi 18 boasts the best of the 18 Pro\u2019s camera",
-      "summary": "The Xiaomi 18 flagship has belatedly launched in China - joining the 18 Pro, 18 Pro Max, and 18 Fold - and on paper it looks like the phone I'd pick over either Pro model. That's because it has many of the same specs, including the excellent rear cameras, but drops the unnecessary extra cost [&#8230",
-      "link": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/xiaomi-18.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Science",
+      "title": "NIH Director States Havana Syndrome Research Was Manipulated",
+      "summary": "National Institutes of Health Director Jay Bhattacharya stated that past research into the medical incidents known as Havana syndrome was unethical and manipulated, prompting plans for an independent outside investigation.",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "How do you capture a data center?",
-      "summary": "A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange. They were captured by a photographer named Stephen Voss. This area of Virginia, not far ",
-      "link": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DATA-CENTER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Tech",
+      "title": "Critical Windows Vulnerability Targeted in Mass Exploitation",
+      "summary": "A critical security vulnerability affecting Windows systems is currently under active, widespread exploitation by hackers using NemesIIS exploits, leaving numerous organizations potentially compromised without their immediate knowledge.",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1-500x500.jpg"
     },
     {
-      "cat": "News",
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvi",
-      "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Business",
+      "title": "Polymarket Sues Utah Over Gambling Ban and Free Speech",
+      "summary": "Prediction market platform Polymarket has filed a lawsuit against the state of Utah, claiming that a state-mandated halt on trading violates its First Amendment protections regarding free speech rights.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg"
     },
     {
-      "cat": "News",
-      "title": "Baseus\u2019 solar-powered dash cam watches your parked car for two weeks, inside and out",
-      "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an in",
-      "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseus1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Tech",
+      "title": "Gemini Notebook Upgrade Aims to Cut Hallucinations",
+      "summary": "Google announced a significant model upgrade for Gemini Notebook that promises faster responses, higher quality answers, and a dramatic reduction in artificial intelligence hallucinations.",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Is",
-      "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Tech",
+      "title": "Rivian R2 Electric SUV Earns Strong Early Praise",
+      "summary": "The upcoming 2027 Rivian R2 electric midsize SUV has drawn overwhelmingly positive reviews, positioning itself immediately at the front of the highly competitive consumer electric vehicle market.",
+      "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-6-of-30-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 ",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Science",
+      "title": "Startup Offers Cleaner Method to Extract Rare Earth Minerals",
+      "summary": "Startup Alta announced it is prepared to scale up an e-waste recycling process designed to recover critical rare earth minerals used in magnets for consumer electronics and military hardware in an environmentally cleaner way.",
+      "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Startup-Promising-Cleaner-Rare-Earths-Business-Alta-Tech2026-1-1152x648.webp"
     },
     {
-      "cat": "News",
-      "title": "Dune: Part Three ends the trilogy in breathtaking form",
-      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two feel like prime examples of what is captivating about classic cin",
-      "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Business",
+      "title": "Eric Schmidt Backed Rocket Company Accumulates $7B Backlog",
+      "summary": "A nearly bankrupt rocket company acquired by former tech executive Eric Schmidt has rapidly grown its business operations to accumulate a massive $7 billion backlog, highlighting ongoing global demand for launch capacity.",
+      "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00-1152x648.png"
     },
     {
-      "cat": "News",
-      "title": "Just how shady is Trump\u2019s Nvidia stock?",
-      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into ",
-      "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "News",
-      "title": "The Verge\u2019s 2026 gift guide for dads",
-      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated thi",
-      "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_CVirginia_DADS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "News",
-      "title": "Here are the shipping deadlines to send your holiday gifts on time",
-      "summary": "Let\u2019s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you\u2019re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location. We\u2019ve all been there, and we\u2019d like to help as you plan your next move ",
-      "link": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2023/12/Amazon-Rivian.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "News",
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "cat": "Science",
+      "title": "NASA Mars Odyssey Orbiter Depletes Fuel After 25 Years",
+      "summary": "NASA's long-running Mars Odyssey orbiter has officially run out of fuel after operating in space for 25 years, bringing a historic quarter-century mission to its natural conclusion.",
       "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816-500x500.jpg"
     },
     {
-      "cat": "News",
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "cat": "Tech",
+      "title": "Microsoft Updates Windows Search to Remove WebView2 Shell",
+      "summary": "Microsoft is finally addressing long-standing user complaints about Windows Search in Windows 11 by removing the taskbar search feature's WebView2 shell and preview pane to improve performance and user experience.",
       "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png"
     },
     {
-      "cat": "News",
-      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-      "summary": "A \"dose zero\" is recommended for babies 6\u201311 months old in certain circumstances.",
+      "cat": "Science",
+      "title": "Pediatricians Recommend Extra Measles Shot for Infants Amid Outbreaks",
+      "summary": "Amid rising measles virus circulation, pediatricians are recommending an early additional vaccination dose, termed dose zero, for infants aged 6 to 11 months under specific high-risk circumstances.",
       "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
-      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang\u2019s missteps.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Google will spin up quantum computer at MIT in 2028",
-      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-      "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png"
-    },
-    {
-      "cat": "News",
-      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-      "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/paramount-water-tower-1152x648-1796846912.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-      "summary": "Has the sleeping giant of the US space industry finally awoken?",
-      "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945-1152x648.jpeg"
-    },
-    {
-      "cat": "News",
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-      "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-      "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/microfilm-strip-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Chiding EPA, scientists say it\u2019s clear climate change impacts health",
-      "summary": "Review calls emissions an \u201cindisputable danger to human health.\u201d",
-      "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-      "summary": "It's the first Republican-led federal proposal to limit new data center builds.",
-      "link": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
-      "image": "https://www.engadget.com/img/gallery/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/l-intro-1796857949.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Apple takes its $2 billion EU fine to court",
-      "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
-      "link": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
-      "image": "https://www.engadget.com/img/gallery/apple-takes-its-2-billion-eu-fine-to-court/l-intro-1796855210.jpg"
+      "cat": "Tech",
+      "title": "Meta Bans AI Rival Instinct from WhatsApp Globally",
+      "summary": "The founder of AI startup Instinct reports that Meta is banning the general-purpose assistant from operating on WhatsApp across the United States and most international markets under platform rules restricting third-party AI agents.",
+      "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "image": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg"
     }
   ]
 }

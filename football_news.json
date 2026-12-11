@@ -1,110 +1,124 @@
 {
-  "generated_at": "2026-12-10T13:50:28.143791+00:00",
+  "generated_at": "2026-12-11T09:01:08.281197+00:00",
   "articles": [
     {
+      "cat": "Transfer",
+      "title": "Woltemade impresses at Juventus after leaving Newcastle",
+      "summary": "While Newcastle currently struggles to turn chances into victories, Nick Woltemade is making a strong impression at Juventus. The player joined the Italian club on a loan agreement from the Magpies, leaving some to question if letting him go was a mistake for the English side as their scoring difficulties persist.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ddb0/live/17636040-f3a8-11f1-b64c-832f19e17473.png"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Sunderland players learning from AC Milan defeat",
+      "summary": "Regis Le Bris believes his Sunderland squad will benefit from the experience of their Thursday defeat to AC Milan. Thousands of Black Cats supporters travelled to Italy for the match, which ultimately ended in disappointment for the visiting English side despite the manager insisting the team is still growing.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2c1f/live/46d4e890-f4f1-11f1-a5fc-d3cea71a83a2.png"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Celtic keep Europa League hopes alive",
+      "summary": "Celtic have given themselves a realistic chance of progressing in the Europa League following another dramatic away victory secured by a late winner. The dramatic finish keeps their European campaign moving forward, leaving supporters to wonder if the team can fully seize the opportunity in their remaining fixtures.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fa0/live/383db370-f4e2-11f1-b049-71404b6b1b11.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Chelsea pursue Nusa as transfer gossip circulates",
+      "summary": "Chelsea are reportedly showing strong interest in Antonio Nusa, although RB Leipzig do not currently plan to sell the winger. Meanwhile, Richarlison would welcome a move from Tottenham to Manchester United, and Liverpool have opened formal talks regarding Monaco midfielder Lamine Camara among other ongoing transfer discussions.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dca4/live/76e9bfa0-f4e3-11f1-a177-cdd300155b36.png"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Mourinho tactics help Real Madrid defeat Arsenal",
+      "summary": "Jose Mourinho's tactical approach paid off successfully as Real Madrid secured a victory over Arsenal in the Champions League. By understanding how to exploit their opponents' playing style, Mourinho was able to effectively neutralize Arsenal's high press and guide his team to an impressive win on the European stage.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3613/live/a71413c0-f483-11f1-aca7-67635249aad1.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Rangers beat Hibernian to go top",
+      "summary": "Rangers climbed back to the top of the Scottish Premiership table after securing a controversial 2-1 victory away against Hibernian. Highlights and analysis of the match featured heavily on Sportscene, capturing the crucial turning points of the game and the dramatic moments that decided the final scoreline.",
+      "link": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/138e/live/5bc25ba0-f2e6-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Notts County hold off Guiseley in FA Cup",
+      "summary": "League One side Notts County successfully reached the FA Cup third round after holding off a spirited fightback from seventh-tier Guiseley. Despite Guiseley scoring two penalties in a five-minute span during the second half, they could not fully overturn a 3-0 deficit, allowing Notts County to seal a 4-2 victory.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0838/live/68d803d0-f287-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Bournemouth stunned by Viktoria Plzen in Europe",
+      "summary": "Bournemouth lost their 100% record and suffered their first Europa League defeat after falling 3-2 to Viktoria Plzen. Eli Junior Kroupi scored his first goal of the season and twice gave the Cherries the lead alongside Amine Adli, but the English side ultimately slipped to their third consecutive match without a win.",
+      "link": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco",
+      "image": "https://i.guim.co.uk/img/media/00a78fd41ed6caf920d7e2f8570db7a0adf67fdc/348_0_3103_2483/master/3103.jpg?width=1000&quality=85&auto=format&fit=max&s=3ed9967cf6be3218ec91e5c32006fb49"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Brighton throw away win against Monaco",
+      "summary": "Brighton manager Fabian Hurzeler admitted his team threw the win away after a Diop double rescued a draw for Monaco. The English club had been cruising toward a victory that would have virtually secured their place in the Conference League knockout stages before letting their comfortable lead slip away completely.",
+      "link": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
+      "image": "https://i.guim.co.uk/img/media/4a96e9fbb4f1cba0d7db1d8b92161a16e6d95d88/409_0_3128_2504/master/3128.jpg?width=1000&quality=85&auto=format&fit=max&s=a22abf7794ee039905d9833cff4973eb"
+    },
+    {
       "cat": "Other",
-      "title": "Unai Emery Signs New Aston Villa Contract Until 2031",
-      "summary": "Aston Villa manager Unai Emery has committed his long-term future to the club by signing a new contract that runs until 2031. The decision provides a major boost to the Premier League side following significant interest from other clubs, rewarding the head coach for his transformative impact since taking charge in November 2022.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/981c/live/995deaa0-f486-11f1-82ed-d7a9ea026b70.jpg"
+      "title": "Fifa peace prize delayed after Trump backlash",
+      "summary": "The Fifa peace prize will not be awarded this year following controversy surrounding its previous presentation to Donald Trump. A meeting of Fifa's football social responsibility committee concluded with a recommendation to explore alternative proposals for the award, delaying any decisions on its long-term future until 2027.",
+      "link": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
+      "image": "https://i.guim.co.uk/img/media/15bfa16e4f33d3bdbdcad37b3e2be463cfdea5f7/194_0_5140_4112/master/5140.jpg?width=1000&quality=85&auto=format&fit=max&s=4ac1a7f786efec6f93263af728a2ee3d"
+    },
+    {
+      "cat": "Other",
+      "title": "Leah Williamson ready for World Cup draw",
+      "summary": "England captain Leah Williamson is eagerly anticipating the Women's World Cup group stage draw in Rio after the Lionesses climbed to second in the world rankings. Following their successful qualification campaign, Williamson expressed her motivation and excitement to experience another major global tournament with the national squad.",
+      "link": "https://www.theguardian.com/football/2026/dec/10/leah-williamson-world-cup-2027-draw-ionesses-brazil",
+      "image": "https://i.guim.co.uk/img/media/b8ce9ba19a6ac6db5470bb808c2e8bf632b3ea73/689_0_4583_3667/master/4583.jpg?width=1000&quality=85&auto=format&fit=max&s=6517b59bcfcf8e3d72aae4cb9b72c8f8"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Jose Mourinho returns to haunt Arsenal",
+      "summary": "Jose Mourinho orchestrated a stunning European victory as his tactical masterclass guided his side past Arsenal in the Champions League. Once thought to be past managing at football's highest level, the veteran manager proved he can still mastermind major results on the biggest continental stages.",
+      "link": "https://www.theguardian.com/football/2026/dec/10/jose-mourinho-returns-haunt-arsenal",
+      "image": "https://i.guim.co.uk/img/media/28176587fb933c5700f7b6b0bf9ab14b87d6e054/668_498_4378_3502/master/4378.jpg?width=1000&quality=85&auto=format&fit=max&s=e788eee9d4fd5327de224c01ffe05002"
+    },
+    {
+      "cat": "Other",
+      "title": "Alexia Putellas named best female footballer",
+      "summary": "Alexia Putellas has been voted the Guardian's best female footballer in the world for the third time in her career. The recognition follows a stellar year where she won Liga F and the Champions League before transferring to the London City Lionesses in the Women's Super League.",
+      "link": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "image": "https://i.guim.co.uk/img/media/9bfb1f120d628bf0f23a3adc615c10c576f02f4b/420_854_4285_3426/master/4285.jpg?width=1000&quality=85&auto=format&fit=max&s=fe9e0a405c35bdd5e721a59cee28e6b1"
     },
     {
       "cat": "Transfer",
-      "title": "Man Utd Unlikely to Replace Jason Wilcox Before Window Closes",
-      "summary": "Manchester United do not expect to appoint a replacement for Jason Wilcox as director of football until after the upcoming transfer window shuts on February 1. The club is taking its time to find the right candidate for the key backroom role rather than rushing an appointment during the busy trading period.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/44e2/live/aafede50-f48a-11f1-82ed-d7a9ea026b70.jpg"
+      "title": "Arsenal reportedly drop interest in Vini Jr",
+      "summary": "Friday's newspaper reports and transfer rumors indicate that Arsenal have decided to drop their pursuit of Real Madrid star Vini Jr. The update forms part of the broader daily roundup of football gossip, speculation, and potential roster movements across the major European leagues.",
+      "link": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
     },
     {
       "cat": "Match Report",
-      "title": "Arsenal Equal 63-Year Unwanted Record After Defeat to Real Madrid",
-      "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years during a 4-2 defeat against Real Madrid. The disappointing result extends the Gunners' winless run to six matches across all competitions, exposing mounting concerns about their recent defensive fragility and struggling attack.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/50d9/live/5c5c1ef0-f478-11f1-a11e-7d1d67700488.jpg"
+      "title": "Taylor defeats Van Barneveld at Alexandra Palace",
+      "summary": "Phil Taylor captained a team consisting of professionals and celebrities to a comfortable 5-1 victory over his old rival Raymond van Barneveld. The special Rivals Reunited fixture took place at a newly revamped Alexandra Palace, treating fans to a nostalgic clash between two legendary sporting figures.",
+      "link": "https://www.skysports.com/darts/news/12040/13622548/world-darts-championship-phil-taylor-beats-raymond-van-barneveld-to-rivals-reunited-title-as-curtain-raised-on-2027-tournament",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-taylor-darts_7430142.jpg?20261210221344"
     },
     {
       "cat": "Other",
-      "title": "Bristol City Sack Manager Michael Skubala After Derby Defeat",
-      "summary": "Bristol City have dismissed manager Michael Skubala following a dismal run of form that left the team with just one win in their last 12 matches. The 3-0 defeat against relegation rivals Derby proved to be the final straw for the Championship club, leaving them precariously close to the bottom three.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9c55/live/3d4094f0-dae3-11f1-88f9-d3c2139f8619.jpg"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Arsenal End Pursuit of Vinicius Jr in January Gossip",
-      "summary": "Arsenal are no longer pursuing Real Madrid forward Vinicius Jr as a transfer target. Meanwhile, Manchester United remain open to offering new contracts to Harry Maguire, Lisandro Martinez, and Luke Shaw, and Ruben Amorim has reportedly set his sights on signing David Raum during the winter window.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f54/live/a4976550-f412-11f1-a177-cdd300155b36.png"
+      "title": "Tyson Fury attempts to intimidate Anthony Joshua",
+      "summary": "Tyson Fury brought intense energy to the final weigh-in ahead of his upcoming bout, actively attempting to intimidate Anthony Joshua during their head-to-face encounter. The pre-fight confrontation highlighted the high stakes and fierce rivalry between the two British heavyweights before stepping into the ring.",
+      "link": "https://www.skysports.com/watch/video/13622471/pumped-up-tyson-fury-tries-to-antagonise-aj-at-final-face-off",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony_7429960.jpg?20261210182819"
     },
     {
       "cat": "Match Report",
-      "title": "Porto Stun Liverpool With Late Comeback Victory at Anfield",
-      "summary": "Liverpool suffered a stunning Champions League defeat after Porto scored two late goals to secure a brilliant comeback victory at Anfield. The dramatic loss marks another European collapse for the Reds, who have now been on the wrong end of two major turnarounds within the space of five weeks.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eba7/live/eae553d0-f41e-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Barcelona Edge Past Manchester City With Late Raphinha Winner",
-      "summary": "Barcelona secured a narrow 2-1 victory against Manchester City at the Camp Nou thanks to a late winner from Raphinha. The crucial result marks the Catalan side's fifth win in six matches during the league phase of this season's UEFA Champions League campaign.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/af82/live/b8163970-f355-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Bristol City Sack Michael Skubala Following Poor Championship Run",
-      "summary": "Bristol City have parted ways with manager Michael Skubala after a 3-0 defeat at Derby left the club only three points above the Championship relegation zone. The Robins have struggled immensely, losing six of their last seven matches and managing only a single point since late October.",
-      "link": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
-      "image": "https://i.guim.co.uk/img/media/0217eba30bca13b124b4b62aac64f8a754979992/620_241_4842_3876/master/4842.jpg?width=1000&quality=85&auto=format&fit=max&s=db09b03480a4e861c28ce66857884991"
-    },
-    {
-      "cat": "Injury",
-      "title": "Zara Musker Overcomes Severe Back Injury to Win European Title",
-      "summary": "England women's deaf futsal captain Zara Musker has opened up about her arduous journey back to the sport after spending 18 months sidelined with three stress fractures in her back. Despite struggling to even lift a kettle during her recovery, she returned to lead her country to continental glory in Croatia.",
-      "link": "https://www.theguardian.com/football/2026/dec/10/zara-musker-womens-deaf-futsal-captain-european-champion-injury",
-      "image": "https://i.guim.co.uk/img/media/03d45200b68afe1b50bff1ed2373d7723af5743c/397_145_4819_3855/master/4819.jpg?width=1000&quality=85&auto=format&fit=max&s=d777418f1540c063a40f035ff134e7da"
-    },
-    {
-      "cat": "Other",
-      "title": "Legendary Flat Racing Trainer Luca Cumani Dies Aged 77",
-      "summary": "Luca Cumani, widely regarded as one of the greatest Flat racing trainers of his generation, has passed away at the age of 77. Throughout his illustrious career, he conditioned numerous top-tier champions and left an indelible mark on the sport of horse racing.",
-      "link": "https://www.skysports.com/racing/news/12040/13622335/legendary-trainer-luca-cumani-dies-aged-77",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luca-cumani-trainer_7429626.jpg?20261210131544"
-    },
-    {
-      "cat": "Other",
-      "title": "FIA Reveals New Formula 1 Engine Regulations for 2030",
-      "summary": "The FIA has released fresh details regarding the power units that Formula 1 will utilize starting in the 2030 season. This announcement follows the official rubber-stamping by the World Motor Sport Council confirming the much-discussed return of V8 engines to the premier motorsport category.",
-      "link": "https://www.skysports.com/f1/news/12040/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-f1-start-race-abu-dhabi-gp_7429557.jpg?20261210114758"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Pat Cummins Hits First Test Fifty in Nearly Three Years",
-      "summary": "Australia captain Pat Cummins reached his first Test half-century in nearly three years during a dramatic morning session against New Zealand in Perth. The action-packed start to day two also featured teammate Mitchell Starc claiming a history-making wicket before the visitors managed to settle the tempo.",
-      "link": "https://www.skysports.com/cricket/news/12040/13622231/australia-vs-new-zealand-pat-cummins-scores-first-test-50-in-nearly-three-years-and-walks-off-field-to-loud-cheers",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-pat-cummins-cricket_7429503.jpg?20261210104044"
-    },
-    {
-      "cat": "Other",
-      "title": "England Cricketers Told to Stay Alert After South Africa Shooting",
-      "summary": "England's cricket team has been advised to remain on high alert at all times following a shooting incident in South Africa. The violent altercation, which left two police officers hospitalized, concluded dangerously close to the team's official hotel accommodation.",
-      "link": "https://www.skysports.com/cricket/news/12040/13622240/englands-cricketers-told-to-remain-on-alert-at-all-times-after-shooting-incident-close-to-their-team-hotel-in-south-africa",
-      "image": "https://e2.365dm.com/23/06/1920x1080/skysports-ecb-cricket-ecb-cricket_6200103.jpg?20230627082822"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Middlesbrough Insist Will Lankshear Is Not For Sale in January",
-      "summary": "Middlesbrough have made it clear that striker Will Lankshear will not be sold during the January transfer window. Despite growing interest from Premier League clubs such as Newcastle United and Everton, potential suitors have been informed that any incoming bids will be firmly rejected.",
-      "link": "https://www.skysports.com/football/news/12040/13622323/will-lankshear-transfer-news-middlesbrough-insist-striker-not-for-sale-amid-interest-from-everton-and-newcastle",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-will-lankshear-middlesbrough_7425000.jpg?20261205143621"
-    },
-    {
-      "cat": "Other",
-      "title": "Andrew Balding Takes Trainers' Title Lead After Treble",
-      "summary": "Andrew Balding seized control of the trainers' championship race after securing an impressive all-weather treble at Kingsclere. The successful day yielded a crucial financial advantage, putting him ahead of rival trainer Aidan O'Brien at the top of the standings.",
-      "link": "https://www.skysports.com/racing/news/12040/13622221/andrew-balding-takes-lead-in-trainers-title-race-after-all-weather-treble-at-lingfield-and-kempton-on-wednesday",
-      "image": "https://e0.365dm.com/25/09/1920x1080/skysports-andrew-balding-racing_7022945.jpg?20250917132550"
+      "title": "Trey Nyoni shines in Liverpool's midfield",
+      "summary": "The departure of Curtis Jones left Liverpool looking short on midfield options, but Trey Nyoni's impressive emergence has quickly solved that problem. His calm demeanor, balance, and line-breaking passing have given head coach Andoni Iraola plenty of positive selection dilemmas moving forward this season.",
+      "link": "https://www.skysports.com/football/news/12040/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7428862.jpg?20261209145831"
     }
   ]
 }
