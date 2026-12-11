@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:35:29.804103+00:00",
+  "generated_at": "2026-12-11T22:37:36.109333+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -15,101 +15,101 @@
     {
       "cat": "Other",
       "hot": false,
-      "title": "Lucky Brand Canvas Strap Watch",
-      "desc": "Stylish canvas strap watch for men, now $23, down from $45.",
-      "now": 23,
+      "title": "Nike Men's Club Pullover Hoodie",
+      "desc": "Soft fleece hoodie for men, now $49 with free shipping.",
+      "now": 49,
+      "was": 70,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Club-Pullover-Fleece-Hoodie-for-49-free-shipping-w-50/22490010.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797028369-m_nk_club_bb_po_hoodie.png?h=250&w=200"
+    },
+    {
+      "cat": "Tech",
+      "hot": false,
+      "title": "Jomgand K15 Portable Car Jump Starter",
+      "desc": "2500A jump starter for cars, priced at $24 with free shipping.",
+      "now": 24,
       "was": 45,
       "expires": 5,
-      "link": "https://www.dealnews.com/Lucky-Brand-Mens-Canvas-Strap-Watch-for-23-free-shipping-w-89/22486416.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796937878-f4866c1a-c248-46e7-88bf-938bfb069e3d.jpeg?h=250&w=167"
+      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796390058-draftworks_img_0ilerhn9e6g9ahaplec.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": false,
+      "title": "48x15\" Electric Food Warming Tray",
+      "desc": "Keeps dishes warm, available for $40 plus free shipping.",
+      "now": 40,
+      "was": 60,
+      "expires": 5,
+      "link": "https://www.dealnews.com/48-x15-Electric-Food-Warming-Tray-for-40-free-shipping/22464952.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796397184-draftworks_img_1obq099pbvso8cjcech.jpeg?h=250&w=250"
     },
     {
       "cat": "Home",
       "hot": true,
-      "title": "Roborock F25 RT Wet/Dry Vacuum",
-      "desc": "High\u2011 suction wet/dry vacuum cleaner, $150 today, originally $250.",
-      "now": 150,
+      "title": "Ninja French Door 10-in-1 Air Fry Oven",
+      "desc": "Versatile countertop oven for $200, includes free shipping.",
+      "now": 200,
+      "was": 300,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Ninja/Ninja-French-Door-Premier-10-in-1-Air-Fry-Oven/499274.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797027801-product-trimmed.webp?h=210&w=250"
+    },
+    {
+      "cat": "Audio",
+      "hot": false,
+      "title": "Sony Wireless Noise Cancelling Headphones",
+      "desc": "Over\u2011ear noise\u2011cancelling headphones now $98 with free shipping.",
+      "now": 98,
+      "was": 150,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Sony-Electronics/Sony-Wireless-Noise-Cancelling-Over-Ear-Headphones/571005.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797026094-product-trimmed.jpg?h=250&w=171"
+    },
+    {
+      "cat": "Home",
+      "hot": false,
+      "title": "36x16\" Modular 3-Zone Food Warming Mat",
+      "desc": "Multi\u2011zone warming mat for $53, includes free shipping.",
+      "now": 53,
+      "was": 80,
+      "expires": 5,
+      "link": "https://www.dealnews.com/36-x16-Modular-3-Zone-Food-Warming-Mat-for-53-free-shipping/22486105.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796922149-draftworks_img_0aokj7sv4one8jgdaip.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Tech",
+      "hot": true,
+      "title": "LG OLED55B6E 55\" 4K Smart TV",
+      "desc": "55\u2011inch OLED TV for $700, free shipping included.",
+      "now": 700,
+      "was": 1200,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/LG/LG-B6-E-OLED55-B6-EUA-55-4-K-Dolby-Vision-HDR-OLED-Smart-TV/562947.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795469609-fc013252-ad27-4da2-8f3f-b77ad272db0a.webp?h=159&w=250"
+    },
+    {
+      "cat": "Tech",
+      "hot": false,
+      "title": "Thinkcar ThinkScan Plus S7 OBD2 Scanner",
+      "desc": "Diagnostic scanner for cars, now $140 with free shipping.",
+      "now": 140,
       "was": 250,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Roborock/Roborock-F25-RT-20-000-Pa-All-in-One-Wet-Dry-Vacuum-Mop/491287.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796312173-draftworks_img_sslcbt6uquhobdojbac.jpeg?h=250&w=250"
+      "link": "https://www.dealnews.com/products/Thinkcar/Thinkcar-Thinkscan-Plus-S7-OBD2-Diagnostic-Scanner/550106.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1793024957-draftworks_img_q5q6patemmvefaendop.jpeg?h=226&w=250"
     },
     {
       "cat": "Tech",
       "hot": true,
-      "title": "Alienware 32\" 4K QD-OLED Gaming Monitor",
-      "desc": "32\u2011inch QD\u2011OLED curved gaming monitor, $850 now, was $1199.",
-      "now": 850,
-      "was": 1199,
+      "title": "Lenovo IdeaPad Slim 3i 15.3\" Touchscreen Laptop",
+      "desc": "2K touchscreen laptop priced at $550, free shipping.",
+      "now": 550,
+      "was": 850,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Alienware/Alienware-32-4-K-HDR-240-Hz-G-SYNC-QD-OLED-Curved-Gaming-Monitor/570607.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796936586-monitor-alienware-aw3225qf-white-gallery-1.avif?h=131&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "Shark NeverChange Large-Room Air Purifier",
-      "desc": "Large\u2011room air purifier with never\u2011change filter, $149, previously $199.",
-      "now": 149,
-      "was": 199,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Shark/Shark-Never-Change-Air-Purifier-for-Large-Rooms/465607.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796936147-product-trimmed.jpg?h=250&w=158"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Magic Jimmy Spark AI 3D Printer",
-      "desc": "AI\u2011enhanced 3\u2011D printer, $184 now, down from $250.",
-      "now": 184,
-      "was": 250,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Magic-Jimmy/Magic-Jimmy-Spark-AI-3-D-Printer/564939.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1795188359-draftworks_img_45u60p43bt7s0gcpncj.jpeg?h=250&w=250"
-    },
-    {
-      "cat": "Tech",
-      "hot": true,
-      "title": "Alienware Area-51 Core Ultra Gaming Laptop",
-      "desc": "Powerful 18\u2011inch gaming laptop with RTX 5070 Ti, $3950, was $4499.",
-      "now": 3950,
-      "was": 4499,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Alienware/Alienware-Area-51-Core-Ultra-9-290-HX-Plus-18-Laptop-w-RTX-5070-Ti/570602.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796935437-laptop-alienware-aa18250nt-gallery-1.avif?h=207&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "Furbo 360\u00b0 Dog Camera with Treat Dispenser",
-      "desc": "Pet camera with 360\u00b0 view and treat dispenser, $34 now, was $69.",
-      "now": 34,
-      "was": 69,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Furbo-360-Dog-Camera-w-Treat-Dispenser-AI-Alerts-for-34-free-shipping-w-Prime/22486356.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796935279-71zfsrknynl.jpg?h=250&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "Rain Shower Head with Handheld",
-      "desc": "Rainfall shower head with detachable handheld, $47 today, was $79.",
-      "now": 47,
-      "was": 79,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Rain-Shower-Head-w-Handheld-Showerhead-for-47-free-shipping/22486355.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796935158-81pv7wn8qyl.jpg?h=250&w=247"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Dell 24\" Touch All-in-One Desktop PC",
-      "desc": "23.8\u2011inch touch all\u2011in\u2011one PC, $950 now, originally $1199.",
-      "now": 950,
-      "was": 1199,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Dell/Dell-24-Core-7-150-U-23-8-Touch-All-in-One-Desktop-PC/570599.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796934648-dell-ec24250t-aio-gy-mldspk-gallery-1.avif?h=186&w=250"
+      "link": "https://www.dealnews.com/products/Lenovo/Lenovo-Idea-Pad-Slim-3-i-15-3-2-K-Touchscreen-Laptop/537283.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1790129167-draftworks_img_7p4sro84n3hv8oonfcl.jpeg?h=220&w=250"
     }
   ]
 }
