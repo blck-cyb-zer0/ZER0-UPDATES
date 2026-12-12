@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:37:36.109333+00:00",
+  "generated_at": "2026-12-12T21:13:31.309409+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -13,65 +13,21 @@
       "image": ""
     },
     {
-      "cat": "Other",
+      "cat": "Outdoors",
       "hot": false,
-      "title": "Nike Men's Club Pullover Hoodie",
-      "desc": "Soft fleece hoodie for men, now $49 with free shipping.",
-      "now": 49,
-      "was": 70,
+      "title": "Heated 5\u2011Zone Down Jacket",
+      "desc": "Men's battery\u2011powered down jacket with five heated zones, perfect for cold outdoor activities.",
+      "now": 77,
+      "was": 120,
       "expires": 5,
-      "link": "https://www.dealnews.com/Nike-Mens-Club-Pullover-Fleece-Hoodie-for-49-free-shipping-w-50/22490010.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797028369-m_nk_club_bb_po_hoodie.png?h=250&w=200"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Jomgand K15 Portable Car Jump Starter",
-      "desc": "2500A jump starter for cars, priced at $24 with free shipping.",
-      "now": 24,
-      "was": 45,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796390058-draftworks_img_0ilerhn9e6g9ahaplec.jpeg?h=250&w=250"
+      "link": "https://www.dealnews.com/Mens-12-V-5-Zone-Heated-Down-Jacket-for-77-free-shipping/22486126.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796922329-draftworks_img_ukvh8c1h74782ogcjoa.jpeg?h=250&w=200"
     },
     {
       "cat": "Home",
       "hot": false,
-      "title": "48x15\" Electric Food Warming Tray",
-      "desc": "Keeps dishes warm, available for $40 plus free shipping.",
-      "now": 40,
-      "was": 60,
-      "expires": 5,
-      "link": "https://www.dealnews.com/48-x15-Electric-Food-Warming-Tray-for-40-free-shipping/22464952.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796397184-draftworks_img_1obq099pbvso8cjcech.jpeg?h=250&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": true,
-      "title": "Ninja French Door 10-in-1 Air Fry Oven",
-      "desc": "Versatile countertop oven for $200, includes free shipping.",
-      "now": 200,
-      "was": 300,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Ninja/Ninja-French-Door-Premier-10-in-1-Air-Fry-Oven/499274.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797027801-product-trimmed.webp?h=210&w=250"
-    },
-    {
-      "cat": "Audio",
-      "hot": false,
-      "title": "Sony Wireless Noise Cancelling Headphones",
-      "desc": "Over\u2011ear noise\u2011cancelling headphones now $98 with free shipping.",
-      "now": 98,
-      "was": 150,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Sony-Electronics/Sony-Wireless-Noise-Cancelling-Over-Ear-Headphones/571005.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797026094-product-trimmed.jpg?h=250&w=171"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "36x16\" Modular 3-Zone Food Warming Mat",
-      "desc": "Multi\u2011zone warming mat for $53, includes free shipping.",
+      "title": "Modular 3\u2011Zone Food Warming Mat",
+      "desc": "36\"\u00d716\" countertop mat with three temperature zones to keep meals hot while serving.",
       "now": 53,
       "was": 80,
       "expires": 5,
@@ -80,36 +36,80 @@
     },
     {
       "cat": "Tech",
-      "hot": true,
-      "title": "LG OLED55B6E 55\" 4K Smart TV",
-      "desc": "55\u2011inch OLED TV for $700, free shipping included.",
-      "now": 700,
-      "was": 1200,
+      "hot": false,
+      "title": "Oukitel WP68 Air Rugged 5G Phone",
+      "desc": "Durable 5G smartphone with military\u2011grade protection and a large battery for on\u2011the\u2011go use.",
+      "now": 350,
+      "was": 500,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/LG/LG-B6-E-OLED55-B6-EUA-55-4-K-Dolby-Vision-HDR-OLED-Smart-TV/562947.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1795469609-fc013252-ad27-4da2-8f3f-b77ad272db0a.webp?h=159&w=250"
+      "link": "https://www.dealnews.com/products/Oukitel/Oukitel-WP68-Air-5-G-Rugged-Smartphone/559822.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1794946069-draftworks_img_otrnped0n7kk8nbpppm.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": true,
+      "title": "Zero\u2011Gravity Shiatsu Massage Chair",
+      "desc": "Full\u2011body recliner offering zero\u2011gravity positioning and deep\u2011tissue shiatsu massage.",
+      "now": 523,
+      "was": 800,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Full-Body-Zero-Gravity-Shiatsu-Recliner-Electric-Massage-Chair-for-523-free-shipping/22486144.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796924473-real-relax-full-body-zero-gravity-shiatsu-recliner-electric-massage-chair-black_c36bacb1-8949-4a8c-a604-31b3d3cef3ff-f37b5ff5fa2c1fb5a3679e27d398d41e.avif?h=250&w=250"
+    },
+    {
+      "cat": "Other",
+      "hot": false,
+      "title": "HNH 1:16 RC Monster Truck",
+      "desc": "Scale 1:16 remote\u2011control monster truck with powerful motor and rugged off\u2011road tires.",
+      "now": 23,
+      "was": 50,
+      "expires": 5,
+      "link": "https://www.dealnews.com/HNH-1-16-RC-Remote-Control-Monster-Truck-for-From-23-free-shipping-w-35/22464627.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796383412-product-trimmed.png?h=250&w=250"
     },
     {
       "cat": "Tech",
       "hot": false,
-      "title": "Thinkcar ThinkScan Plus S7 OBD2 Scanner",
-      "desc": "Diagnostic scanner for cars, now $140 with free shipping.",
-      "now": 140,
-      "was": 250,
+      "title": "140W 4\u2011Port USB\u2011C Fast Charger",
+      "desc": "High\u2011output charger with four USB\u2011C ports and a 5\u2011foot cable for rapid device charging.",
+      "now": 34,
+      "was": 45,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Thinkcar/Thinkcar-Thinkscan-Plus-S7-OBD2-Diagnostic-Scanner/550106.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1793024957-draftworks_img_q5q6patemmvefaendop.jpeg?h=226&w=250"
+      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796312315-draftworks_img_gjqo7kdnen9i3pkjpal.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": true,
+      "title": "Zupapa Rectangular Gymnastics Trampoline",
+      "desc": "Large rectangular trampoline designed for gymnastics training and high\u2011impact workouts.",
+      "now": 900,
+      "was": 1300,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Zupapa-Rectangular-Gymnastics-Trampoline-for-900-free-shipping/22477381.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796741063-draftworks_img_tegd3vj33jhofiiakok.jpeg?h=204&w=250"
     },
     {
       "cat": "Tech",
       "hot": true,
-      "title": "Lenovo IdeaPad Slim 3i 15.3\" Touchscreen Laptop",
-      "desc": "2K touchscreen laptop priced at $550, free shipping.",
-      "now": 550,
-      "was": 850,
+      "title": "Jaszdot 32\" Android Digital Signage Kiosk",
+      "desc": "Touchscreen 32\u2011inch Android display built for digital signage and interactive kiosk applications.",
+      "now": 549,
+      "was": 799,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Lenovo/Lenovo-Idea-Pad-Slim-3-i-15-3-2-K-Touchscreen-Laptop/537283.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1790129167-draftworks_img_7p4sro84n3hv8oonfcl.jpeg?h=220&w=250"
+      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-inch-Android-Digital-Signage-Touch-Screen-Display/542293.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795019720-draftworks_img_866b7gdm19u45hdeehc.jpeg?h=250&w=209"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": false,
+      "title": "Vortex Optics GlassPak Pro Binocular Harness",
+      "desc": "Adjustable harness for secure, comfortable carry of binoculars during hunting or wildlife watching.",
+      "now": 110,
+      "was": 160,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Vortex-Optics-Glass-Pak-Pro-Binocular-Harness-for-110-free-shipping/22485440.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796917726-vortex-glasspak-pro-binocular-harness-1845262-1.jpg?h=250&w=250"
     }
   ]
 }
