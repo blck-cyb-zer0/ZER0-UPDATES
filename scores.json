@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:59:04.504146+00:00",
+  "generated_at": "2026-12-12T03:57:44.028114+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -92,5 +92,56 @@
       "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Ipswich Town FC",
+      "away": "Newcastle United FC",
+      "prediction": "Newcastle's superior attacking depth makes them favorites, though Ipswich will fight hard on home turf."
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Leeds United FC",
+      "prediction": "Liverpool should control possession and tempo at Anfield, putting heavy pressure on a resilient Leeds defense."
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Brentford FC",
+      "prediction": "A tightly contested London derby is expected, with both sides possessing enough firepower to create numerous chances."
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Chelsea FC",
+      "prediction": "Manchester City's home dominance will test Chelsea's backline in what promises to be a high-tempo tactical battle."
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Nottingham Forest FC",
+      "prediction": "Sunderland's passionate home crowd could prove pivotal in a closely matched encounter against a well-organized Forest side."
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Everton FC",
+      "prediction": "Brighton's fluid attacking system should give them the upper hand against a stubborn and physical Everton defense."
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "AFC Bournemouth",
+      "prediction": "Arsenal are expected to dominate territory and create ample scoring chances against a dangerous Bournemouth counter-attack."
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Aston Villa FC",
+      "prediction": "Aston Villa's top-flight quality and attacking sharpness should see them overcome a spirited Coventry side away."
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Manchester United FC",
+      "prediction": "Crystal Palace often trouble Manchester United at Selhurst Park, making this a challenging test for the visitors."
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Tottenham Hotspur FC",
+      "prediction": "Tottenham's potent attacking firepower should prove decisive against Hull City despite the hostile away atmosphere."
+    }
+  ]
 }
