@@ -1,165 +1,245 @@
 {
-  "generated_at": "2026-12-11T09:01:39.749521+00:00",
+  "generated_at": "2026-12-12T05:34:17.767477+00:00",
   "coupons": [
     {
-      "store": "32 Degrees",
-      "code": "NEWS24",
-      "desc": "Get this water-resistant sherpa-lined parka for a low price, plus free shipping with code.",
-      "discount": "Free shipping",
+      "store": "Amazon",
+      "code": "W4II47FV",
+      "desc": "Checkme BP2A Blood Pressure Monitor",
+      "discount": "$30 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/32-Degrees-Mens-Commuter-Tech-Sherpa-Lined-Parka-for-40-free-shipping/22486664.html?iref=rss"
+      "link": "https://www.dealnews.com/Checkme-BP2-A-Blood-Pressure-Monitor-for-45-free-shipping/22489796.html?iref=rss"
     },
     {
-      "store": "32 Degrees",
-      "code": "NEWS24",
-      "desc": "Buy a 4-pack of thermal crew socks and get free shipping using the code.",
-      "discount": "Free shipping",
+      "store": "Amazon",
+      "code": "HBBTGI8P",
+      "desc": "6KU by FanttikRide M11 Drift Electric Wiggle Car",
+      "discount": "$110 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/32-Degrees-Unisex-Thermal-Comfort-Crew-Socks-4-Pack-for-9-free-shipping-w-23-75/22486652.html?iref=rss"
+      "link": "https://www.dealnews.com/6-KU-by-Fanttik-Ride-M11-Drift-Electric-Wiggle-Car-for-70-free-shipping/22489904.html?iref=rss"
     },
     {
-      "store": "32 Degrees",
-      "code": "NEWS24",
-      "desc": "Score a fleece-lined shirt jacket on sale and secure free shipping with code.",
-      "discount": "Free shipping",
+      "store": "XGIMI",
+      "code": "XGDEALN12",
+      "desc": "XGIMI Horizon 20 Pro Holiday Edition 4K Projector",
+      "discount": "$930 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/32-Degrees-Mens-Commuter-Tech-Fleece-Lined-Shirt-Jacket-for-25-free-shipping-w-23-75/22486619.html?iref=rss"
+      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss"
     },
     {
-      "store": "AliExpress",
-      "code": "USAFF42",
-      "desc": "Save big on a heavy-duty metal carport with reinforced frame using the checkout code.",
-      "discount": "$512 off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Aoxun-10-x15-Foot-Metal-Carport-w-Reinforced-Frame-for-338-free-shipping/22485564.html?iref=rss"
+      "store": "Amazon",
+      "code": "DKHHXG7Y",
+      "desc": "252-Piece Survival Kit with Mini First Aid Kit and MOLLE Pouch",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/252-Piece-Survival-Kit-w-Mini-First-Aid-Kit-MOLLE-Pouch-for-30-free-shipping-w-Prime/22489795.html?iref=rss"
     },
     {
-      "store": "Dell Refurbished Store",
-      "code": "HOLIDAYS30",
-      "desc": "Save 30% on one item during the holiday sale using the promo code at checkout.",
-      "discount": "30% off",
+      "store": "Amazon",
+      "code": "5XRGTOY9",
+      "desc": "Men's Winter Padded Puffer Vest",
+      "discount": "$8.65 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Mens-Winter-Padded-Puffer-Vest-for-19-90-free-shipping-w-Prime/22489905.html?iref=rss"
+    },
+    {
+      "store": "LoomBasics",
+      "code": "PM14",
+      "desc": "Waffle Texture Hoodie 2-pack",
+      "discount": "86% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Waffle-Texture-Hoodie-for-2-for-14-18-shipping/22489518.html?iref=rss"
+    },
+    {
+      "store": "Ashford",
+      "code": "MOV20",
+      "desc": "Movado Men's Bold Quartz Watch",
+      "discount": "$404 off",
       "expires": 14,
-      "link": "https://www.dealnews.com/Dell-Refurbished-Holiday-Sale-30-off-1-item/22486594.html?iref=rss"
+      "link": "https://www.dealnews.com/products/Movado-Mens-Bold-Quartz-Watch/571071.html?iref=rss"
     },
     {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "Upgrade your TV with this 4K streaming box at a significant discount using the code.",
-      "discount": "$140 off",
+      "store": "Ashford",
+      "code": "HOLIDAY15",
+      "desc": "Watches during Ashford Holiday Sale",
+      "discount": "extra 15% off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Ashford-Holiday-Sale-Up-to-73-off-Extra-15-off-free-shipping/22490141.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "GIFTS",
+      "desc": "Nike Men's Killshot 2 Leather Shoes",
+      "discount": "$25 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss"
+      "link": "https://www.dealnews.com/Nike-Mens-Killshot-2-Leather-Shoes-for-75-free-shipping/22490044.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "GIFTS",
+      "desc": "Jordan Men's Brooklyn Space Jam Fleece Pullover Hoodie",
+      "discount": "$20 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Jordan-Mens-Brooklyn-Space-Jam-Fleece-Pullover-Hoodie-for-60-free-shipping/22490043.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "GIFTS",
+      "desc": "Nike Men's Sportswear Club Fleece Joggers",
+      "discount": "48% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Sportswear-Club-Fleece-Joggers-for-34-free-shipping-w-50/22490025.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "GIFTS",
+      "desc": "Nike Men's Club Pullover Fleece Hoodie",
+      "discount": "$21 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Club-Pullover-Fleece-Hoodie-for-49-free-shipping-w-50/22490010.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "JGK15P2611",
+      "desc": "Jomgand K15 2500A Portable Car Battery Jump Starter",
+      "discount": "$25.97 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "2XCRV9KJ",
+      "desc": "5,000mAh Magnetic Power Bank for MagSafe Devices",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/5-000-m-Ah-Magnetic-Power-Bank-for-Mag-Safe-Devices-for-12-90-free-shipping-w-Prime/22489670.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "Y6O25D6A",
+      "desc": "140W 4-Port USB-C Fast Charger with 5ft Cable",
+      "discount": "$26 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss-c142"
+    },
+    {
+      "store": "Samsung",
+      "code": "PAYPAL75",
+      "desc": "Unlocked Samsung Galaxy Z Fold8 Ultra Foldable Smartphone via PayPal",
+      "discount": "$75 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Ultra-Foldable-Smartphone-Up-to-875-off-w-trade-in-free-shipping/22489586.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "NL38O0EY",
-      "desc": "Get kids' video walkie talkies for a discounted price by applying the coupon code.",
+      "desc": "Kids' Video Walkie Talkies",
       "discount": "$13 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Kids-Video-Walkie-Talkies-for-14-free-shipping-w-Prime/22465389.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
-      "code": "Y6O25D6A",
-      "desc": "Charge multiple devices at once with this fast charger using the checkout code.",
-      "discount": "$26 off",
+      "code": "D3WRQUYB",
+      "desc": "Ouotoo 3-in-1 Mag-Safe Wireless Charger Stand for Apple Devices",
+      "discount": "50% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "JGK15P2611",
-      "desc": "Jump start your car without another vehicle using this portable battery and promo code.",
-      "discount": "$26 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "USAFF30",
-      "desc": "Get this gimbal camera at a deep discount with the promo code at checkout.",
-      "discount": "$122 off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/DJI-Osmo-Pocket-3-1-CMOS-4-K-120-fps-Gimbal-Camera-for-261-free-shipping/22485879.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "Get the Android 4K streaming box at a lower price using the coupon code.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "8741WTL0",
-      "desc": "Track your basic fitness and sleep with this smartwatch using the promo code.",
-      "discount": "$45 off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-35-free-shipping/22458886.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "Save on the Android streaming box with the promo code applied at checkout.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/products/Ouotoo/Ouotoo-3-in-1-Mag-Safe-Wireless-Charger-Stand-for-Apple-Devices/570908.html?iref=rss-c142"
     },
     {
       "store": "Samsung",
       "code": "PAYPAL75",
-      "desc": "Save an extra amount on a foldable smartphone when paying via PayPal with code.",
+      "desc": "Samsung Galaxy phones on PayPal orders of $750 or more",
       "discount": "$75 off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Samsung-Galaxy-Phone-Holiday-Sale-Up-to-875-off-w-trade-in-free-shipping/22489547.html?iref=rss-c142"
+    },
+    {
+      "store": "AliExpress",
+      "code": "USAFF42",
+      "desc": "Insta360 X5 Standard Bundle 8K 360 Action Camera",
+      "discount": "$86 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Foldable-Smartphone-for-From-1-025-w-trade-in-free-shipping/22485672.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Insta360-X5-Standard-Bundle-8-K-360-Action-Camera-for-354-free-shipping/22489495.html?iref=rss-c142"
+    },
+    {
+      "store": "AliExpress",
+      "code": "USAFF30",
+      "desc": "Meta Oculus Quest 3S 128GB Mixed Reality Headset",
+      "discount": "$60 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Meta-Oculus-Quest-3-S-128-GB-Mixed-Reality-Headset-for-260-free-shipping/22489479.html?iref=rss-c142"
+    },
+    {
+      "store": "AliExpress",
+      "code": "USAFF42",
+      "desc": "Eco-Worthy EnergyRock 12V 314Ah Metal Case LiFePO4 Lithium Battery",
+      "discount": "$219 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Eco-Worthy-Energy-Rock-12-V-314-Ah-Metal-Case-Li-Fe-PO4-Lithium-Battery-for-280-free-shipping/22489459.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "APTDDFB1",
+      "desc": "WDFUT 11\" 128GB Android Tablet Bundle w/ Keyboard & Case",
+      "discount": "$50 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
+    },
+    {
+      "store": "XGIMI",
+      "code": "XGDEALN12",
+      "desc": "XGIMI Horizon 20 Pro Holiday Edition 4K Projector",
+      "discount": "$930 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss-c39"
     },
     {
       "store": "Dell Refurbished Store",
       "code": "HOLIDAYS30",
-      "desc": "Take 30% off one refurbished item during the holiday sale with the promo code.",
+      "desc": "Refurbished laptops, desktops, workstations, and monitors",
       "discount": "30% off",
       "expires": 14,
       "link": "https://www.dealnews.com/Dell-Refurbished-Holiday-Sale-30-off-1-item/22486594.html?iref=rss-c39"
     },
     {
-      "store": "XGIMI",
-      "code": "XGDEALN",
-      "desc": "Transform your room into a home theater and save with this checkout promo code.",
-      "discount": "$210 off",
-      "expires": 8,
-      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
+      "store": "DigitalKeysBox",
       "code": "HOLIDAYOFFICE",
-      "desc": "Get Microsoft Office Professional and templates for a low price using the code.",
+      "desc": "Microsoft Office Professional 2024 for Windows (2 PCs) plus Excel Templates",
       "discount": "$37 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
-      "store": "Amazon",
-      "code": "APTDDFB1",
-      "desc": "Get an 11-inch Android tablet bundling a keyboard and accessories using the coupon.",
-      "discount": "$50 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/11-Android-16-Tablet-with-Keyboard-for-120-free-shipping/22486125.html?iref=rss-c39"
-    },
-    {
-      "store": "JQ Chess Studio",
-      "code": "DEALNEWS50",
-      "desc": "Analyze your chess games with this software for Windows using the promo code.",
-      "discount": "$50 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
-    },
-    {
       "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Get a bundle of three powerful Microsoft products for a low price with code.",
-      "discount": "$25 off",
+      "code": "DNMACBF",
+      "desc": "Microsoft Office 2024 for Mac lifetime license plus Habit Tracker & Planner",
+      "discount": "74% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
+    },
+    {
+      "store": "DigitalKeysBox",
+      "code": "DNBUNDLE12",
+      "desc": "Microsoft Windows 11 Pro plus Office Professional Plus 2024 and Budget Planner",
+      "discount": "$11.99 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
+    },
+    {
+      "store": "XGIMI",
+      "code": "XGDEALN",
+      "desc": "XGIMI Elfin Flip 4K Holiday Edition RGB Triple Laser Projector",
+      "discount": "$210 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
+    },
+    {
+      "store": "DigitalKeysBox",
+      "code": "DNBUNDLE",
+      "desc": "Microsoft Office 2024 Pro Plus, Project 2024, and Visio 2024 Bundle",
+      "discount": "special price",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
     }
   ]
 }
