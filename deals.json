@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:13:31.309409+00:00",
+  "generated_at": "2026-12-13T20:34:28.242265+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -15,8 +15,8 @@
     {
       "cat": "Outdoors",
       "hot": false,
-      "title": "Heated 5\u2011Zone Down Jacket",
-      "desc": "Men's battery\u2011powered down jacket with five heated zones, perfect for cold outdoor activities.",
+      "title": "Heated Down Jacket",
+      "desc": "12\u2011V, 5\u2011zone heated down jacket keeps you warm in cold weather.",
       "now": 77,
       "was": 120,
       "expires": 5,
@@ -26,43 +26,21 @@
     {
       "cat": "Home",
       "hot": false,
-      "title": "Modular 3\u2011Zone Food Warming Mat",
-      "desc": "36\"\u00d716\" countertop mat with three temperature zones to keep meals hot while serving.",
-      "now": 53,
-      "was": 80,
+      "title": "The Big One Bath Rug 2\u2011Pack",
+      "desc": "Soft printed or solid bath rugs, two\u2011pack, perfect for bathrooms.",
+      "now": 15,
+      "was": 30,
       "expires": 5,
-      "link": "https://www.dealnews.com/36-x16-Modular-3-Zone-Food-Warming-Mat-for-53-free-shipping/22486105.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796922149-draftworks_img_0aokj7sv4one8jgdaip.jpeg?h=250&w=250"
+      "link": "https://www.dealnews.com/The-Big-One-Printed-or-Solid-Bath-Rug-2-Pack-for-15-free-shipping-w-49/22497735.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797193037-product-trimmed.png?h=159&w=250"
     },
     {
       "cat": "Tech",
       "hot": false,
-      "title": "Oukitel WP68 Air Rugged 5G Phone",
-      "desc": "Durable 5G smartphone with military\u2011grade protection and a large battery for on\u2011the\u2011go use.",
-      "now": 350,
-      "was": 500,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Oukitel/Oukitel-WP68-Air-5-G-Rugged-Smartphone/559822.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1794946069-draftworks_img_otrnped0n7kk8nbpppm.jpeg?h=250&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": true,
-      "title": "Zero\u2011Gravity Shiatsu Massage Chair",
-      "desc": "Full\u2011body recliner offering zero\u2011gravity positioning and deep\u2011tissue shiatsu massage.",
-      "now": 523,
-      "was": 800,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Full-Body-Zero-Gravity-Shiatsu-Recliner-Electric-Massage-Chair-for-523-free-shipping/22486144.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796924473-real-relax-full-body-zero-gravity-shiatsu-recliner-electric-massage-chair-black_c36bacb1-8949-4a8c-a604-31b3d3cef3ff-f37b5ff5fa2c1fb5a3679e27d398d41e.avif?h=250&w=250"
-    },
-    {
-      "cat": "Other",
-      "hot": false,
       "title": "HNH 1:16 RC Monster Truck",
-      "desc": "Scale 1:16 remote\u2011control monster truck with powerful motor and rugged off\u2011road tires.",
+      "desc": "Remote\u2011control monster truck with sturdy chassis and realistic sounds.",
       "now": 23,
-      "was": 50,
+      "was": 35,
       "expires": 5,
       "link": "https://www.dealnews.com/HNH-1-16-RC-Remote-Control-Monster-Truck-for-From-23-free-shipping-w-35/22464627.html?iref=rss",
       "image": "https://d.dlnws.com/64599/1796383412-product-trimmed.png?h=250&w=250"
@@ -70,46 +48,68 @@
     {
       "cat": "Tech",
       "hot": false,
-      "title": "140W 4\u2011Port USB\u2011C Fast Charger",
-      "desc": "High\u2011output charger with four USB\u2011C ports and a 5\u2011foot cable for rapid device charging.",
-      "now": 34,
-      "was": 45,
+      "title": "WDFUT 11\" Android Tablet Bundle",
+      "desc": "11\u2011inch 128\u202fGB Android tablet with keyboard and protective case.",
+      "now": 120,
+      "was": 180,
       "expires": 5,
-      "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796312315-draftworks_img_gjqo7kdnen9i3pkjpal.jpeg?h=250&w=250"
+      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796922412-draftworks_img_ak0fmu563u1ffphieeg.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": true,
+      "title": "DeWalt 100\u2011Piece Impact Driver Bit Set",
+      "desc": "Elite series 100\u2011piece set for 1/4\" impact drivers, high\u2011quality steel.",
+      "now": 35,
+      "was": 80,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/De-Walt/De-Walt-Elite-Series-100-Piece-1-4-Impact-Driver-Bit-Set/571731.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797189952-71741004.avif?h=250&w=250"
     },
     {
       "cat": "Outdoors",
       "hot": true,
-      "title": "Zupapa Rectangular Gymnastics Trampoline",
-      "desc": "Large rectangular trampoline designed for gymnastics training and high\u2011impact workouts.",
+      "title": "Bramvilt Heated Vest",
+      "desc": "Battery\u2011powered heated vest with 20,000\u202fmAh pack for all\u2011day warmth.",
+      "now": 65,
+      "was": 110,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Bramvilt-Heated-Vest-with-20-000-m-Ah-Battery-Pack-for-65-free-shipping/22481501.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1796822217-draftworks_img_bb0uok892qd7aiihmnn.jpeg?h=250&w=200"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": true,
+      "title": "Zupapa Gymnastics Trampoline",
+      "desc": "Large rectangular trampoline built for gymnastics training and home use.",
       "now": 900,
-      "was": 1300,
+      "was": 1500,
       "expires": 5,
       "link": "https://www.dealnews.com/Zupapa-Rectangular-Gymnastics-Trampoline-for-900-free-shipping/22477381.html?iref=rss",
       "image": "https://d.dlnws.com/64599/1796741063-draftworks_img_tegd3vj33jhofiiakok.jpeg?h=204&w=250"
     },
     {
-      "cat": "Tech",
-      "hot": true,
-      "title": "Jaszdot 32\" Android Digital Signage Kiosk",
-      "desc": "Touchscreen 32\u2011inch Android display built for digital signage and interactive kiosk applications.",
-      "now": 549,
-      "was": 799,
+      "cat": "Home",
+      "hot": false,
+      "title": "Spyder Saw Blade 3\u2011Piece Set",
+      "desc": "Bi\u2011metal 12\" reciprocating saw blades, three pieces for versatile cutting.",
+      "now": 5,
+      "was": 20,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-inch-Android-Digital-Signage-Touch-Screen-Display/542293.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1795019720-draftworks_img_866b7gdm19u45hdeehc.jpeg?h=250&w=209"
+      "link": "https://www.dealnews.com/products/Spyder/Spyder-Black-Series-Bi-Metal-12-Reciprocating-Saw-Blade-3-Piece-Set/571732.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797190210-68013703.webp?h=250&w=250"
     },
     {
-      "cat": "Outdoors",
+      "cat": "Home",
       "hot": false,
-      "title": "Vortex Optics GlassPak Pro Binocular Harness",
-      "desc": "Adjustable harness for secure, comfortable carry of binoculars during hunting or wildlife watching.",
-      "now": 110,
-      "was": 160,
+      "title": "Holiday Living Christmas D\u00e9cor Set",
+      "desc": "Pre\u2011lit wreath, garland and potted tree, four\u2011piece holiday d\u00e9cor set.",
+      "now": 59,
+      "was": 120,
       "expires": 5,
-      "link": "https://www.dealnews.com/Vortex-Optics-Glass-Pak-Pro-Binocular-Harness-for-110-free-shipping/22485440.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796917726-vortex-glasspak-pro-binocular-harness-1845262-1.jpg?h=250&w=250"
+      "link": "https://www.dealnews.com/Holiday-Living-Pre-Lit-Artificial-Christmas-Wreath-Garland-Potted-Tree-4-Piece-Set-for-59-free-shipping/22497701.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797189052-product-trimmed.png?h=250&w=187"
     }
   ]
 }
