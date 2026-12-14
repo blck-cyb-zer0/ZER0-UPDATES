@@ -1,51 +1,6 @@
 {
-  "generated_at": "2026-12-13T23:56:52.565327+00:00",
+  "generated_at": "2026-12-14T12:05:07.435281+00:00",
   "matches": [
-    {
-      "competition": "PL",
-      "home": "Sunderland AFC",
-      "away": "Nottingham Forest FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-13T14:00:00Z",
-      "home_score": 2,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Everton FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-13T14:00:00Z",
-      "home_score": 2,
-      "away_score": 1
-    },
-    {
-      "competition": "PL",
-      "home": "Arsenal FC",
-      "away": "AFC Bournemouth",
-      "status": "FINISHED",
-      "utc_date": "2026-12-13T14:00:00Z",
-      "home_score": 4,
-      "away_score": 1
-    },
-    {
-      "competition": "PL",
-      "home": "Coventry City FC",
-      "away": "Aston Villa FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-13T16:30:00Z",
-      "home_score": 0,
-      "away_score": 6
-    },
-    {
-      "competition": "PL",
-      "home": "Crystal Palace FC",
-      "away": "Manchester United FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-13T19:00:00Z",
-      "home_score": 2,
-      "away_score": 1
-    },
     {
       "competition": "PL",
       "home": "Hull City AFC",
@@ -56,11 +11,5 @@
       "away_score": null
     }
   ],
-  "predictions": [
-    {
-      "home": "Hull City AFC",
-      "away": "Tottenham Hotspur FC",
-      "prediction": "Tottenham Hotspur are expected to control possession and secure a victory against Hull City given their superior squad depth and top-flight quality."
-    }
-  ]
+  "predictions": []
 }
