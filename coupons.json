@@ -1,82 +1,106 @@
 {
-  "generated_at": "2026-12-13T12:38:28.103781+00:00",
+  "generated_at": "2026-12-14T07:33:32.155543+00:00",
   "coupons": [
     {
-      "store": "Walmart",
-      "code": "62BTQ7P5",
-      "desc": "Save on a full body zero gravity shiatsu recliner electric massage chair.",
-      "discount": "$676.55 off",
+      "store": "adidas",
+      "code": "DN15",
+      "desc": "adidas Men's Messi House of Tiro Tee",
+      "discount": "$12 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Full-Body-Zero-Gravity-Shiatsu-Recliner-Electric-Massage-Chair-for-523-free-shipping/22486144.html?iref=rss"
+      "link": "https://www.dealnews.com/adidas-Mens-Messi-House-of-Tiro-Tee-for-20-free-shipping/22497938.html?iref=rss"
     },
     {
-      "store": "Woot",
-      "code": "TENDEAL",
-      "desc": "Get an extra 10% off Milwaukee cordless tools, batteries, and accessories.",
-      "discount": "10% off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/Milwaukee-Tool-Deals-at-Woot-Up-to-81-off-extra-10-off-free-shipping-w-Prime/22497234.html?iref=rss"
+      "store": "RVshare",
+      "code": "DNDEC100",
+      "desc": "RV bookings of $650 or more",
+      "discount": "$100 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-650-free-shipping/22472487.html?iref=rss"
     },
     {
-      "store": "Woot",
-      "code": "FLASH10",
-      "desc": "Save extra on DeWalt and Olight flashlight models at Woot.",
-      "discount": "10% to 15% off",
-      "expires": 9,
-      "link": "https://www.dealnews.com/Olight-De-Walt-Flashlight-Deals-at-Woot-Up-to-57-off-extra-10-to-15-off-free-shipping-w-Prime/22497214.html?iref=rss"
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's or Women's Air Trainer Huarache Shoes",
+      "discount": "best-ever price",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-or-Womens-Air-Trainer-Huarache-Shoes-for-67-free-shipping/22497802.html?iref=rss"
+    },
+    {
+      "store": "SeekBox",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
+      "discount": "$140 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss"
+    },
+    {
+      "store": "Sephora",
+      "code": "GIFTNOW",
+      "desc": "Free same-day delivery on value gift sets for Beauty Insiders",
+      "discount": "free same-day delivery",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Value-Gift-Sets-at-Sephora-for-Deals-from-11-free-shipping/22497762.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "8741WTL0",
+      "desc": "Smart Bracelet Fitness Tracker",
+      "discount": "$45 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-35-free-shipping/22458886.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "Y6O25D6A",
-      "desc": "Get a 140W 4-port USB-C fast charger with 5ft cable.",
+      "desc": "140W 4-Port USB-C Fast Charger with 5ft Cable",
       "discount": "$26 off",
       "expires": 5,
       "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
-      "code": "8741WTL0",
-      "desc": "Get a smart bracelet fitness tracker for a discounted price.",
-      "discount": "$45 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-35-free-shipping/22458886.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "USAFF42",
-      "desc": "Save on an EcoFlow Delta 3 Classic portable power station.",
-      "discount": "$21 off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Eco-Flow-Delta-3-Classic-1-024-Wh-Li-Fe-PO4-Portable-Power-Station-for-330-free-shipping/22493077.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
       "code": "JGK15P2611",
-      "desc": "Get the Jomgand K15 2500A portable car battery jump starter.",
+      "desc": "Jomgand K15 2500A Portable Car Battery Jump Starter",
       "discount": "$25.97 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
     },
     {
+      "store": "SeekBox",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
+      "discount": "$140 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
+    },
+    {
+      "store": "SeekBox",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
+      "discount": "$140 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
+    },
+    {
       "store": "eBay",
       "code": "NICEFIND10",
-      "desc": "Take 10% off eligible new and open-box electronics via Quickship Electronics.",
+      "desc": "Eligible new and open-box electronics from Quickship Electronics",
       "discount": "10% off",
-      "expires": 14,
+      "expires": 5,
       "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142"
     },
     {
-      "store": "vSeeBox",
-      "code": "VSEEBOX18",
-      "desc": "Get the vSeeBox V6 Plus 8K HDR Android 14 TV streaming box.",
-      "discount": "$70 off",
+      "store": "SeekBox",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/vSee-Box-V6-Plus-8-K-HDR-Android-14-TV-Box-for-319-free-shipping/22351010.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "APTDDFB1",
-      "desc": "Save on an 11-inch Android tablet bundle with keyboard and case.",
+      "desc": "WDFUT 11\" 128GB Android Tablet Bundle with Keyboard and Case",
       "discount": "$50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
@@ -84,56 +108,48 @@
     {
       "store": "XGIMI",
       "code": "XGDEALN12",
-      "desc": "Save on the XGIMI Horizon 20 Pro Holiday Edition 4K Projector.",
+      "desc": "XGIMI Horizon 20 Pro Holiday Edition 4K Projector",
       "discount": "$930 off",
-      "expires": 6,
-      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Get Microsoft Office Standard 2024 for 3 Windows PCs at a discount.",
-      "discount": "90% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
-      "store": "Dell Refurbished Store",
-      "code": "HOLIDAYS30",
-      "desc": "Take 30% off one item during the Dell Refurbished Holiday Sale.",
-      "discount": "30% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/Dell-Refurbished-Holiday-Sale-30-off-1-item/22486594.html?iref=rss-c39"
-    },
-    {
-      "store": "XGIMI",
-      "code": "XGDEALN",
-      "desc": "Get the XGIMI Elfin Flip 4K Holiday Edition RGB Triple Laser Projector.",
-      "discount": "$210 off",
-      "expires": 6,
-      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss-c39"
     },
     {
       "store": "DigitalKeysBox",
       "code": "HOLIDAYOFFICE",
-      "desc": "Get Microsoft Office Professional 2024 for Windows with Excel templates.",
+      "desc": "Microsoft Office Professional 2024 for Windows plus 10 Essential Excel Templates",
       "discount": "$37 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
+      "store": "StackSocial",
+      "code": "DNMACBF",
+      "desc": "Microsoft Office 2024 for Mac Lifetime License plus Habit Tracker & Life Planner",
+      "discount": "$37 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
+    },
+    {
+      "store": "XGIMI",
+      "code": "XGDEALN",
+      "desc": "XGIMI Elfin Flip 4K Holiday Edition RGB Triple Laser Projector",
+      "discount": "$210 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
+    },
+    {
       "store": "Digitalkeysbox",
       "code": "DNBUNDLE",
-      "desc": "Save on a bundle featuring Microsoft Office, Project, and Visio 2024.",
-      "discount": "Special Price",
+      "desc": "Microsoft Office 2024 Professional Plus, Project 2024, and Visio 2024 Lifetime Bundle",
+      "discount": "discounted price",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "DNBUNDLE12",
-      "desc": "Save on Windows 11 Pro, Office 2024 Professional Plus, and a budget planner.",
-      "discount": "$12 off",
+      "desc": "Microsoft Windows 11 Pro, Office Pro Plus 2024, and Budget Planner",
+      "discount": "$11.99 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     }
