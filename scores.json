@@ -1,15 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:05:07.435281+00:00",
-  "matches": [
-    {
-      "competition": "PL",
-      "home": "Hull City AFC",
-      "away": "Tottenham Hotspur FC",
-      "status": "TIMED",
-      "utc_date": "2026-12-14T20:00:00Z",
-      "home_score": null,
-      "away_score": null
-    }
-  ],
+  "generated_at": "2026-12-15T10:11:57.729832+00:00",
+  "matches": [],
   "predictions": []
 }
