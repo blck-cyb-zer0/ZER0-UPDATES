@@ -1,257 +1,138 @@
 {
-  "generated_at": "2026-12-16T16:55:32.553625+00:00",
+  "generated_at": "2026-12-16T23:53:46.050546+00:00",
   "articles": [
     {
-      "cat": "World",
-      "title": "North Korean Hackers Steal Record Cryptocurrency",
-      "summary": "North Korean hackers stole a record-breaking $7.4 billion in cryptocurrency over the course of the year. Security experts and officials note that such massive financial heists are frequently used by the regime to fund its ongoing nuclear weapons program.",
-      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/north-korea-nuclear-crypto-theft.jpg?resize=1200,800"
+      "cat": "Business",
+      "title": "Ribbit Capital Secures $1.5 Billion Across Three New Funds",
+      "summary": "Fintech venture capital firm Ribbit Capital has established three new investment vehicles. Each of these funds carries a fundraising target of $500 million, allowing the firm to expand its financial technology investments.",
+      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108"
+    },
+    {
+      "cat": "Tech",
+      "title": "Tesla Applies for California Robotaxi Testing Permit",
+      "summary": "Tesla has taken a formal step toward launching a commercial robotaxi service in California by applying for a driverless testing permit. This marks the second phase of a lengthy regulatory approval process within the state.",
+      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801"
+    },
+    {
+      "cat": "Tech",
+      "title": "Google Unveils Titanium, Its First Dedicated Cyber Security Model",
+      "summary": "Google has launched Titanium, its inaugural frontier cyber model designed with specialized security capabilities. The company reports that the model has already assisted researchers in discovering zero-day vulnerabilities within critical infrastructure systems.",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+    },
+    {
+      "cat": "Tech",
+      "title": "State Attorneys General Opt to Regulate AI Using Existing Laws",
+      "summary": "Four state attorneys general are utilizing longstanding laws regarding public nuisance and negligence to address potentially dangerous frontier AI development. Rather than waiting for lawmakers to enact new legislation, these officials are applying current legal frameworks to oversee the technology.",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+    },
+    {
+      "cat": "Tech",
+      "title": "UC Berkeley Professor Launches AI-Friendly Academic Publishing Platform",
+      "summary": "Astronomy professor Josh Bloom has developed a new platform designed to help academics publish papers faster. The system aims to protect scholarly work from unauthorized AI scraping while streamlining the distribution process for researchers.",
+      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Valency-founder-Joshua-Bloom.jpg?resize=1200,916"
+    },
+    {
+      "cat": "Tech",
+      "title": "Muse Integrates with Meta AI Glasses in the United States",
+      "summary": "Meta is rolling out an update that brings Muse connected apps and services to its AI smart glasses in the US. The integration allows users to maintain conversations across multiple devices, access custom wake words, and use connected tools.",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
     },
     {
       "cat": "Business",
-      "title": "Ramp Valuation Doubles With Massive Funding",
-      "summary": "Financial operations platform Ramp is raising $3 billion at a staggering $78 billion valuation. This marks the company's third major funding round of the year, providing capital to rapidly expand its suite of artificial intelligence tools and services.",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
+      "title": "Cybersecurity Startup Cyera Valued at $20 Billion After Raising $1B",
+      "summary": "Cyera, a cybersecurity company that provides a software platform for monitoring and approving AI agent behavior, has successfully raised $1 billion in funding. This substantial investment brings the firm's overall valuation to $20 billion.",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "Amazon Releases AI-Powered Smart Display",
-      "summary": "Amazon is now shipping the Echo Show 16, a $499.99 smart display that integrates shared calendars and tasks with conversational AI. The device also offers smart home controls and video streaming capabilities to function as a modern family organizer.",
-      "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080"
+      "title": "Cognition Acquires Zellic to Expand Cybersecurity Capabilities",
+      "summary": "Cognition, the creator of the AI coding assistant Devin, has purchased Zellic. This transaction marks the company's second cybersecurity-focused acquisition in the span of two months as it continues to build out its offerings.",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
     },
     {
       "cat": "Tech",
-      "title": "Meta Adds Strict Teen Safety Features",
-      "summary": "Following a massive legal settlement, Meta is introducing new safety features for teenage users, including 15-minute break reminders. Next year, the company will also enforce a strict two-hour daily usage limit across both Instagram and Facebook accounts.",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024"
-    },
-    {
-      "cat": "Business",
-      "title": "Orange Collective Launches AI Venture Fund",
-      "summary": "Venture capital firm Orange Collective has successfully raised a new $56 million fund. The company plans to utilize proactive diligence and continuous AI-powered research strategies to target and invest in early-stage startups.",
-      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "Adobe Adds Toggle to Disable Generative AI",
-      "summary": "Adobe is introducing a new setting in Photoshop and Lightroom that allows users to completely turn off generative AI features. This update directly addresses growing complaints from photographers concerned about image authenticity and editing tool transparency.",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
-    },
-    {
-      "cat": "Business",
-      "title": "Vanta Lays Off Staff Amid Growth Slowdown",
-      "summary": "Security compliance company Vanta has laid off 16 percent of its workforce. The CEO acknowledged that the company became sluggish as it grew, failing to achieve expected revenue growth despite doubling its overall headcount.",
-      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/06/christina-cacioppo-disrupt-2181147432.jpg?resize=1200,844"
-    },
-    {
-      "cat": "Tech",
-      "title": "Meta Launches Muse App in India",
-      "summary": "Meta is bringing its Muse application to the Indian market after previously removing the Instinct app from WhatsApp. At launch, the new Muse application will be exclusively available for iOS users in the region.",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
-      "cat": "Business",
-      "title": "Ex-Sequoia Investors Raise Massive Indian Fund",
-      "summary": "Three former Sequoia investors have launched a new $335 million venture firm. The fund aims to back Indian founders with initial investments ranging from $5 million to $30 million as they scale their businesses.",
-      "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mettle-capital-founders.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "Smart Cattle Startup Reaches Multi-Billion Valuation",
-      "summary": "Agricultural technology startup Halter has reached a remarkable $5.3 billion valuation driven by the popularity of its smart cow collars. Despite a broader investor retreat from agtech, financial backers continue to heavily support the cattle management platform.",
-      "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/Craig-Piggott_Halter-CEO.jpg?w=1200"
-    },
-    {
-      "cat": "Tech",
-      "title": "Allstate Confirms Outage Caused by AI Cyberattacks",
-      "summary": "Insurance giant Allstate has admitted that a recent massive technology outage was triggered by sophisticated AI-driven cyberattacks. The company is still investigating the full scope of the incident but does not anticipate any material financial impact.",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
-    },
-    {
-      "cat": "Business",
-      "title": "OpenAI Safety Auditor Raises $200 Million",
-      "summary": "Goodfire, an artificial intelligence safety auditing firm launched in 2024, has raised $200 million at a $2.1 billion valuation. The company was recently hired by OpenAI to help researchers better understand and control advanced AI models.",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
-    },
-    {
-      "cat": "Tech",
-      "title": "OpenAI Argues AI Agents Must Become Simpler",
-      "summary": "Following years of rapid hype and shifting industry development themes, OpenAI executives believe that artificial intelligence agents need to become simpler. The focus is shifting toward practical tools capable of reliably handling everyday real-world tasks.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "8BitDo Reveals Retro Gaming Aluminum Keyboard",
-      "summary": "Peripheral manufacturer 8BitDo has announced the Retro 68HE Gaming Keyboard, featuring a design inspired by classic hardware. The device boasts a CNC-machined aluminum alloy case and dye-sublimated keycaps with a shiny metallic finish reminiscent of vintage gaming consoles.",
-      "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Adobe Gives Users Control Over AI Tools",
-      "summary": "In response to creator feedback, Adobe is updating its Creative Cloud applications to let users completely block generative AI. A new setting will disable features like Generative Fill, giving digital artists more control over their software environment.",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Zelda Ocarina of Time Remake Receives Discount",
-      "summary": "Nintendo's acclaimed remake of The Legend of Zelda: Ocarina of Time is currently on sale. Amazon has slashed the price by ten percent, matching previous wholesale and membership-only pricing deals ahead of the holiday shopping season.",
-      "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Business",
-      "title": "Police Recover Stolen Nvidia Chips Worth Millions",
-      "summary": "Law enforcement officials in California have successfully located a second stolen truckload of Nvidia chips. Combined with an earlier recovery, police have now retrieved cargo valued at over $200 million at retail following a major highway heist.",
-      "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Motorola Razr Flex Specifications Leak Online",
-      "summary": "A European retailer has accidentally published the specifications for the upcoming Motorola Razr Flex. The foldable smartphone features a compact design with a 6.92-inch AMOLED display and is scheduled to make its official debut next month.",
-      "link": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Autonomous Delivery Robots Expand in New Jersey",
-      "summary": "Autonomous vehicle startup Avride has deployed its delivery robot fleet across the entirety of Jersey City, New Jersey. This expansion marks the first citywide deployment of commercial delivery robots of its kind within the United States.",
-      "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/robot-jersey-03-medium.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Panic Reduces Price of Playdate Handheld",
-      "summary": "In an unusual move against prevailing inflation and price hikes, Panic has permanently lowered the price of its crank-equipped handheld console. The quirky yellow Playdate device is now available to purchase for $199 instead of $229.",
-      "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/vpavic_220415_5149_0080.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Meta Implements Strict Teen Scrolling Limits",
-      "summary": "Meta is rolling out strict new platform limits for teenage users on Instagram and Facebook following a legal settlement with state attorneys general. Teens will face daily time caps alongside usage restrictions during late night hours and school days.",
-      "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Google to Let Schools Disable AI in Search Following FTC Settlement",
+      "summary": "Following a $1 billion settlement with the Federal Trade Commission, Google will allow school administrators to disable AI features in Search. Previously, the company maintained that AI and Search were too deeply integrated to separate for educational environments.",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
     },
     {
       "cat": "World",
-      "title": "States File Lawsuit to Halt Advanced AI",
-      "summary": "A coalition of US states has filed a lawsuit against major artificial intelligence firms, including OpenAI, Google, and Meta. The legal action attempts to halt the development of increasingly powerful AI models that officials argue threaten public safety.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Russian Recruiters Allegedly Used Silicon Valley AI to Lure Fighters",
+      "summary": "US technology firms have discovered that Russian military recruiters utilized domestic artificial intelligence and social media tools to attract foreign nationals into fighting in the ongoing conflict in Ukraine.",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg"
     },
     {
-      "cat": "World",
-      "title": "US and China Agree to Cooperate on Chips",
-      "summary": "Chinese officials report that leadership has agreed with the US president to cooperate regarding semiconductor technologies. The US leader reportedly offered to increase semiconductor exports despite ongoing national scrutiny surrounding recent tech scandals.",
+      "cat": "Business",
+      "title": "China Reports Trade Agreement With US on Semiconductor Cooperation",
+      "summary": "According to Chinese officials, President Donald Trump and Xi Jinping reached an agreement to cooperate on semiconductor exports. The development follows broader discussions and scrutiny surrounding the global tech and chip industry.",
       "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Deep Space Startup Focuses on Exploration",
-      "summary": "While many modern aerospace companies are rapidly pivoting their business models toward military space applications, a unique deep space startup continues to prioritize traditional space exploration and scientific discovery.",
-      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Man Faces Sanctions Over AI Legal Help",
-      "summary": "A Kansas resident who successfully utilized artificial intelligence tools to assist in a dispute against Airbnb now faces potential legal sanctions. His reliance on AI-generated documentation has complicated his standing in the ongoing court case.",
+      "title": "Kansas Man Faces Potential Sanctions After Using ChatGPT in Airbnb Dispute",
+      "summary": "A Kansas resident who utilized ChatGPT to assist in a legal dispute against Airbnb now faces potential court sanctions. The controversy highlights the growing legal risks and complications associated with using artificial intelligence in formal disputes.",
       "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "FDA Approves Controversial Cancer Blood Test",
-      "summary": "The FDA has approved a new $800 blood test designed to screen for multiple cancers. However, medical experts remain wary, warning that the unproven screening method could generate dangerous false negatives as well as alarming false positives.",
+      "title": "FDA Approves Controversial Multi-Cancer Blood Test Amid Expert Concern",
+      "summary": "The FDA has approved an $800 blood test designed to screen for multiple types of cancer. Medical experts have voiced significant concerns regarding the accuracy of the test, highlighting the risks of both false positives and false negatives.",
       "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg"
     },
     {
       "cat": "World",
-      "title": "Texas Lawmakers Request Help for Screwworms",
-      "summary": "Texas lawmakers are pleading with federal leadership for an expedited emergency response to a severe surge in parasitic screwworm flies. Reported cases of the destructive agricultural pests have tripled since the beginning of November.",
+      "title": "Texas Lawmakers Request Emergency Response for Screwworm Outbreak",
+      "summary": "Lawmakers in Texas are urging the federal government to implement an emergency response strategy akin to Operation Warp Speed to combat a sharp surge in parasitic screwworm flies, noting that cases have tripled since early November.",
       "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae-500x372.png"
     },
     {
       "cat": "Tech",
-      "title": "Wikipedia Faces Rising Hardware and AI Costs",
-      "summary": "The Wikimedia Foundation is struggling with surging operational expenses driven by massive hardware demand. Operating thousands of independent servers has become significantly more expensive as automated data scraping operations strain their infrastructure.",
+      "title": "Wikipedia Faces Rising Infrastructure Costs Due to AI Data Scraping",
+      "summary": "The Wikimedia Foundation is experiencing sharply increased operational costs driven by massive hardware demands and heavy data scraping by AI systems. The organization must now pay significantly more to maintain its network of 2,500 servers.",
       "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
     },
     {
       "cat": "Tech",
-      "title": "Google Announces Lyria 4 Music AI Model",
-      "summary": "Google's DeepMind team has officially announced Lyria 4, an advanced music generation AI model. Developers believe the software will provide creators with deeper control over their digital audio projects and enhance artistic expression.",
+      "title": "Google DeepMind Announces Lyria 4 Music AI With Enhanced Controls",
+      "summary": "Google's DeepMind team has revealed Lyria 4, a new music generation artificial intelligence model. The company states the tool is designed to give creators greater expressive control over AI-generated audio compositions.",
       "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
     },
     {
       "cat": "World",
-      "title": "States Challenge Federal Sports Gambling Rules",
-      "summary": "Attorneys general from 24 states have filed a legal challenge against the federal administration's regulatory approach to sports betting. State officials argue that federal prediction market regulators are overstepping their legal authority to seize control of gambling laws.",
+      "title": "Twenty-Four State Attorneys General Challenge Sports Betting Regulations",
+      "summary": "Attorneys general from 24 states have filed a legal challenge against the federal administration's policies on prediction markets. The coalition argues that federal regulators are overstepping their authority by attempting to govern sports gambling.",
       "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Neanderthals Used Ocher for Reindeer Hides",
-      "summary": "Archaeological findings indicate that Neanderthal hunters during the last Ice Age utilized ocher to process and work reindeer hides. Beyond securing a vital food source, these ancient humans relied on animal skins for warmth in harsh environments.",
+      "title": "Neanderthals Utilized Ocher to Process Reindeer Hides During Ice Age",
+      "summary": "Archaeological findings indicate that Neanderthal hunters during the last Ice Age used ocher as a material to help work and treat reindeer hides. The research highlights sophisticated material use for obtaining warm clothing.",
       "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg"
     },
     {
-      "cat": "Science",
-      "title": "Arctic Records Extreme Greening and Acidification",
-      "summary": "Environmental reports show that the Arctic experienced unprecedented ecological greening alongside severe ocean acidification. Scientists note that the region's Pacific Basin has officially become the first ocean basin to suffer from extensive corrosive water conditions.",
-      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg"
-    },
-    {
       "cat": "Tech",
-      "title": "Experts Highlight Broken Satellite Launch Market",
-      "summary": "Industry analysts point out significant structural flaws within the global satellite launch market. Despite an ongoing glut of deployed satellites, alternative aerospace providers have struggled to match launch capacity or effectively step in for SpaceX.",
-      "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "New Magician's Nephew Trailer Features Aslan",
-      "summary": "A newly released promotional trailer for the fantasy adaptation highlights a majestic Aslan. The story explores events from a magical era long before the wardrobe, focusing on a mythical lion who sang an entire universe into existence.",
-      "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Apple TV Update Focuses on Video Podcasts",
-      "summary": "Apple has rolled out the tvOS update to all compatible Apple TV 4K media boxes. The software release introduces deeper platform integration for video podcasts, expanding Apple's ongoing media entertainment push into living room devices.",
-      "link": "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/",
-      "image": "https://www.engadget.com/img/gallery/the-best-change-tvos-27-3-brought-to-your-apple-tv-4k/l-intro-1797418639.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "How to Disable Windows 11 Smart App Control",
-      "summary": "Windows 11 features a built-in security tool called Smart App Control that can occasionally block safe applications from running. Users can disable this security setting through the Windows Security menu, though they should consider potential risks first.",
-      "link": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
-      "image": "https://www.engadget.com/img/gallery/how-to-turn-off-windows-11-smart-app-control/l-intro-1796919822.jpg"
+      "title": "New Lawsuit Claims Frontier AI Models Constitute 'Ultrahazardous Activity'",
+      "summary": "Major artificial intelligence developers, including OpenAI, Anthropic, Meta, and Google, have been named as defendants in a new lawsuit. The legal action argues that the deployment of frontier AI models amounts to an inherently dangerous activity requiring strict regulation.",
+      "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+      "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg"
     }
   ]
 }

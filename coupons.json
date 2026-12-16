@@ -1,157 +1,229 @@
 {
-  "generated_at": "2026-12-14T07:33:32.155543+00:00",
+  "generated_at": "2026-12-16T23:54:38.420000+00:00",
   "coupons": [
     {
+      "store": "Blinds.com",
+      "code": "SPECIALSAVE",
+      "desc": "Veneta Designer Faux Wood Blinds are 45% off using promo code SPECIALSAVE.",
+      "discount": "45% off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/Veneta-Designer-2-Faux-Wood-Blinds-for-27-free-shipping/22509231.html?iref=rss"
+    },
+    {
       "store": "adidas",
-      "code": "DN15",
-      "desc": "adidas Men's Messi House of Tiro Tee",
-      "discount": "$12 off",
+      "code": "HOLIDAY",
+      "desc": "Get an extra 30% off holiday gifting deals at adidas using promo code.",
+      "discount": "Extra 30% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/adidas-Mens-Messi-House-of-Tiro-Tee-for-20-free-shipping/22497938.html?iref=rss"
+      "link": "https://www.dealnews.com/adidas-Holiday-Gifting-Deals-Up-to-70-off-extra-30-off-Free-shipping/22508510.html?iref=rss"
     },
     {
-      "store": "RVshare",
-      "code": "DNDEC100",
-      "desc": "RV bookings of $650 or more",
-      "discount": "$100 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-650-free-shipping/22472487.html?iref=rss"
+      "store": "Woot!",
+      "code": "JINGLEBELLS",
+      "desc": "New customers get an extra 30% off daily deals with promo code JINGLEBELLS.",
+      "discount": "Extra 30% off",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss"
     },
     {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Nike Men's or Women's Air Trainer Huarache Shoes",
-      "discount": "best-ever price",
+      "store": "Zupapa",
+      "code": "YVK68K8BFRRC",
+      "desc": "Save $900 on the Zupapa Rectangular Gymnastics Trampoline with coupon code.",
+      "discount": "$900 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Nike-Mens-or-Womens-Air-Trainer-Huarache-Shoes-for-67-free-shipping/22497802.html?iref=rss"
+      "link": "https://www.dealnews.com/Zupapa-Rectangular-Gymnastics-Trampoline-for-900-free-shipping/22477381.html?iref=rss"
     },
     {
-      "store": "SeekBox",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
+      "store": "Amazon",
+      "code": "PN5R933R",
+      "desc": "Save $11.50 on women's fleece-lined thermal warm tights with coupon code.",
+      "discount": "$11.50 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss"
+      "link": "https://www.dealnews.com/Womens-Fleece-Lined-Thermal-Warm-Tights-for-8-free-shipping-w-Prime/22501041.html?iref=rss"
     },
     {
-      "store": "Sephora",
-      "code": "GIFTNOW",
-      "desc": "Free same-day delivery on value gift sets for Beauty Insiders",
-      "discount": "free same-day delivery",
+      "store": "WeShare Health",
+      "code": "SANTADEAL",
+      "desc": "Waive the $149 application fee on health plans using promo code SANTADEAL.",
+      "discount": "$149 value",
       "expires": 5,
-      "link": "https://www.dealnews.com/Value-Gift-Sets-at-Sephora-for-Deals-from-11-free-shipping/22497762.html?iref=rss"
+      "link": "https://www.dealnews.com/We-Share-Health-Christmas-Deal-Up-to-60-less-Apply-Free-149-Savings/22505554.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "DNEBCDS6",
+      "desc": "Save $114 on the Tineco Floor ONE Stretch S6 Vacuum with coupon code.",
+      "discount": "$114 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Tineco/Tineco-Floor-ONE-Stretch-S6-Cordless-Wet-Dry-Vacuum-Cleaner/557326.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "RO4CIWUH",
+      "desc": "Save $103 on a modular food warming mat using the provided coupon code.",
+      "discount": "$103 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/36-x-16-Modular-3-Zone-Food-Warming-Mat-for-47-free-shipping/22486105.html?iref=rss"
     },
     {
       "store": "Amazon",
       "code": "8741WTL0",
-      "desc": "Smart Bracelet Fitness Tracker",
-      "discount": "$45 off",
-      "expires": 5,
+      "desc": "Get a smart bracelet fitness tracker for $35 using promo code.",
+      "discount": "56% off",
+      "expires": 3,
       "link": "https://www.dealnews.com/Smart-Bracelet-Fitness-Tracker-for-35-free-shipping/22458886.html?iref=rss-c142"
+    },
+    {
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get the SeekBox S3 Pro Android Streaming Box for $159 with promo code.",
+      "discount": "46% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
+    },
+    {
+      "store": "Vantrue",
+      "code": "NEDASH45",
+      "desc": "Save $290 on the Vantrue Nexus N5S Dash Cam bundle with coupon code.",
+      "discount": "$290 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "JGK15P2611",
+      "desc": "Save $25.97 on Jomgand Car Battery Jump Starter using coupon code.",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "Y6O25D6A",
-      "desc": "140W 4-Port USB-C Fast Charger with 5ft Cable",
+      "desc": "Save $26 on a 140W 4-Port USB-C Fast Charger using coupon code.",
       "discount": "$26 off",
       "expires": 5,
       "link": "https://www.dealnews.com/140-W-4-Port-USB-C-Fast-Charger-with-5-ft-Cable-for-34-free-shipping/22462474.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
-      "code": "JGK15P2611",
-      "desc": "Jomgand K15 2500A Portable Car Battery Jump Starter",
-      "discount": "$25.97 off",
+      "code": "0KIMGDWW",
+      "desc": "Save $10.50 on kids' rechargeable video walkie talkies with coupon code.",
+      "discount": "$10.50 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
     },
     {
-      "store": "SeekBox",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
-    },
-    {
-      "store": "SeekBox",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
-    },
-    {
-      "store": "eBay",
-      "code": "NICEFIND10",
-      "desc": "Eligible new and open-box electronics from Quickship Electronics",
-      "discount": "10% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/eBay-Holiday-Tech-Promo-Code-Up-to-53-off-extra-10-off-free-shipping/22408378.html?iref=rss-c142"
-    },
-    {
-      "store": "SeekBox",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
+      "store": "Woot!",
+      "code": "JINGLEBELLS",
+      "desc": "Get an extra 30% off daily deals for new customers using promo code.",
+      "discount": "Extra 30% off",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
-      "code": "APTDDFB1",
-      "desc": "WDFUT 11\" 128GB Android Tablet Bundle with Keyboard and Case",
-      "discount": "$50 off",
+      "code": "B8W9D4UY",
+      "desc": "Save about $73 on an AI voice recorder and note taker using code.",
+      "discount": "$73 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/AI-Voice-Recorder-and-Note-Taker-for-117-free-shipping/22508689.html?iref=rss-c142"
     },
     {
-      "store": "XGIMI",
-      "code": "XGDEALN12",
-      "desc": "XGIMI Horizon 20 Pro Holiday Edition 4K Projector",
-      "discount": "$930 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss-c39"
+      "store": "Woot!",
+      "code": "JINGLEBELLS",
+      "desc": "Get Duracell Optimum AA Batteries 28-Pack for $16 with promo code.",
+      "discount": "43% off",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Duracell-Optimum-Power-Boost-AA-Batteries-28-Pack-for-16-free-shipping-w-Prime/22508454.html?iref=rss-c142"
     },
     {
-      "store": "DigitalKeysBox",
+      "store": "Woot!",
+      "code": "JINGLEBELLS",
+      "desc": "Get open-box Amazon Fire TV Soundbar for $38 using promo code.",
+      "discount": "Special price",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Open-Box-Amazon-Fire-TV-2-0-Channel-Soundbar-for-38-free-shipping-w-Prime/22508392.html?iref=rss-c142"
+    },
+    {
+      "store": "Woot!",
+      "code": "JINGLEBELLS",
+      "desc": "Get refurbished Amazon Fire TV Stick HD for $10 using promo code.",
+      "discount": "Special price",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Refurb-Amazon-Fire-TV-Stick-HD-2026-for-10-free-shipping-w-Prime/22508391.html?iref=rss-c142"
+    },
+    {
+      "store": "Woot!",
+      "code": "JINGLEBELLS",
+      "desc": "Save up to 60% plus an extra 30% off Amazon Fire TV devices.",
+      "discount": "Extra 30% off",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Amazon-Fire-TV-Deals-at-Woot-Up-to-60-off-extra-30-off-free-shipping-w-Prime/22508390.html?iref=rss-c142"
+    },
+    {
+      "store": "Digitalkeysbox",
       "code": "HOLIDAYOFFICE",
-      "desc": "Microsoft Office Professional 2024 for Windows plus 10 Essential Excel Templates",
-      "discount": "$37 off",
+      "desc": "Get Microsoft Office Professional 2024 for Windows for $13 using promo code.",
+      "discount": "74% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
-      "store": "StackSocial",
-      "code": "DNMACBF",
-      "desc": "Microsoft Office 2024 for Mac Lifetime License plus Habit Tracker & Life Planner",
-      "discount": "$37 off",
+      "store": "Amazon",
+      "code": "APTDDFB1",
+      "desc": "Save $60 on an 11-inch Android tablet bundle using coupon code.",
+      "discount": "$60 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
+    },
+    {
+      "store": "Amazon",
+      "code": "OP3U5G3S",
+      "desc": "Save $630 on a Jaszdot 32-inch Touch Screen Kiosk with coupon code.",
+      "discount": "$630 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "DNBF3PC",
+      "desc": "Get Microsoft Office Standard 2024 for 3 PCs for $14 using promo code.",
+      "discount": "90% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
       "store": "XGIMI",
       "code": "XGDEALN",
-      "desc": "XGIMI Elfin Flip 4K Holiday Edition RGB Triple Laser Projector",
+      "desc": "Get XGIMI Elfin Flip 4K Projector for $789 using promo code.",
       "discount": "$210 off",
       "expires": 5,
       "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
+      "code": "BF1299",
+      "desc": "Get Windows 11 Pro and Office 2024 bundle for $13 with promo code.",
+      "discount": "65% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
       "code": "DNBUNDLE",
-      "desc": "Microsoft Office 2024 Professional Plus, Project 2024, and Visio 2024 Lifetime Bundle",
-      "discount": "discounted price",
+      "desc": "Get a 3-product Microsoft software bundle for $17 using promo code.",
+      "discount": "Special price",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBUNDLE12",
-      "desc": "Microsoft Windows 11 Pro, Office Pro Plus 2024, and Budget Planner",
-      "discount": "$11.99 off",
+      "code": "DNMACBF",
+      "desc": "Get Microsoft Office 2024 for Mac and Planner for $13 with promo code.",
+      "discount": "74% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     }
   ]
 }
