@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:54:12.670457+00:00",
+  "generated_at": "2026-12-17T02:55:39.461398+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -45,7 +45,89 @@
       "utc_date": "2026-12-19T17:30:00Z",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-20T14:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-20T14:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-20T14:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-20T16:30:00Z",
+      "home_score": null,
+      "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Brentford FC",
+      "away": "Newcastle United FC",
+      "prediction": "Newcastle's attacking dynamism should give them a slight edge in an entertaining contest against a resilient Brentford side."
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Fulham FC",
+      "prediction": "A tightly contested battle is expected, with Fulham's tactical discipline potentially countering Leeds' high-energy home approach."
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Hull City AFC",
+      "prediction": "Manchester City are heavy favorites at home and should dominate possession and tempo comfortably throughout the match."
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Coventry City FC",
+      "prediction": "Bournemouth's top-flight quality and attacking sharpness should see them control proceedings against a determined Coventry outfit."
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC",
+      "prediction": "Expect a high-octane encounter at Anfield where Liverpool's potent front line may prove decisive against Tottenham's expansive style."
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "prediction": "Brighton's fluid possession play and home advantage make them likely to dictate terms against Ipswich."
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "prediction": "A physical, direct battle is anticipated at the City Ground, with defensive solidity likely deciding a close game."
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "prediction": "Crystal Palace's established Premier League experience could give them the upper hand in a fiery atmosphere at the Stadium of Light."
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "prediction": "Arsenal's structured buildup and strong home record make them favorites in this classic high-stakes rivalry."
+    }
+  ]
 }
