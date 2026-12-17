@@ -1,236 +1,47 @@
 {
-  "generated_at": "2026-12-17T05:14:58.774599+00:00",
+  "generated_at": "2026-12-17T12:40:21.738956+00:00",
   "articles": [
     {
-      "cat": "Match Report",
-      "title": "Trey Nyoni Shines as Liverpool Reach EFL Cup Semis",
-      "summary": "Teenager Trey Nyoni scored a standout individual goal to help Liverpool secure a victory and advance into the EFL Cup semi-finals during an exciting breakout season.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Arsenal and Manchester City Confident Ahead of WCL Play-offs",
-      "summary": "Despite experiencing less than ideal campaigns in the Women's Champions League group phase, both Manchester City and Arsenal head into the knockout play-offs feeling fully confident in their ability to progress further in the European competition.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
-      "cat": "Other",
-      "title": "Fifa Peace Prize Put on Hold Following Trump Controversy",
-      "summary": "Fifa has announced that its Peace Prize will not be awarded this year and will instead be completely redesigned following the heavy controversy surrounding its presentation to US President Donald Trump twelve months ago.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Newcastle United Reveal Preferred Plan to Build New Stadium",
-      "summary": "Newcastle United have officially announced that constructing a brand new stadium is the club's preferred strategic direction for their long-term future, moving away from their current historic home.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Injustice and Safety Concerns Caused Senegal Afcon Final Walk-Off",
-      "summary": "Former Senegal manager Pape Thiaw has explained that a profound sense of sporting injustice and genuine safety concerns for his players were the primary reasons he ordered his team to walk off the pitch during the Afcon 2025 final.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Premier League Clubs Frustrated Over Manchester City January Transfers",
-      "summary": "Several rival Premier League clubs have voiced their frustration over the possibility that Manchester City will be permitted to conduct significant business during the upcoming January transfer window.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Manchester United Target Nico Schlotterbeck in Transfer Window Gossip",
-      "summary": "Manchester United are reportedly targeting a move for Borussia Dortmund defender Nico Schlotterbeck, while Arsenal have yet to open formal contract talks with Kai Havertz and Martin Odegaard according to the latest football gossip.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
       "cat": "Transfer",
-      "title": "Watford Owner Gino Pozzo in Advanced Talks to Sell Club",
-      "summary": "Watford owner Gino Pozzo is currently involved in advanced takeover discussions that could bring an end to his family's fourteen-year ownership of the Championship football club.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Arsenal Agree Deal to Appoint Nick Cushing as Manager",
-      "summary": "Arsenal have successfully reached an agreement to appoint Denver Summit boss Nick Cushing as their new head coach following the conclusion of the winter break.",
-      "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Manchester City to Qualify for Europe by Winning EFL Cup",
-      "summary": "Manchester City will still secure qualification for European competition if they manage to win the EFL Cup, despite the club having previously been found guilty of breaking financial regulations.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Celtic Manager Martin O'Neill Cited by Scottish FA",
-      "summary": "Celtic manager Martin O'Neill is facing the possibility of a touchline ban after being officially cited by the Scottish FA for critical comments he made about the referee following a Scottish Premiership defeat at Hearts.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Ruben Amorim Faces New Challenge Managing AC Milan",
-      "summary": "Nearly a year after being dismissed from his position at Manchester United, Ruben Amorim faces a demanding new challenge as he attempts to revive the football fortunes of Italian giants AC Milan.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png"
+      "title": "Manchester United Target Al-Nassr Defender Mohamed Simakan",
+      "summary": "Manchester United are actively pursuing Al-Nassr centre-back Mohamed Simakan as manager Mauricio Pochettino looks to bolster his defensive options during the upcoming transfer window. Recruitment director Christopher Vivell has reportedly held initial discussions with the player's representatives and the club regarding a potential initial loan deal for the Frenchman.",
+      "link": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+      "image": "https://i.guim.co.uk/img/media/539b8f2b6cdadf45f5d513d58cbe516275ab0dd7/204_75_2016_1613/master/2016.jpg?width=1000&quality=85&auto=format&fit=max&s=9217e3b690b32e8a0ae36272fd94bda4"
     },
     {
       "cat": "Match Report",
-      "title": "Munoz Scores Twice as Liverpool Overwhelm Bournemouth",
-      "summary": "Victor Munoz scored twice during a blistering twenty-two-minute spell as Liverpool swept aside Bournemouth with a 4-2 victory at Anfield, securing their place in the Carabao Cup semi-finals for a twenty-first time.",
+      "title": "Liverpool Reach Carabao Cup Semi-Finals After Bournemouth Win",
+      "summary": "Liverpool secured their place in the Carabao Cup semi-finals with an impressive 4-2 victory over Bournemouth at Anfield. A frantic 22-minute spell either side of half-time saw the hosts rediscover their scoring touch, overwhelming Andoni Iraola's side and advancing to the last four of the competition in convincing fashion.",
       "link": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
       "image": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=1000&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
     },
     {
-      "cat": "Match Report",
-      "title": "Manchester City Settle for WCL Play-offs Despite Austria Vienna Win",
-      "summary": "Manchester City secured a 3-0 victory over Austria Vienna thanks to goals from Khadija Shaw, Carlotta Wamser, and Mary Fowler, but wins for rival teams meant City narrowly missed a top-four finish and settled for a play-off spot.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/e2fedae1067717a190b552dc0dbe5da882a90ef5/322_0_2928_2343/master/2928.jpg?width=1000&quality=85&auto=format&fit=max&s=f5850b6b19edf7b1030c1190c640b78f"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Crystal Palace Reach Carabao Cup Semis After Win Over Sunderland",
-      "summary": "Crystal Palace booked their place in the League Cup semi-finals for the first time in fifteen years after a stunning strike from Quinten Timber secured a narrow 1-0 victory against Sunderland.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "image": "https://i.guim.co.uk/img/media/907c0904ac128be52ba1fc9136860ade1e1ab011/176_325_2557_2046/master/2557.jpg?width=1000&quality=85&auto=format&fit=max&s=a46057b753aaa4398e088073762490e7"
-    },
-    {
       "cat": "Transfer",
-      "title": "Arsenal Agree Substantial Fee for Head Coach Nick Cushing",
-      "summary": "Arsenal have agreed a deal with the Denver Summit to pay a substantial release clause for Nick Cushing, allowing the former Manchester City boss to take over as head coach after the winter break.",
+      "title": "Arsenal Women Agree Deal for Denver Summit's Nick Cushing",
+      "summary": "Arsenal Women have reached an agreement with NWSL club Denver Summit to appoint Nick Cushing as their new head coach. The Gunners will pay a substantial release clause for the English manager, who previously won the WSL with Manchester City, with Cushing officially taking over following the winter break.",
       "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
       "image": "https://i.guim.co.uk/img/media/98adf56d8c21f1b5da646e353e3478c43af6e470/28_301_3294_2634/master/3294.jpg?width=1000&quality=85&auto=format&fit=max&s=bbbbc8a9b90bb95b0df93f4af14e0e8b"
     },
     {
-      "cat": "Injury",
-      "title": "Arsenal Won Premier League Despite Topping Injury Table",
-      "summary": "A new report reveals that Mikel Arteta's Arsenal side won the Premier League title despite suffering a staggering 102 injuries throughout the season, finishing well ahead of Chelsea and Liverpool in the injury rankings.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
-      "image": "https://i.guim.co.uk/img/media/4f78dcb4a682af5d6febe6e0d8d37db0ac1e2257/278_129_1873_1498/master/1873.jpg?width=1000&quality=85&auto=format&fit=max&s=4f4f10e9cdc79b6de8dc32f24651dd44"
+      "cat": "Match Report",
+      "title": "Man City Secure WCL Playoff Spot Despite Austria Vienna Win",
+      "summary": "Manchester City concluded the league phase of the Women's Champions League with a solid victory over Austria Vienna, featuring goals from Khadija Shaw, Carlotta Wamser, and Mary Fowler. However, wins for Bayern Munich and Chelsea meant City narrowly missed out on an automatic quarter-final spot, finishing sixth and heading into the playoffs.",
+      "link": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "image": "https://i.guim.co.uk/img/media/e2fedae1067717a190b552dc0dbe5da882a90ef5/322_0_2928_2343/master/2928.jpg?width=1000&quality=85&auto=format&fit=max&s=f5850b6b19edf7b1030c1190c640b78f"
     },
     {
       "cat": "Other",
-      "title": "Report Claims Football Clubs Profit From Associated Charities",
-      "summary": "A new academic report has claimed that some English football clubs are seeking to make money from their associated charities, prompting renewed calls for an independent regulator to supervise the charity sector.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
-      "image": "https://i.guim.co.uk/img/media/7162fbfbdbdd71cf2bede9b0a2bd7d11a6d331c1/421_0_4482_3586/master/4482.jpg?width=1000&quality=85&auto=format&fit=max&s=12a7c7cb2e1341b3c90beb7a3e24d42a"
-    },
-    {
-      "cat": "Other",
-      "title": "Newcastle Confirm Plan to Build New \u00a31.3bn Stadium",
-      "summary": "Newcastle United have confirmed that moving away from St James' Park to a new 66,000-capacity stadium near Leazes Park is their preferred direction, with the major project projected to cost around \u00a31.3bn.",
+      "title": "Newcastle United Confirm Plans for New \u00a31.3bn Stadium",
+      "summary": "Newcastle United have announced their preferred direction of travel is to leave St James\u2019 Park and build a new \u00a31.3bn stadium just north of the current ground. The proposed 66,000-capacity arena aims to regenerate the local region and inject billions into the economy, though the project remains dependent on planning permission and financing.",
       "link": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
       "image": "https://i.guim.co.uk/img/media/ed02af29a69b2e8bc13288f27e9f8b1146aa8c84/1336_0_5670_4536/master/5670.jpg?width=1000&quality=85&auto=format&fit=max&s=68b935d340fb3f7dec4f726fe43f8c00"
     },
     {
-      "cat": "Other",
-      "title": "Pochettino Enters Horse Racing Venture Amid United Struggles",
-      "summary": "Manchester United head coach Mauricio Pochettino has taken his first steps into the horse racing industry by heading a new racing venture, reminiscent of past administrative controversies at Old Trafford.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
-      "image": "https://i.guim.co.uk/img/media/8edd9c6d1a17e83dcd57643097cfae2bfccae6e1/972_182_6292_5033/master/6292.jpg?width=1000&quality=85&auto=format&fit=max&s=ce4b8005cdfb658939bedda452c47318"
-    },
-    {
       "cat": "Match Report",
-      "title": "Paris Saint-Germain Win Intercontinental Cup in Doha",
-      "summary": "Paris Saint-Germain claimed a 2-0 victory over Mamelodi Sundowns in Doha, lifting the Intercontinental Cup trophy handed over by FIFA president Gianni Infantino at the end of the global tournament.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
-      "image": "https://i.guim.co.uk/img/media/1c0b021facc112db53c9076da21b125ae2b5a07e/0_0_5382_4306/master/5382.jpg?width=1000&quality=85&auto=format&fit=max&s=ec515b6c53fe1ec50cfba0d56c8866a1"
-    },
-    {
-      "cat": "Other",
-      "title": "Eva Olid Reflects on Overcoming Barriers as Football Coach",
-      "summary": "Hibernian head coach Eva Olid has opened up about her experiences being the only female participant on her coaching license courses and overcoming skepticism in a male-dominated sporting environment.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
-      "image": "https://i.guim.co.uk/img/media/30a5fbbc7c97f8ad7df6fe2a47dae4e64a87031a/2024_1082_4504_3603/master/4504.jpg?width=1000&quality=85&auto=format&fit=max&s=90885c7796d529eaa9b4c30499127af6"
-    },
-    {
-      "cat": "Other",
-      "title": "Alexia Putellas Voted Best Female Footballer of the Year",
-      "summary": "Alexia Putellas has been voted the top female footballer in the world for 2026, closely followed by fellow stars Khadija Shaw and Ewa Pajor in the annual publication rankings.",
-      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-      "image": "https://i.guim.co.uk/img/media/e312dff1599591c3b401a000c4143cec7fc81fc8/0_0_1250_1000/master/1250.jpg?width=1000&quality=85&auto=format&fit=max&s=6a02b1b2af5b42aa5f92f47b858b8e03"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Manchester United Make Dortmund Defender Primary Target",
-      "summary": "Transfer rumors and newspaper reports indicate that Manchester United have made a Borussia Dortmund defender their primary target ahead of the upcoming January transfer window.",
-      "link": "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Victor Munoz Inspires Liverpool Carabao Cup Victory",
-      "summary": "Victor Munoz scored twice to lead Liverpool's young players to an entertaining 4-2 quarter-final victory over Bournemouth in the Carabao Cup at Anfield.",
-      "link": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Quinten Timber Strike Sends Crystal Palace Through",
-      "summary": "Crystal Palace earned consecutive victories for the first time since September as Quinten Timber scored a stunning goal to defeat Sunderland 1-0 in the Carabao Cup quarter-finals.",
+      "title": "Crystal Palace Reach Carabao Cup Semi-Finals Past Sunderland",
+      "summary": "Crystal Palace secured consecutive victories for the first time since September, defeating Sunderland 1-0 to advance to the Carabao Cup semi-finals. A stunning strike from Quinten Timber proved to be the decisive moment, sealing a hard-fought win for the Eagles and keeping their cup ambitions alive.",
       "link": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-quinten-timber-crystal-palace_7435027.jpg?20261216214650"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Man City Drop Into WCL Play-offs Despite Vienna Win",
-      "summary": "Manchester City were forced into the Women's Champions League knockout play-offs despite securing a comfortable 3-0 home victory against Austria Vienna.",
-      "link": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-bunny-shaw-carlotta-wamser_7435041.jpg?20261216221058"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Chelsea Secure Women's Champions League Quarter-Final Spot",
-      "summary": "Chelsea comfortably booked an automatic spot in the Women's Champions League quarter-finals after claiming an emphatic 4-0 away win against OH Leuven.",
-      "link": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lola-brown-chelsea_7435036.jpg?20261216215851"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Alessia Russo Hat-Trick Sends Arsenal to WCL Play-offs",
-      "summary": "Alessia Russo scored a brilliant hat-trick to help Arsenal conclude the league phase of the Women's Champions League with a resounding 6-1 victory over Inter Milan.",
-      "link": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alessia-russo-arsenal-women_7435054.jpg?20261216223120"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Gemma Hayter Stuns Raymond van Barneveld With Checkout",
-      "summary": "Gemma Hayter secured a stunning 135 finish to take the lead in her match against legendary darts player Raymond van Barneveld at the World Championship.",
-      "link": "https://www.skysports.com/watch/video/13624598/world-darts-championship-gemma-hayter-stuns-raymond-van-barneveld-with-spectacular-135-checkout",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-hayter_7434942.jpg?20261216204415"
-    },
-    {
-      "cat": "Other",
-      "title": "Jamie Redknapp Tips Trey Nyoni to Star for Liverpool",
-      "summary": "Pundit Jamie Redknapp believes young midfielder Trey Nyoni is quickly becoming indispensable for Liverpool and has backed him to anchor the team's midfield for the next decade.",
-      "link": "https://www.skysports.com/football/news/12040/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Luke Humphries Begins World Darts Title Defense With Win",
-      "summary": "Luke Humphries started his campaign for a second world title with a solid 3-0 victory over Owen Bates in the opening round of the World Darts Championship.",
-      "link": "https://www.skysports.com/darts/news/12040/13624477/world-darts-championship-luke-humphries-begins-title-charge-as-raymond-van-barneveld-ends-three-year-wait-for-ally-pally-win",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-humphries-darts_7435031.jpg?20261216215003"
-    },
-    {
-      "cat": "Other",
-      "title": "Cristiano Ronaldo Closes In on 1,000 Career Goals",
-      "summary": "Cristiano Ronaldo continues to edge closer to the historic milestone of 1,000 career goals following another strike for Al Nassr, though minor statistical uncertainties remain over his exact total.",
-      "link": "https://www.skysports.com/football/news/12040/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014"
     }
   ]
 }
