@@ -1,47 +1,138 @@
 {
-  "generated_at": "2026-12-17T12:40:21.738956+00:00",
+  "generated_at": "2026-12-17T21:55:12.777731+00:00",
   "articles": [
     {
+      "cat": "Other",
+      "title": "Lazio Rise to Top of Serie A",
+      "summary": "Despite fan boycotts and a disappointing cup exit earlier in the season, Lazio have turned their fortunes around to become surprise leaders in Serie A, pursuing their first league title since 2000.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Uncertainty Surrounds Owner Sheikh Mansour at Man City",
+      "summary": "Following financial rule allegations against Manchester City, the conspicuous absence of owner Sheikh Mansour from the club's inner circle has sparked speculation about whether regulatory bodies could ultimately force a sale of the club.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cfb7/live/acf608b0-f4b1-11f1-adce-d13ac0b54061.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Two Charged After Tottenham Defender Udogie Threatened",
+      "summary": "Police have charged two men, including a football agent, after Tottenham Hotspur defender Destiny Udogie was allegedly threatened with an imitation firearm.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Rob Edwards Linked with Interim Norwich Role",
+      "summary": "Former Wolverhampton Wanderers manager Rob Edwards has emerged as a leading candidate to take over as interim head coach at Norwich City while current considerations continue following Philippe Clement's health diagnosis.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg"
+    },
+    {
       "cat": "Transfer",
-      "title": "Manchester United Target Al-Nassr Defender Mohamed Simakan",
-      "summary": "Manchester United are actively pursuing Al-Nassr centre-back Mohamed Simakan as manager Mauricio Pochettino looks to bolster his defensive options during the upcoming transfer window. Recruitment director Christopher Vivell has reportedly held initial discussions with the player's representatives and the club regarding a potential initial loan deal for the Frenchman.",
+      "title": "Manchester United Eyeing Simakan Amid Transfer Gossip",
+      "summary": "Manchester United are reportedly targeting defender Mohamed Simakan. Meanwhile, the club is likely to miss out on Jean-Philippe Mateta to Juventus, and Mateo Kovacic has reportedly caught the attention of AC Milan.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png"
+    },
+    {
+      "cat": "Other",
+      "title": "BBC to Broadcast England World Cup Matches",
+      "summary": "The BBC has secured the broadcasting rights to show England's final two group-stage fixtures at the upcoming Women's World Cup tournament in Brazil next summer.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0782/live/e9bce6a0-fa43-11f1-9e1b-4d8e13ed65dd.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Mary Earps Heroics Secure Cup Win for London City",
+      "summary": "Former England goalkeeper Mary Earps produced a remarkable performance by saving five penalties in a shootout, helping London City Lionesses overcome Bristol City in the Women's Players Cup.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Ipswich Boss Gary O'Neil Faces Scrutiny",
+      "summary": "Sources indicate that Ipswich Town manager Gary O'Neil is facing intense pressure regarding his future at the club heading into their upcoming weekend fixture against Brighton.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/86db/live/51f1cdc0-fa13-11f1-837e-c9a263082d10.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Belgian FA Considers Legal Action Over Balogun",
+      "summary": "The Belgian Football Association announced it will seek external legal expertise after failing to receive satisfactory answers from FIFA regarding the suspended ban of United States striker Folarin Balogun.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg"
+    },
+    {
+      "cat": "Transfer",
+      "title": "Leipzig Block Arsenal's Pursuit of Antonio Nusa",
+      "summary": "Arsenal's attempts to sign RB Leipzig winger Antonio Nusa in January have hit a major roadblock, with the German club determined to keep the Norway international through the winter window as Mikel Arteta seeks attacking reinforcements.",
+      "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+      "image": "https://i.guim.co.uk/img/media/36bde65c5e90e491349120791f73a7135b7e5a3a/1813_710_2443_1956/master/2443.jpg?width=1000&quality=85&auto=format&fit=max&s=a1657a01628a8433935e1fd4af4e2e30"
+    },
+    {
+      "cat": "Other",
+      "title": "Police Respond to Masked Intruder at Bayern Training",
+      "summary": "Emergency services including police and an ambulance were called to Bayern Munich's training ground after a barefoot, masked man climbed a floodlight tower and demanded to speak with player Joshua Kimmich.",
+      "link": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+      "image": "https://i.guim.co.uk/img/media/1af8b99e79226dbcbf063e97eb1d529a3b94b3fc/308_0_4098_3278/master/4098.jpg?width=1000&quality=85&auto=format&fit=max&s=7a78cdb72dae3289c4be9245728187e6"
+    },
+    {
+      "cat": "Other",
+      "title": "Former England Captain Paul Ince Charged",
+      "summary": "Former England football captain Paul Ince has been charged with assaulting a police officer, failing to stop, exceeding the speed limit, and motoring offences following an early-morning incident in Merseyside.",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
+      "image": "https://i.guim.co.uk/img/media/c2ace3efe154ec1f22c893bd5a3c61f054530f26/301_0_3029_2424/master/3029.jpg?width=1000&quality=85&auto=format&fit=max&s=4924ff1ff42d39555c6952951dc65c28"
+    },
+    {
+      "cat": "Transfer",
+      "title": "United Target Simakan as Defensive Reinforcement",
+      "summary": "Manchester United are pursuing Al-Nassr centre-back Mohamed Simakan on a potential initial loan deal as part of efforts to bolster their defense, though their pursuit of Crystal Palace striker Jean-Philippe Mateta has stalled.",
       "link": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
       "image": "https://i.guim.co.uk/img/media/539b8f2b6cdadf45f5d513d58cbe516275ab0dd7/204_75_2016_1613/master/2016.jpg?width=1000&quality=85&auto=format&fit=max&s=9217e3b690b32e8a0ae36272fd94bda4"
     },
     {
-      "cat": "Match Report",
-      "title": "Liverpool Reach Carabao Cup Semi-Finals After Bournemouth Win",
-      "summary": "Liverpool secured their place in the Carabao Cup semi-finals with an impressive 4-2 victory over Bournemouth at Anfield. A frantic 22-minute spell either side of half-time saw the hosts rediscover their scoring touch, overwhelming Andoni Iraola's side and advancing to the last four of the competition in convincing fashion.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-      "image": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=1000&quality=85&auto=format&fit=max&s=67f860c0c42caf0bc99021f97ea8c60d"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Arsenal Women Agree Deal for Denver Summit's Nick Cushing",
-      "summary": "Arsenal Women have reached an agreement with NWSL club Denver Summit to appoint Nick Cushing as their new head coach. The Gunners will pay a substantial release clause for the English manager, who previously won the WSL with Manchester City, with Cushing officially taking over following the winter break.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
-      "image": "https://i.guim.co.uk/img/media/98adf56d8c21f1b5da646e353e3478c43af6e470/28_301_3294_2634/master/3294.jpg?width=1000&quality=85&auto=format&fit=max&s=bbbbc8a9b90bb95b0df93f4af14e0e8b"
+      "cat": "Injury",
+      "title": "Spurs' Gunning-Williams Reflects on Brain Surgery Recovery",
+      "summary": "Tottenham and England Under-23 forward Lenna Gunning-Williams has opened up about her remarkable return to the Women's Super League following unexpected brain surgery, crediting her stubborn resilience for her comeback.",
+      "link": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
+      "image": "https://i.guim.co.uk/img/media/809d9f9218fccbbf7e745a9d4554daf5e48958b0/0_871_3024_2419/master/3024.jpg?width=1000&quality=85&auto=format&fit=max&s=194674edc13c2d34e2b63463b433b563"
     },
     {
       "cat": "Match Report",
-      "title": "Man City Secure WCL Playoff Spot Despite Austria Vienna Win",
-      "summary": "Manchester City concluded the league phase of the Women's Champions League with a solid victory over Austria Vienna, featuring goals from Khadija Shaw, Carlotta Wamser, and Mary Fowler. However, wins for Bayern Munich and Chelsea meant City narrowly missed out on an automatic quarter-final spot, finishing sixth and heading into the playoffs.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/e2fedae1067717a190b552dc0dbe5da882a90ef5/322_0_2928_2343/master/2928.jpg?width=1000&quality=85&auto=format&fit=max&s=f5850b6b19edf7b1030c1190c640b78f"
+      "title": "Asa Tribe Reflects on Memorable Test Debut for England",
+      "summary": "Surprise England debutant Asa Tribe expressed his delight after playing in his first Test match against South Africa in Johannesburg, marking a mixed start to the team's new era under head coach Stephen Fleming.",
+      "link": "https://www.skysports.com/cricket/news/12040/13624985/asa-tribe-england-22-year-old-test-debutant-loved-every-minute-of-half-century-against-south-africa",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-asa-tribe-england_7435822.jpg?20261217165102"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Tyson Fury's Manager Eyes Anthony Joshua Rematch",
+      "summary": "Tyson Fury's manager, Spencer Brown, believes the British heavyweight will continue his career and suggested that a blockbuster rematch against Anthony Joshua at Wembley could happen next summer.",
+      "link": "https://www.skysports.com/boxing/news/12040/13624997/tyson-furys-manager-believes-british-heavyweight-boxer-will-fight-on-and-could-rematch-anthony-joshua-at-wembley-in-summer-2027",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-boxing_7435829.jpg?20261217165629"
     },
     {
       "cat": "Other",
-      "title": "Newcastle United Confirm Plans for New \u00a31.3bn Stadium",
-      "summary": "Newcastle United have announced their preferred direction of travel is to leave St James\u2019 Park and build a new \u00a31.3bn stadium just north of the current ground. The proposed 66,000-capacity arena aims to regenerate the local region and inject billions into the economy, though the project remains dependent on planning permission and financing.",
-      "link": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
-      "image": "https://i.guim.co.uk/img/media/ed02af29a69b2e8bc13288f27e9f8b1146aa8c84/1336_0_5670_4536/master/5670.jpg?width=1000&quality=85&auto=format&fit=max&s=68b935d340fb3f7dec4f726fe43f8c00"
+      "title": "Two Men Charged Over Threat to Tottenham's Udogie",
+      "summary": "Police have officially charged two men, including a football agent, following an incident where Tottenham Hotspur defender Destiny Udogie was allegedly threatened using an imitation firearm.",
+      "link": "https://www.skysports.com/football/news/12040/13625004/destiny-udogie-two-men-charged-after-tottenham-and-italy-star-threatened-with-gun-by-football-agent",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-destiny-udogie-spurs_7435844.jpg?20261217172423"
     },
     {
       "cat": "Match Report",
-      "title": "Crystal Palace Reach Carabao Cup Semi-Finals Past Sunderland",
-      "summary": "Crystal Palace secured consecutive victories for the first time since September, defeating Sunderland 1-0 to advance to the Carabao Cup semi-finals. A stunning strike from Quinten Timber proved to be the decisive moment, sealing a hard-fought win for the Eagles and keeping their cup ambitions alive.",
-      "link": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-quinten-timber-crystal-palace_7435027.jpg?20261216214650"
+      "title": "Merry Away Wins Thrilling Hurdle at Ffos Las",
+      "summary": "Merry Away secured an impressive victory for trainer Ben Pauling after edging out Moments in Time in a competitive and entertaining Novice Hurdle race held at Ffos Las on Thursday.",
+      "link": "https://www.skysports.com/watch/video/13624970/a-festive-winner-at-ffos-las-merry-away-has-a-bright-future-for-ben-pauling",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-merry-away-ffos-las_7435808.jpg?20261217164418"
+    },
+    {
+      "cat": "Transfer",
+      "title": "Martin Bakole Signs with Zuffa Boxing",
+      "summary": "Heavyweight fighter Martin Bakole has signed a multi-fight promotional agreement with Zuffa Boxing and is scheduled to feature in upcoming bouts broadcast live on Sky Sports.",
+      "link": "https://www.skysports.com/boxing/news/12040/13624715/martin-bakole-signs-with-zuffa-boxing-and-will-fight-on-sky-sports-i-will-take-over-the-heavyweight-division",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-boxing-announcement_7435185.jpg?20261217085246"
     }
   ]
 }
