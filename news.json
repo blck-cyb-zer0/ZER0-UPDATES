@@ -1,138 +1,180 @@
 {
-  "generated_at": "2026-12-16T23:53:46.050546+00:00",
+  "generated_at": "2026-12-17T05:15:50.654381+00:00",
   "articles": [
     {
+      "cat": "Tech",
+      "title": "Higgsfield Growth Fueled by Video AI Innovation",
+      "summary": "Higgsfield's co-founder recently discussed the strategies driving the rapid expansion of their artificial intelligence video startup, detailing how the company plans to maintain its competitive edge in a fast-evolving market filled with numerous emerging technology rivals.",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760"
+    },
+    {
+      "cat": "Tech",
+      "title": "Apple Vision Pro Stock Declines Across Retail Stores",
+      "summary": "Apple's Vision Pro headset has seen a dramatic drop in retail availability, with only a tiny fraction of the company's hundreds of locations continuing to stock the expensive device, pointing toward a possible shift in company focus.",
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200"
+    },
+    {
+      "cat": "Tech",
+      "title": "Meta Integrates Muse AI Across Social Apps",
+      "summary": "Meta's Muse agent now allows users to generate and share images and videos directly across the company's various social media applications, introducing powerful generative capabilities to millions of people ahead of the holiday season.",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+    },
+    {
+      "cat": "Tech",
+      "title": "Ex-Researchers Allege AI Safety Standards Compromised",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers suggest that commercial pressures, financial incentives, and fierce industry competition may have undermined the ability of these organizations to effectively police their own safety protocols.",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+    },
+    {
       "cat": "Business",
-      "title": "Ribbit Capital Secures $1.5 Billion Across Three New Funds",
-      "summary": "Fintech venture capital firm Ribbit Capital has established three new investment vehicles. Each of these funds carries a fundraising target of $500 million, allowing the firm to expand its financial technology investments.",
+      "title": "Ribbit Capital Targets $1.5 Billion in New Funds",
+      "summary": "Fintech venture capital firm Ribbit Capital has established three new investment vehicles, each carrying a fundraising target of five hundred million dollars, aimed at supporting emerging financial technology companies and innovative market startups.",
       "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108"
     },
     {
       "cat": "Tech",
       "title": "Tesla Applies for California Robotaxi Testing Permit",
-      "summary": "Tesla has taken a formal step toward launching a commercial robotaxi service in California by applying for a driverless testing permit. This marks the second phase of a lengthy regulatory approval process within the state.",
+      "summary": "Tesla has initiated the regulatory process to launch a commercial robotaxi service in California by applying for a driverless testing permit, marking the second step required by state authorities for autonomous vehicle deployment.",
       "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801"
     },
     {
       "cat": "Tech",
-      "title": "Google Unveils Titanium, Its First Dedicated Cyber Security Model",
-      "summary": "Google has launched Titanium, its inaugural frontier cyber model designed with specialized security capabilities. The company reports that the model has already assisted researchers in discovering zero-day vulnerabilities within critical infrastructure systems.",
+      "title": "Google Launches Titanium Cyber Security Model",
+      "summary": "Google has introduced Titanium, its first dedicated frontier cyber model, which researchers reportedly used to uncover critical zero-day vulnerabilities in essential systems by leveraging advanced artificial intelligence capabilities.",
       "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "State Attorneys General Opt to Regulate AI Using Existing Laws",
-      "summary": "Four state attorneys general are utilizing longstanding laws regarding public nuisance and negligence to address potentially dangerous frontier AI development. Rather than waiting for lawmakers to enact new legislation, these officials are applying current legal frameworks to oversee the technology.",
+      "title": "State Attorneys General Target Frontier AI Developers",
+      "summary": "Four state attorneys general are utilizing long-standing laws regarding negligence and public nuisance to halt potentially dangerous frontier artificial intelligence development rather than waiting for lawmakers to enact new safety legislation.",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
     },
     {
       "cat": "Tech",
-      "title": "UC Berkeley Professor Launches AI-Friendly Academic Publishing Platform",
-      "summary": "Astronomy professor Josh Bloom has developed a new platform designed to help academics publish papers faster. The system aims to protect scholarly work from unauthorized AI scraping while streamlining the distribution process for researchers.",
+      "title": "New Platform Protects Academic Research from AI",
+      "summary": "A University of California Berkeley professor has launched a platform designed to help academics publish papers faster while protecting their intellectual property from being aggressively scraped by corporate artificial intelligence laboratories.",
       "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Valency-founder-Joshua-Bloom.jpg?resize=1200,916"
     },
     {
       "cat": "Tech",
-      "title": "Muse Integrates with Meta AI Glasses in the United States",
-      "summary": "Meta is rolling out an update that brings Muse connected apps and services to its AI smart glasses in the US. The integration allows users to maintain conversations across multiple devices, access custom wake words, and use connected tools.",
+      "title": "Meta Introduces Muse AI to US Smart Glasses",
+      "summary": "Meta is rolling out an upgrade to its AI smart glasses in the United States, allowing wearers to access connected apps, maintain conversations across multiple devices, and use a custom wake word for the assistant.",
       "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
     },
     {
-      "cat": "Business",
-      "title": "Cybersecurity Startup Cyera Valued at $20 Billion After Raising $1B",
-      "summary": "Cyera, a cybersecurity company that provides a software platform for monitoring and approving AI agent behavior, has successfully raised $1 billion in funding. This substantial investment brings the firm's overall valuation to $20 billion.",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+      "cat": "Tech",
+      "title": "Google Settles with FTC Over School AI Search",
+      "summary": "Google has reversed its policy requiring AI overviews in school-focused products as part of a settlement with the Federal Trade Commission, allowing educational administrators to choose a version of Search without these features.",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Cognition Acquires Zellic to Expand Cybersecurity Capabilities",
-      "summary": "Cognition, the creator of the AI coding assistant Devin, has purchased Zellic. This transaction marks the company's second cybersecurity-focused acquisition in the span of two months as it continues to build out its offerings.",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
-    },
-    {
-      "cat": "Tech",
-      "title": "Google to Let Schools Disable AI in Search Following FTC Settlement",
-      "summary": "Following a $1 billion settlement with the Federal Trade Commission, Google will allow school administrators to disable AI features in Search. Previously, the company maintained that AI and Search were too deeply integrated to separate for educational environments.",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
+      "title": "OpenAI Argues AI Agents Must Become Simpler",
+      "summary": "Following years of heavy industry hype and shifting development themes focused on deployment and real-world tasks, an OpenAI executive suggests that artificial intelligence agents need to simplify their approach to be truly effective.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "World",
-      "title": "Russian Recruiters Allegedly Used Silicon Valley AI to Lure Fighters",
-      "summary": "US technology firms have discovered that Russian military recruiters utilized domestic artificial intelligence and social media tools to attract foreign nationals into fighting in the ongoing conflict in Ukraine.",
+      "title": "Foreigners Lured to Ukraine Conflict Using US AI",
+      "summary": "US technology firms discovered that Russian recruiters were utilizing their artificial intelligence and social media tools to target and lure foreign nationals into fighting in the ongoing conflict in Ukraine.",
       "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "China Reports Trade Agreement With US on Semiconductor Cooperation",
-      "summary": "According to Chinese officials, President Donald Trump and Xi Jinping reached an agreement to cooperate on semiconductor exports. The development follows broader discussions and scrutiny surrounding the global tech and chip industry.",
+      "title": "Google Concedes on School AI Search Mandate",
+      "summary": "Following pressure from parents and an investigation by the Federal Trade Commission, Google has agreed to change its approach regarding compulsory artificial intelligence search tools in educational environments.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+    },
+    {
+      "cat": "World",
+      "title": "US and China Agree to Semiconductor Cooperation",
+      "summary": "Chinese officials stated that leaders from the United States and China agreed to cooperate on microchips, with the American president offering to export more semiconductors despite ongoing scrutiny surrounding executive leadership scandals.",
       "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg"
     },
     {
+      "cat": "Science",
+      "title": "Deep Space Startup Focuses on Exploration",
+      "summary": "While many aerospace companies and startups are rapidly pivoting toward military space applications and defense contracts, a select few deep space enterprises are continuing to prioritize traditional space exploration and scientific research.",
+      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg"
+    },
+    {
       "cat": "Tech",
-      "title": "Kansas Man Faces Potential Sanctions After Using ChatGPT in Airbnb Dispute",
-      "summary": "A Kansas resident who utilized ChatGPT to assist in a legal dispute against Airbnb now faces potential court sanctions. The controversy highlights the growing legal risks and complications associated with using artificial intelligence in formal disputes.",
+      "title": "Man Faces Legal Sanctions After Using ChatGPT",
+      "summary": "A Kansas man who successfully used ChatGPT to help him fight a dispute with Airbnb now faces potential legal sanctions and complications because of his reliance on artificial intelligence tools during the proceedings.",
       "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "FDA Approves Controversial Multi-Cancer Blood Test Amid Expert Concern",
-      "summary": "The FDA has approved an $800 blood test designed to screen for multiple types of cancer. Medical experts have voiced significant concerns regarding the accuracy of the test, highlighting the risks of both false positives and false negatives.",
+      "title": "FDA Approves Multi-Cancer Blood Test Amid Warnings",
+      "summary": "The Food and Drug Administration has approved an eight-hundred-dollar blood test designed to detect multiple cancers, though medical experts remain wary due to concerns regarding potential false positives and false negatives.",
       "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg"
     },
     {
       "cat": "World",
-      "title": "Texas Lawmakers Request Emergency Response for Screwworm Outbreak",
-      "summary": "Lawmakers in Texas are urging the federal government to implement an emergency response strategy akin to Operation Warp Speed to combat a sharp surge in parasitic screwworm flies, noting that cases have tripled since early November.",
+      "title": "Texas Requests Urgent Action on Screwworm Surge",
+      "summary": "Texas lawmakers have appealed to the federal government for an urgent response strategy as cases of parasitic screwworm flies have tripled across the region since the beginning of November, threatening livestock.",
       "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae-500x372.png"
     },
     {
       "cat": "Tech",
-      "title": "Wikipedia Faces Rising Infrastructure Costs Due to AI Data Scraping",
-      "summary": "The Wikimedia Foundation is experiencing sharply increased operational costs driven by massive hardware demands and heavy data scraping by AI systems. The organization must now pay significantly more to maintain its network of 2,500 servers.",
+      "title": "Wikipedia Faces Rising Costs from AI Scraping",
+      "summary": "The Wikimedia Foundation is experiencing significantly higher operational expenses for its thousands of servers due to surging hardware demand and intense data scraping pressures driven by external artificial intelligence systems.",
       "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
     },
     {
       "cat": "Tech",
-      "title": "Google DeepMind Announces Lyria 4 Music AI With Enhanced Controls",
-      "summary": "Google's DeepMind team has revealed Lyria 4, a new music generation artificial intelligence model. The company states the tool is designed to give creators greater expressive control over AI-generated audio compositions.",
+      "title": "Google DeepMind Announces Lyria 4 Music AI",
+      "summary": "Google's DeepMind team has announced the release of Lyria 4, a music generation artificial intelligence model designed to provide users with enhanced creative control and new avenues for musical expression.",
       "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
     },
     {
       "cat": "World",
-      "title": "Twenty-Four State Attorneys General Challenge Sports Betting Regulations",
-      "summary": "Attorneys general from 24 states have filed a legal challenge against the federal administration's policies on prediction markets. The coalition argues that federal regulators are overstepping their authority by attempting to govern sports gambling.",
+      "title": "States Challenge Federal Sports Gambling Rules",
+      "summary": "State attorneys general from twenty-four states have filed a legal challenge against the federal administration, arguing that prediction market regulators are improperly attempting to take control of sports betting laws.",
       "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Neanderthals Utilized Ocher to Process Reindeer Hides During Ice Age",
-      "summary": "Archaeological findings indicate that Neanderthal hunters during the last Ice Age used ocher as a material to help work and treat reindeer hides. The research highlights sophisticated material use for obtaining warm clothing.",
+      "title": "Neanderthals Used Ocher for Processing Hides",
+      "summary": "Archaeological findings indicate that Neanderthal hunters during the last Ice Age utilized ocher not just for symbolic purposes, but as a functional material to help process and work reindeer hides for warmth.",
       "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg"
     },
     {
+      "cat": "World",
+      "title": "US Senate Approves Ban on Chinese Vehicles",
+      "summary": "The United States Senate has approved the Connected Vehicle Security Act, following a similar legislative vote in the House of Representatives aimed at restricting cars manufactured by foreign Chinese automakers.",
+      "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+      "image": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg"
+    },
+    {
       "cat": "Tech",
-      "title": "New Lawsuit Claims Frontier AI Models Constitute 'Ultrahazardous Activity'",
-      "summary": "Major artificial intelligence developers, including OpenAI, Anthropic, Meta, and Google, have been named as defendants in a new lawsuit. The legal action argues that the deployment of frontier AI models amounts to an inherently dangerous activity requiring strict regulation.",
-      "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
-      "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg"
+      "title": "US Department of Justice Targeted in Cyberattack",
+      "summary": "The United States Department of Justice has officially confirmed that it suffered an artificial intelligence-powered cyberattack that successfully breached a legacy computer system which was already in the process of being decommissioned.",
+      "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg"
     }
   ]
 }
