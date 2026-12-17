@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:57:06.356973+00:00",
+  "generated_at": "2026-12-17T20:11:15.260519+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -83,5 +83,51 @@
       "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Brentford FC",
+      "away": "Newcastle United FC",
+      "prediction": "Newcastle's attacking firepower gives them the upper hand, but Brentford's resilient home record should make this an intensely competitive encounter."
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Fulham FC",
+      "prediction": "Fulham's technical quality in midfield will test Leeds, but high pressing from the hosts could force an entertaining, balanced clash."
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Hull City AFC",
+      "prediction": "Manchester City are expected to dominate possession and control the tempo, making them overwhelming favorites at the Etihad."
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Coventry City FC",
+      "prediction": "Bournemouth's top-flight intensity and organized attack should prove too strong for Coventry over ninety minutes."
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC",
+      "prediction": "Expect a high-scoring, high-tempo battle at Anfield, with Liverpool's dynamic frontline slightly edging Tottenham's aggressive attacking setup."
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "prediction": "Brighton's fluid possession and attacking structure at home will likely overwhelm a determined Ipswich side."
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "prediction": "This promises to be a physical, tightly contested match where set pieces and defensive discipline will decide the outcome."
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "prediction": "Crystal Palace boast superior Premier League experience, but Sunderland's passionate home crowd will make this a challenging fixture."
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "prediction": "Arsenal's structural cohesion and defensive solidity give them an advantage over Manchester United in this marquee clash."
+    }
+  ]
 }
