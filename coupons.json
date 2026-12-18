@@ -1,93 +1,29 @@
 {
-  "generated_at": "2026-12-17T21:57:16.218870+00:00",
+  "generated_at": "2026-12-18T04:43:28.514207+00:00",
   "coupons": [
     {
       "store": "eBay",
       "code": "VIPDEC2026SAVE8",
-      "desc": "C2G DisplayPort to HDMI, VGA, & DVI Adapter Converter",
-      "discount": "$16 off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/products/Cables-To-Go/C2-G-Display-Port-to-HDMI-VGA-DVI-Adapter-Converter/573632.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "HC6XPBR9",
-      "desc": "Rechargeable LED Flashlight",
-      "discount": "60% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Rechargeable-LED-Flashlight-for-10-free-shipping-w-Prime/22501043.html?iref=rss"
+      "desc": "Hoto 40-Piece Home Tool Set with LED Electric Screwdriver",
+      "discount": "Unknown",
+      "expires": 18,
+      "link": "https://www.dealnews.com/products/Hoto/Hoto-40-Piece-Home-Tool-Set-with-LED-Electric-Screwdriver/547645.html?iref=rss"
     },
     {
       "store": "eBay",
       "code": "VIPDEC2026SAVE8",
-      "desc": "Open-Box Vizio V4K65M-0804 65\" 4K HDR LED UHD Smart TV",
-      "discount": "$155 off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/products/Vizio/Vizio-V4-K65-M-08-65-4-K-HDR-LED-UHD-Smart-TV/483583.html?iref=rss"
+      "desc": "Jetson Arro Folding Electric Bike",
+      "discount": "Unknown",
+      "expires": 18,
+      "link": "https://www.dealnews.com/products/Jetson-Bike/Jetson-Arro-Folding-Electric-Bike/498051.html?iref=rss"
     },
     {
-      "store": "Walmart",
-      "code": "62BTQ7P5",
-      "desc": "Full Body Zero Gravity Shiatsu Recliner Electric Massage Chair",
-      "discount": "56% off",
+      "store": "MorningSave",
+      "code": "DEALNEWS",
+      "desc": "Tommy John Men's 360 Sport Micro Boxer Briefs 6-Pack",
+      "discount": "Free shipping",
       "expires": 5,
-      "link": "https://www.dealnews.com/Full-Body-Zero-Gravity-Shiatsu-Recliner-Electric-Massage-Chair-for-523-free-shipping/22486144.html?iref=rss"
-    },
-    {
-      "store": "WeShare Health",
-      "code": "SANTADEAL",
-      "desc": "WeShare Health Nonprofit Healthcare Sharing Membership",
-      "discount": "Up to 60% less",
-      "expires": 10,
-      "link": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-less-Apply-Free-149-Savings/22505380.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "APTDDFB1",
-      "desc": "WDFUT 11\" 128GB Android Tablet Bundle w/ Keyboard & Case",
-      "discount": "$60 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "PN5R933R",
-      "desc": "Women's Fleece Lined Thermal Tights",
-      "discount": "$14 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Womens-Fleece-Lined-Thermal-Tights-for-6-free-shipping-w-Prime/22501041.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "ANGELX2",
-      "desc": "Angel X2 700 GPD Tankless Reverse Osmosis System",
-      "discount": "22% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Angel-X2-700-GPD-Tankless-Reverse-Osmosis-System-for-256-free-shipping-w-Prime/22512372.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "HOLIDAY",
-      "desc": "adidas Terrex Anylander Rain.Rdy Hiking Shoes",
-      "discount": "37% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/adidas-Terrex-Anylander-Rain-Rdy-Hiking-Shoes-for-53-free-shipping/22512799.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "JGK15P2611",
-      "desc": "Jomgand K15 2500A Portable Car Battery Jump Starter",
-      "discount": "50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss"
-    },
-    {
-      "store": "adidas",
-      "code": "HOLIDAY",
-      "desc": "adidas Terrex Shoes & Clothing Deals",
-      "discount": "Extra 30% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/adidas-Terrex-Shoes-Clothing-Deals-Up-to-60-off-extra-30-off-Free-shipping/22512798.html?iref=rss"
+      "link": "https://www.dealnews.com/Tommy-John-Mens-360-Sport-Micro-Boxer-Briefs-6-Pack-for-25-free-shipping/22513141.html?iref=rss"
     },
     {
       "store": "Amazon",
@@ -98,41 +34,65 @@
       "link": "https://www.dealnews.com/products/Nelko/Nelko-2-in-1-Label-Maker-Sticker-Printer/569566.html?iref=rss"
     },
     {
-      "store": "adidas",
-      "code": "HOLIDAY",
-      "desc": "adidas Holiday Gifting Jersey Deals",
-      "discount": "Extra 30% off",
+      "store": "MorningSave",
+      "code": "DEALNEWS",
+      "desc": "Brookstone 10,000mAh 20W Power Bank 2-Pack",
+      "discount": "Free shipping",
       "expires": 5,
-      "link": "https://www.dealnews.com/adidas-Holiday-Gifting-Jersey-Deals-Up-to-60-off-extra-30-off-many-Free-shipping/22512778.html?iref=rss"
+      "link": "https://www.dealnews.com/Brookstone-10-000-m-Ah-20-W-Power-Bank-2-Pack-for-20-free-shipping/22513110.html?iref=rss"
+    },
+    {
+      "store": "MorningSave",
+      "code": "DEALNEWS",
+      "desc": "Hex Evolve Duffel Bag",
+      "discount": "Free shipping",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Hex-Evolve-Duffel-Bag-for-15-free-shipping/22513092.html?iref=rss"
+    },
+    {
+      "store": "WeShare Health",
+      "code": "SANTADEAL",
+      "desc": "Nonprofit Christian alternative to traditional health insurance membership",
+      "discount": "$149 savings",
+      "expires": 10,
+      "link": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-less-Apply-Free-149-Savings/22505380.html?iref=rss"
+    },
+    {
+      "store": "MorningSave",
+      "code": "DEALNEWS",
+      "desc": "Brookstone 10,000mAh 20W Power Bank 2-Pack",
+      "discount": "Free shipping",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Brookstone-10-000-m-Ah-20-W-Power-Bank-2-Pack-for-20-free-shipping/22513110.html?iref=rss-c142"
     },
     {
       "store": "eBay",
       "code": "VIPDEC2026SAVE8",
       "desc": "C2G DisplayPort to HDMI, VGA, & DVI Adapter Converter",
-      "discount": "$16 off",
-      "expires": 3,
+      "discount": "Unknown",
+      "expires": 18,
       "link": "https://www.dealnews.com/products/Cables-To-Go/C2-G-Display-Port-to-HDMI-VGA-DVI-Adapter-Converter/573632.html?iref=rss-c142"
     },
     {
       "store": "eBay",
       "code": "VIPDEC2026SAVE8",
       "desc": "Open-Box Vizio V4K65M-0804 65\" 4K HDR LED UHD Smart TV",
-      "discount": "$155 off",
-      "expires": 3,
+      "discount": "Unknown",
+      "expires": 18,
       "link": "https://www.dealnews.com/products/Vizio/Vizio-V4-K65-M-08-65-4-K-HDR-LED-UHD-Smart-TV/483583.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "JGK15P2611",
       "desc": "Jomgand K15 2500A Portable Car Battery Jump Starter",
-      "discount": "50% off",
+      "discount": "$25.97 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jomgand/Jomgand-K15-2500-A-Portable-Car-Battery-Jump-Starter/568067.html?iref=rss-c142"
     },
     {
       "store": "Vantrue",
       "code": "NEDASH45",
-      "desc": "Vantrue Nexus N5S 4-Channel Dash Cam Bundle w/ VP03 LTE",
+      "desc": "Vantrue Nexus N5S 4-Channel Dash Cam Bundle",
       "discount": "$290 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss-c142"
@@ -146,10 +106,18 @@
       "link": "https://www.dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss-c142"
     },
     {
+      "store": "Woot! An Amazon Company",
+      "code": "JINGLEBELLS",
+      "desc": "Extra 20% to 30% off Woot's daily deals",
+      "discount": "20% to 30% off",
+      "expires": 2,
+      "link": "https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss-c142"
+    },
+    {
       "store": "Amazon",
       "code": "Z4V4J7B8",
       "desc": "Portable Bluetooth Speaker and Torch Flame Lamp",
-      "discount": "40% off",
+      "discount": "$20 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Portable-Bluetooth-Speaker-and-Torch-Flame-Lamp-for-30-free-shipping-w-Prime/22512541.html?iref=rss-c142"
     },
@@ -165,57 +133,17 @@
       "store": "SEEKBOX",
       "code": "DEALNEWS",
       "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
+      "discount": "Unknown",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "0KIMGDWW",
-      "desc": "Rechargeable Video Walkie Talkies for Kids 2-Pack",
-      "discount": "$10.50 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "Open-Box Ultimea Poseidon D60 5.1 Soundbar",
-      "discount": "$69 off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Open-Box-Ultimea-Poseidon-D60-5-1-Soundbar-for-84-free-shipping/22509452.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "AliExpress Singles Day Sale",
-      "discount": "Up to 77% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
       "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "18HN5VJM9EBF",
-      "desc": "Memoket Gem Wearable AI Voice Recorder",
-      "discount": "$47 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Memoket/Memoket-Gem-Wearable-AI-Voice-Recorder/563722.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro 4K Streaming Device",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
@@ -226,52 +154,52 @@
       "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
     },
     {
-      "store": "Amazon",
-      "code": "OP3U5G3S",
-      "desc": "Jaszdot 32\" Touch Screen Kiosk",
-      "discount": "$630 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
-    },
-    {
       "store": "DigitalKeysBox",
       "code": "HOLIDAYOFFICE",
       "desc": "Microsoft Office Professional 2024 for Windows",
-      "discount": "74% off",
+      "discount": "Unknown",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "MACHOLIDAY26",
-      "desc": "Microsoft Office Standard 2024 Lifetime License for Mac",
-      "discount": "$37 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
+      "store": "XGIMI",
+      "code": "XGDEALN",
+      "desc": "XGIMI Elfin Flip 4K Holiday Edition RGB Triple Laser Projector",
+      "discount": "Unknown",
+      "expires": 3,
+      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "WINHOLIDAY26",
-      "desc": "Microsoft Windows 11 Pro Lifetime License",
-      "discount": "64% off",
+      "code": "DNBF3PC",
+      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "DNVSPRO26",
+      "desc": "Microsoft Visual Studio 2026 Professional",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Visual-Studio-2026-Professional-Lifetime-License-1-PC-for-30-digital-delivery/22411062.html?iref=rss-c39"
+    },
+    {
+      "store": "JQ Chess Studio",
+      "code": "DEALNEWS50",
+      "desc": "JQ Chess Studio for Windows",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "DNBUNDLE",
-      "desc": "Microsoft Office 2024 Professional Plus Bundle",
-      "discount": "50% off",
+      "desc": "Microsoft Office 2024 Professional Plus + Project + Visio Lifetime Bundle",
+      "discount": "Unknown",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "BF1299",
-      "desc": "Microsoft Windows 11 Pro + Office Professional 2024 Bundle",
-      "discount": "$24 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     }
   ]
 }
