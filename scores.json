@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:43:45.889959+00:00",
+  "generated_at": "2026-12-18T03:14:37.788256+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -81,53 +81,16 @@
       "utc_date": "2026-12-20T16:30:00Z",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-21T20:00:00Z",
+      "home_score": null,
+      "away_score": null
     }
   ],
-  "predictions": [
-    {
-      "home": "Brentford FC",
-      "away": "Newcastle United FC",
-      "prediction": "Newcastle's attacking firepower should give them the edge in a tightly contested match against a resilient Brentford side."
-    },
-    {
-      "home": "Leeds United FC",
-      "away": "Fulham FC",
-      "prediction": "Fulham's technical quality in midfield may help them counter Leeds' energetic high-pressing game at Elland Road."
-    },
-    {
-      "home": "Manchester City FC",
-      "away": "Hull City AFC",
-      "prediction": "Manchester City are heavy favorites to dominate possession and secure a comfortable home victory."
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Coventry City FC",
-      "prediction": "Bournemouth's top-flight experience and sharp home form should see them navigate past a determined Coventry side."
-    },
-    {
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
-      "prediction": "Expect a high-scoring thriller between two attack-minded teams, with Liverpool slightly favored at Anfield."
-    },
-    {
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "prediction": "Brighton's fluid possession-based style is likely to test Ipswich's defensive structure throughout the ninety minutes."
-    },
-    {
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
-      "prediction": "A physical, closely fought encounter is expected at the City Ground, where set-pieces could prove decisive."
-    },
-    {
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
-      "prediction": "Crystal Palace's transitional pace gives them an advantage against a passionate Sunderland team on home turf."
-    },
-    {
-      "home": "Arsenal FC",
-      "away": "Manchester United FC",
-      "prediction": "Arsenal will aim to control the tempo at the Emirates, while Manchester United look dangerous on counter-attacks."
-    }
-  ]
+  "predictions": []
 }
