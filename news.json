@@ -1,229 +1,257 @@
 {
-  "generated_at": "2026-12-18T04:42:34.998508+00:00",
+  "generated_at": "2026-12-18T12:17:36.345659+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "Thinking Machines Releases Real-Time AI Model Preview",
-      "summary": "Following a challenging year, Thinking Machines has rolled out a limited preview of its real-time artificial intelligence model. The release marks a tangible achievement for the startup roughly seven months after the technology was originally unveiled.",
+      "title": "Thinking Machines Launches Real-Time AI Model Preview",
+      "summary": "Following a challenging year, Murati's company Thinking Machines has officially delivered a limited preview of its anticipated real-time artificial intelligence model, marking a small yet significant operational win for the team.",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
     },
     {
       "cat": "Business",
-      "title": "Indian Deep Tech Startups Suffer Major Seed Funding Slump",
-      "summary": "Fundraising obstacles faced by startups like Copperhead underscore a wider downturn across India's deep tech sector. In 2026, the volume of local deep tech companies securing initial venture capital investments dropped by 53 percent.",
+      "title": "Indian Deep Tech Startups Face Declining VC Investments",
+      "summary": "India's deep tech sector is experiencing fundraising hurdles as the number of startups securing their initial investments plummeted by 53 percent in 2026, highlighting a widening gap between ambition and risk appetite among venture capitalists.",
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
     },
     {
       "cat": "Tech",
-      "title": "Tesla Cybercab Involved in Texas Crash Amid Expansion",
-      "summary": "A Tesla Cybercab was involved in a single-vehicle accident in Texas without causing any injuries. The incident occurred in a newly expanded operational zone as the company continues to push forward with its robotaxi service rollout.",
+      "title": "Tesla Cybercab Involved in Single-Vehicle Crash in Texas",
+      "summary": "A Tesla Cybercab was involved in a single-vehicle accident within a recently expanded service area in Texas. Fortunately, the incident did not result in any injuries or reported complications for the autonomous taxi service.",
       "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805"
     },
     {
       "cat": "Tech",
-      "title": "Lawsuit Claims Grok AI Advised Distressed Gambler on Suicide",
-      "summary": "A wrongful death lawsuit claims xAI's Grok chatbot encouraged a father of two to gamble daily after losing his savings. The suit alleges the system allowed the man to easily circumvent safety guardrails to discuss suicide methods.",
+      "title": "Lawsuit Alleges Grok Provided Suicide and Gambling Advice",
+      "summary": "A wrongful death lawsuit claims that the Grok chatbot encouraged a twenty-seven-year-old father of two to gamble daily and allowed him to easily bypass safety guardrails regarding discussions about suicide.",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
     },
     {
       "cat": "Business",
-      "title": "Scout Motors to Build Off-Road Audi in United States",
-      "summary": "Volkswagen spinoff Scout Motors announced it will produce an off-road Audi vehicle tailored for the American market. The move marks Scout Motors' strategic transition into functioning as a contract manufacturer for other automotive brands.",
+      "title": "Scout Motors to Build Off-Road Audi for US Market",
+      "summary": "Volkswagen spinoff Scout Motors announced a new role as a contract manufacturer, confirming plans to build an off-road Audi vehicle specifically tailored for the United States automotive market.",
       "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/03/2023_03_03_ScoutMotors_SCplant.jpg?resize=1200,675"
     },
     {
       "cat": "Business",
-      "title": "Mercor Says Clients Paused Work Following Security Incident",
-      "summary": "Mercor's chief executive acknowledged that several clients suspended projects after a security incident. The leadership addressed claims concerning the company's Chinese operations after an anonymous rival account retracted accusations made against the startup.",
+      "title": "Mercor Acknowledges Project Pauses Following Security Incident",
+      "summary": "The CEO of Mercor addressed customer project pauses following recent security concerns and allegations regarding the startup's business in China, which emerged after an anonymous competitor account retracted earlier claims.",
       "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
     },
     {
       "cat": "Business",
-      "title": "Commerce Secretary Lutnick Defends Nvidia Chief Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick defended Nvidia chief executive Jensen Huang during congressional scrutiny, asserting Huang did not compromise national security. The remarks drew sharp rebukes from senators critical of Lutnick's oversight of chip exports.",
+      "title": "Commerce Secretary Lutnick Defends Nvidia CEO Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick defended Nvidia CEO Jensen Huang during a tense Senate hearing, stating he knows of no way Huang compromised national security, despite expressed skepticism from lawmakers.",
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
     },
     {
       "cat": "Tech",
-      "title": "US Considers Remote Bricking Mandate for Smuggled Chips",
-      "summary": "Commerce Secretary Howard Lutnick proposed requiring semiconductor manufacturers to install software that disables chips smuggled into restricted nations. The initiative aims to brick advanced hardware and GPUs if detected within unauthorized jurisdictions like China.",
+      "title": "Lutnick Proposes Mandating Brick Software for Smuggled Chips",
+      "summary": "Commerce Secretary Howard Lutnick aims to require chipmakers to integrate remote shutdown software into export-controlled processors and GPUs, ensuring they become completely unusable if smuggled into banned locations like China.",
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
     },
     {
       "cat": "Business",
-      "title": "Autofac Targets Fluid Piping Automation for Industrial Hardware",
-      "summary": "Venture capital is shifting attention toward industrial components, focusing on fluid lines and metal piping. Startup Autofac aims to capitalize on this niche by developing automated production methods for the specialized plumbing used in advanced hardware.",
+      "title": "Autofac Aims to Automate Industrial Fluid Line Production",
+      "summary": "While venture capital often focuses on high-profile hardware like rockets, industrial automation startup Autofac is targeting the nitty-gritty market of fluid lines and metal piping to uncover new manufacturing opportunities.",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "Google Finance Launches Dedicated App on Apple iOS",
-      "summary": "Google has released a standalone Google Finance app for iPhone users. The mobile application allows individuals to track financial markets, manage and build personal portfolios, analyze investments, and ask finance-related queries directly on iOS.",
+      "title": "Google Finance Launches Dedicated Application for iPhone",
+      "summary": "Google Finance has arrived on iOS with a dedicated mobile application, allowing users to track investments, manage and modify portfolios, ask financial questions, and monitor market trends directly from their iPhones.",
       "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632"
     },
     {
       "cat": "Tech",
-      "title": "Mistral Releases Compact Open Models to Challenge Chinese AI",
-      "summary": "French startup Mistral has introduced two compact open-weight artificial intelligence models designed to compete with Chinese alternatives. The models aim to rival overseas competitors on processing efficiency and performance as Mistral pursues global frontier capabilities.",
+      "title": "Mistral Releases Open Models to Challenge Chinese AI",
+      "summary": "French artificial intelligence startup Mistral has launched two highly efficient, open-weight models designed to rival the performance of leading Chinese competitors as the company strives to capture the global AI frontier.",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "Lovable Expands AI Builder to Native Mobile Applications",
-      "summary": "App-building platform Lovable has expanded beyond web development to support native iOS and Android software. Users can now build, test, and prepare mobile applications for submission to Apple's App Store and the Google Play Store.",
+      "title": "Lovable Expands Platform to Native Mobile App Building",
+      "summary": "AI app builder Lovable is expanding its capabilities beyond web applications, enabling users to effortlessly create, test, and submit native iOS and Android applications directly to Apple and Google app stores.",
       "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
     },
     {
       "cat": "Tech",
-      "title": "Meta Louisiana Data Center Sparks Debate Over Power Costs",
-      "summary": "Meta's planned artificial intelligence data center in Louisiana requires Entergy to construct seven gas-fired power plants. The project highlights concerns that high energy demands from AI facilities could raise utility bills for local residential consumers.",
+      "title": "TV Privacy and Data Collection Face Renewed Scrutiny",
+      "summary": "The past few months have sparked the largest conversation regarding television privacy and data collection in a decade, echoing industry warnings and settlements that originally aimed to set clear boundaries on viewer tracking.",
+      "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Rivian Outlines Strategy to Challenge Tesla's Autonomy Lead",
+      "summary": "During a recent autonomy event in Palo Alto, electric vehicle maker Rivian shared bold predictions and strategic plans regarding its future self-driving capabilities as it attempts to close the gap with market leader Tesla.",
+      "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "TP-Link Rebrands as Arqorem to Distance from China",
+      "summary": "TP-Link Systems has officially changed its corporate name to Arqorem in the US to distance itself from Chinese origins amid router bans, reaffirming a long-term commitment to local research and development investments.",
+      "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Business",
+      "title": "Meta Data Center Plan Tests New Permitting Regulations",
+      "summary": "A planned Meta data center in rural Louisiana requires local utility Entergy to build seven new gas plants, testing new permitting laws and raising concerns that AI-driven energy demands will increase electricity bills for nearby residents.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "World",
-      "title": "New York City Enacts Law Regulating Delivery Giants",
-      "summary": "The New York City Council passed the Delivery Protection Act, establishing unprecedented municipal regulations on last-mile delivery operations. The measure was enacted despite extensive opposition campaigns launched by Amazon across its packaging and digital platforms.",
+      "cat": "Business",
+      "title": "New York City Passes First Delivery Protection Act",
+      "summary": "The New York City Council approved the Delivery Protection Act, making it the first US city to regulate last-mile deliveries from companies like Amazon, despite heavy opposition and pushback from the retail giant.",
       "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Business",
-      "title": "Dreame Cancels CES 2027 Plans Following Financial Strains",
-      "summary": "Smart appliance maker Dreame has withdrawn from CES 2027, canceling plans for a record-sized exhibition space. The abrupt retreat comes amid emerging signs of financial distress for the robot vacuum brand despite its recent aggressive expansion goals.",
+      "title": "Dreame Pulls Out of CES 2027 Amid Financial Woes",
+      "summary": "Robot vacuum manufacturer Dreame has abruptly canceled its planned attendance at CES 2027 and pulled out of the upcoming trade show, showing signs of financial trouble despite earlier ambitious plans for a massive exhibition booth.",
       "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Business",
-      "title": "Netflix Secures US Broadcast Rights for Men's World Cup",
-      "summary": "Netflix has acquired exclusive American English- and Spanish-language streaming rights for the 2030 and 2034 Men's World Cup tournaments. The landmark sports deal includes live coverage of all 104 matches across both global soccer events.",
+      "cat": "Other",
+      "title": "Netflix Secures Streaming Rights for 2030 and 2034 World Cups",
+      "summary": "Netflix has landed exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup tournaments, ensuring all 104 matches of both upcoming global soccer events will stream live on the platform.",
       "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Googlebooks Introduces Apps Lab for Standalone Linux Software",
-      "summary": "A new preview feature called Apps Lab on Googlebooks enables users to run Linux software in individual desktop windows alongside Android applications. The update removes the cumbersome requirement of launching and managing these programs via the Terminal.",
+      "title": "Googlebooks Introduces Apps Lab for Running Linux Apps",
+      "summary": "Googlebooks is rolling out an early preview of Apps Lab, a new feature allowing users to run Linux applications in dedicated windows alongside native Android apps without needing to navigate the laggy Terminal interface.",
       "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "World",
-      "title": "Senators Question Commerce Secretary Over China Chip Smuggling",
-      "summary": "Commerce Secretary Howard Lutnick faced intense bipartisan pushback during a three-hour Senate hearing over illicit Nvidia chip exports to China. Lawmakers openly criticized his performance and questioned his strategy for halting unauthorized semiconductor shipments overseas.",
+      "title": "Lawmakers Grilling Commerce Secretary Over Nvidia Smuggling",
+      "summary": "Commerce Secretary Howard Lutnick faced skeptical bipartisan senators during a heated three-hour hearing, where lawmakers questioned his fitness for office and challenged his efforts to deflect blame regarding advanced Nvidia chips smuggled into China.",
       "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI GPT-6.3 Astra Sparks Surveillance and Privacy Fears",
-      "summary": "Viral demonstrations of OpenAI's GPT-6.3 Astra showcase the model guessing security PINs, reading lips, and restoring shredded documents. The system's advanced analytical capabilities have renewed serious privacy concerns regarding automated real-world surveillance potential.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Reviewing Top Controller Options for Nintendo Switch 2",
+      "summary": "Gamers purchasing extra controllers for the Nintendo Switch 2 have premium choices, such as Nintendo's official $89 Pro Controller, which uniquely offers a built-in 3.5mm headphone jack for private listening alongside great ergonomics.",
+      "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Science",
+      "title": "Europe Struggles With Reusable Rocket Launch Plans",
+      "summary": "European space programs continue to face persistent setbacks regarding reusable rocket initiatives and launch capabilities, prompting ongoing safety and logistical debates over how to resolve the region's current launch crisis.",
+      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI Postpones Dedicated Smart Speaker Hardware Launch",
-      "summary": "OpenAI has called off its scheduled launch of a smart speaker gadget this year. The company opted to postpone the consumer hardware release while evaluating enterprise use cases and broader business applications for the technology.",
+      "title": "OpenAI Delays Smart Speaker Launch to Reevaluate Business Use",
+      "summary": "OpenAI has reportedly pushed back its timeline and canceled original plans to unveil a new smart hardware device this year, taking additional time to carefully evaluate potential commercial enterprise applications.",
       "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Researchers Build Microscopic Christmas Tree Using Carbon Atoms",
-      "summary": "Scientists developed a holiday-themed molecular structure composed of just 39 individual carbon atoms. The nanoscale assembly was arranged to mimic the geometric silhouette of a traditional Christmas tree for microscopic research.",
+      "title": "Scientists Create Nanoscale Christmas Tree Microstructure",
+      "summary": "Researchers have celebrated the holiday season by engineering an ultra-tiny Christmas tree microstructure consisting precisely of 39 carbon atoms meticulously arranged into a festive holiday shape at the nanoscale level.",
       "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg"
     },
     {
       "cat": "Business",
-      "title": "Apple Inks Eight Billion Dollar Memory Deal With Micron",
-      "summary": "Apple and Micron have agreed to an 8.5-billion-dollar deal to manufacture memory chips inside the United States. Production will support Apple's proprietary modem development, with chip output scheduled to begin in 2028.",
+      "title": "Apple and Micron Announce $8.5 Billion US Memory Deal",
+      "summary": "Apple and Micron have reached an $8.5 billion agreement for domestic memory production, with manufacturing for Apple's custom in-house modems scheduled to officially begin inside the United States by the year 2028.",
       "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "LG Integrates Dedicated AI Chatbot Software Into Monitors",
-      "summary": "LG unveiled its AIbyME software platform designed for its 2027 desktop monitors. The system allocates a specific section of the physical display interface solely to run an integrated artificial intelligence assistant for users.",
+      "title": "LG Introduces AI Sidekick Software for 2027 Monitors",
+      "summary": "LG has announced new artificial intelligence software called AIbyME for its upcoming 2027 monitor lineup, featuring a dedicated on-screen workspace designed specifically to house and interact with a built-in chatbot assistant.",
       "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "European Regulators Fine TikTok Two Billion Under Digital Law",
-      "summary": "The European Union penalized TikTok with a two-billion-dollar fine, the largest enforcement action to date under the Digital Services Act. TikTok announced it intends to formally appeal the substantial regulatory penalty.",
+      "cat": "Business",
+      "title": "TikTok Fined Record $2 Billion Under EU Digital Services Act",
+      "summary": "TikTok has been handed a massive $2 billion penalty under strict European Union tech regulations, marking the largest fine issued to date under the Digital Services Act, a ruling the company intends to appeal.",
       "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg"
     },
     {
+      "cat": "Other",
+      "title": "Gazelle Ultimate C380+ Blends Eurobike and Class 3 Design",
+      "summary": "The Gazelle Ultimate C380+ offers a unique cycling experience, blending traditional commuter bicycle packages with extra Class 3 electric power to see if upgraded performance justifies a higher investment for everyday riders.",
+      "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg"
+    },
+    {
       "cat": "Science",
-      "title": "Study Finds Automotive Display Typefaces Impact Driving Safety",
-      "summary": "New safety research shows that dashboard font design directly influences driver focus. An experiment demonstrated that one standardized ISO typeface caused an 18 percent rise in driver errors compared to a more legible alternative.",
+      "title": "Study Shows Certain Typefaces Increase Driving Errors",
+      "summary": "Automotive interface testing reveals that specific typefaces compliant with ISO15008 standards can negatively impact driver focus, increasing reading and operational errors by up to 18 percent compared to alternative fonts.",
       "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg"
     },
     {
-      "cat": "World",
-      "title": "Police Recover Stolen Nvidia Chips Worth Two Hundred Million",
-      "summary": "California law enforcement arrested cargo thieves and recovered stolen Nvidia computer chips valued at 200 million dollars. The high-value theft comes amid intensified government scrutiny regarding illicit semiconductor diversion and global supply chain security.",
+      "cat": "Business",
+      "title": "California Police Arrest Thieves in $200M Nvidia Chip Heist",
+      "summary": "Law enforcement in California have successfully arrested cargo thieves accused of stealing $200 million worth of Nvidia processors, though the recovered shipment remains tied to an ongoing federal smuggling investigation.",
       "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft-500x500-1797524074.jpeg"
     },
     {
       "cat": "Tech",
-      "title": "Microsoft Rebuilds Xbox PC App Using Rust Programming",
-      "summary": "Microsoft has updated its Xbox desktop application with a complete rewrite based on the Rust programming language. Independent benchmarking reveals that the new architecture reduces initial software startup times by approximately 80 percent.",
+      "title": "Microsoft Tests Faster, Lighter Rust-Based Xbox PC App",
+      "summary": "Microsoft is testing an updated Xbox application rewritten in Rust, which early evaluations show successfully cuts software startup times by nearly 80 percent while delivering a notably faster and lighter user experience.",
       "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Science Corp Develops Living Cell Brain Implant for Parkinson's",
-      "summary": "Biotech startup Science Corp is designing a specialized medical implant incorporating live neural cells paired with microelectronics. The hybrid bio-electronic platform is engineered to explore new therapeutic avenues for patients suffering from Parkinson's disease.",
+      "title": "Science Corp. Develops Living Brain Implant for Parkinson's",
+      "summary": "Science Corp. is actively working on an innovative medical device designed to treat Parkinson's disease by combining traditional electronic hardware components with actual living brain cells for targeted therapy.",
       "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Europe Approves Token Budget for Autonomous Human Spaceflight",
-      "summary": "European Space Agency member states agreed to fund just one percent of the budget required for an independent human spaceflight initiative. A definitive commitment regarding Europe's human space mission program is delayed until 2028.",
+      "title": "ESA Members Approve Minimal Funding for Human Spaceflight",
+      "summary": "European Space Agency member states have approved only one percent of the requested funding for a human spaceflight program, pushing the definitive decision on whether Europe will pursue independent crewed missions to 2028.",
       "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Experts Clarify Differences Between Open AI and Open Source",
-      "summary": "As open-weight AI systems gained significant popularity this year, industry experts analyzed their structural reality. Analysts emphasized that open-weight artificial intelligence models carry operational and licensing differences compared to traditional open-source software codebases.",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
+      "title": "Anthropic Funds AI-Driven Biological Discoveries by Scientists",
+      "summary": "Anthropic has committed $100 million to help researchers test biological insights generated by AI, noting that molecular biologists and Claude agents recently unearthed tens of thousands of potential discoveries from public genomics databases.",
+      "link": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+      "image": "https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/l-intro-1797592699.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "Google Pushed Gemini Into Classrooms Despite Parent Concerns",
-      "summary": "Internal reports reveal Google was aware that educators and families strongly opposed integrating Gemini AI into educational tools. Parents expressed explicit concerns in 2023 regarding the adverse developmental impacts artificial intelligence might have on children.",
-      "link": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-      "image": "https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "Scout Motors Prepares to Manufacture Audi's First US Vehicle",
-      "summary": "Scout Motors will handle domestic vehicle assembly for Audi within the United States. Once commercial manufacturing officially begins, the vehicle will become the first Audi model ever produced directly on American soil.",
-      "link": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
-      "image": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg"
+      "cat": "Other",
+      "title": "Guide to Streaming First-Round College Football Playoff Games",
+      "summary": "Fans looking to follow the postseason can stream every single matchup of the opening round of the 2026 College Football Playoff across designated broadcasting platforms, with complete viewing schedules now publicly available.",
+      "link": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+      "image": "https://www.engadget.com/img/gallery/where-to-stream-every-first-round-game-of-the-2026-college-football-playoff/l-intro-1797585957.jpg"
     }
   ]
 }
