@@ -1,74 +1,58 @@
 {
-  "generated_at": "2026-12-19T04:34:18.860254+00:00",
+  "generated_at": "2026-12-19T11:45:09.525844+00:00",
   "coupons": [
-    {
-      "store": "Costco",
-      "code": "NEWMBR26",
-      "desc": "Get a $45 Digital Costco Shop Card for free when joining as a new Gold Star member.",
-      "discount": "Free $45 card",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card/22515638.html?iref=rss"
-    },
     {
       "store": "Kohl's",
       "code": "TAKE25OFF",
-      "desc": "Extra 25% off select styles during the Last-Minute Holiday Savings Blitz Sale.",
+      "desc": "Extra 25% off last-minute gifts at Kohl's, stacking with existing holiday discounts.",
       "discount": "25% off",
-      "expires": 2,
-      "link": "https://www.dealnews.com/Kohls-Last-Minute-Holiday-Savings-Blitz-Sale-Up-to-50-off-free-shipping-w-49/22515831.html?iref=rss"
-    },
-    {
-      "store": "Overstock",
-      "code": "RUG20OFF",
-      "desc": "Extra 20% off select SAFAVIEH rugs during Overstock's top-rated picks event.",
-      "discount": "20% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Overstock-Top-Rated-Picks-Up-to-50-off-free-shipping-w-50/22516583.html?iref=rss"
+      "link": "https://www.dealnews.com/Kohls-Last-Minute-Holiday-Savings-Blitz-Sale-Up-to-50-off-extra-25-off-free-shipping-w-49/22515831.html?iref=rss"
     },
     {
-      "store": "Overstock",
-      "code": "RUG20OFF",
-      "desc": "Save with an extra 20% off on the SAFAVIEH Lyndhurst Laquita rug.",
-      "discount": "20% off",
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Get Nike Men's Ava Edge Shoes for $64 using promo code.",
+      "discount": "25% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Nike-Mens-Ava-Edge-Shoes-for-64-free-shipping/22500917.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Get Nike Men's Ava X Shoes for $49 using promo code.",
+      "discount": "25% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Nike-Mens-Ava-X-Shoes-for-49-free-shipping-w-50/22500305.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Extra 25% off apparel, shoes, and accessories in the Finish Strong Sale.",
+      "discount": "25% off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Nike-Finish-Strong-Sale-Up-to-60-off-extra-25-off-free-shipping-w-50/22497458.html?iref=rss"
+    },
+    {
+      "store": "Woot",
+      "code": "SECURITY",
+      "desc": "Get the Ring Floodlight Cam Wired Pro for $65 with promo code.",
+      "discount": "$20 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/SAFAVIEH-Lyndhurst-Laquita-Traditional-53-x-76-Rug-for-77-free-shipping-w-50/22516582.html?iref=rss"
+      "link": "https://www.dealnews.com/Ring-Floodlight-Cam-Wired-Pro-2-K-for-65-free-shipping-w-Prime/22519210.html?iref=rss"
     },
     {
-      "store": "Overstock",
-      "code": "RUG20OFF",
-      "desc": "Extra 20% off select rugs during the Overstock Rugs Flash Sale.",
-      "discount": "20% off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get the SeekBox S3 Pro streaming box for $159 using promo code.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Overstock-Rugs-Flash-Sale-Up-to-70-off-free-shipping-w-50/22516577.html?iref=rss"
-    },
-    {
-      "store": "Wolverine",
-      "code": "SAVEBIG",
-      "desc": "Save on Wolverine Floorhand 6\" steel toe work boots using the promo code.",
-      "discount": "Savebig",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Wolverine-Mens-Floorhand-Waterproof-Steel-Toe-6-Work-Boot-for-88-free-shipping-w-75/22516561.html?iref=rss"
-    },
-    {
-      "store": "Wolverine",
-      "code": "SAVEBIG",
-      "desc": "Take up to 30% off select styles during the Wolverine Buy More Save More Sale.",
-      "discount": "Up to 30% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Wolverine-Buy-More-Save-More-Sale-Up-to-30-off-free-shipping-w-75/22516560.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "INBKK3OS",
-      "desc": "Get the Nelko 2-in-1 Label Maker & Sticker Printer for just $21 with an exclusive coupon.",
-      "discount": "15% off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/products/Nelko/Nelko-2-in-1-Label-Maker-Sticker-Printer/569566.html?iref=rss"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "ROAX4YYI",
-      "desc": "Save $22 on the Anytiti 60W 24V Dimmable LED Driver with coupon code.",
+      "desc": "Apply coupon code for a savings of $22 on Anytiti LED Driver.",
       "discount": "$22 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss-c142"
@@ -76,7 +60,7 @@
     {
       "store": "Samsung",
       "code": "PAYPAL75",
-      "desc": "Take $75 off the unlocked Samsung Galaxy Z Fold8 Ultra 256GB foldable smartphone.",
+      "desc": "Save $75 on the 256GB Galaxy Z Fold8 Ultra with promo code.",
       "discount": "$75 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Ultra-256-GB-Foldable-Smartphone-Up-to-875-off-w-trade-in-free-shipping/22516336.html?iref=rss-c142"
@@ -84,95 +68,55 @@
     {
       "store": "Amazon",
       "code": "0KIMGDWW",
-      "desc": "Save $10.50 on the Rechargeable Video Walkie Talkies for Kids 2-Pack.",
+      "desc": "Apply coupon code for a savings of $10.50 on kids walkie talkies.",
       "discount": "$10.50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
     },
     {
-      "store": "Woot",
-      "code": "JINGLEBELLS",
-      "desc": "Extra 30% off for new customers and 20% off for returning customers on daily deals.",
-      "discount": "Up to 30% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Woot-Daily-Deals-Promo-Code-Extra-20-to-30-off-free-shipping-w-Prime/22508490.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "USAFF58",
-      "desc": "Get the Eco-Worthy solar panel and power station bundle for $624.",
-      "discount": "Extra savings",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Eco-Worthy-195-W-Monocrystalline-Solar-Panel-2048-Wh-Li-Fe-PO4-2400-W-Power-Station-for-624-free-shipping/22516052.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "896M5CR7",
-      "desc": "Save $10 on the AI Voice Recorder and Note Taker with unlimited transcription.",
-      "discount": "$10 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/AI-Voice-Recorder-and-Note-Taker-w-Unlimited-Transcription-for-49-free-shipping/22515991.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "SXFVY7LM",
-      "desc": "Save $25 on the 4K Digital Vlogging Camera with 32GB memory card and 2 batteries.",
-      "discount": "$25 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/4-K-Digital-Vlogging-Camera-with-32-GB-Memory-Card-and-2-Batteries-for-25-free-shipping-w-Prime/22515969.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
+      "store": "SeekBox",
       "code": "DEALNEWS",
-      "desc": "Get the SeekBox S3 Pro Android 4K Streaming Box for $159.",
-      "discount": "Special price",
+      "desc": "Get the SeekBox S3 Pro streaming device for $159 with coupon code.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
     },
     {
-      "store": "Amazon",
-      "code": "B0B1LWIH",
-      "desc": "Save $8 on the 12-Outlet 1050J Surge Protector Power Strip with 4 USB Ports.",
-      "discount": "$8 off",
+      "store": "Woot",
+      "code": "APPLETEN",
+      "desc": "Get an extra 10% off already-discounted Apple iPads and MacBooks at Woot.",
+      "discount": "10% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/12-Outlet-1050-J-Surge-Protector-Power-Strip-with-4-USB-Ports-for-12-free-shipping-w-Prime/22515963.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Apple-iPads-Mac-Books-Deals-at-Woot-Up-to-31-off-extra-10-off-free-shipping-w-Prime/22519099.html?iref=rss-c39"
     },
     {
-      "store": "Samsung",
-      "code": "PAYPAL75",
-      "desc": "Take $75 off orders of $750 or more on the Unlocked Samsung Galaxy S26 Smartphone.",
-      "discount": "$75 off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-S26-Smartphone-Up-to-570-off-w-trade-in-free-shipping/22515771.html?iref=rss-c142"
-    },
-    {
-      "store": "DigitalKeysBox",
-      "code": "HOLIDAYOFFICE",
-      "desc": "Microsoft Office Professional 2024 for Windows with 10 templates for $13.",
-      "discount": "Special price",
+      "store": "XGIMI",
+      "code": "XGDEALN",
+      "desc": "Get the XGIMI Elfin Flip 4K projector for $789 with promo code.",
+      "discount": "$210 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
     },
     {
       "store": "Amazon",
       "code": "OP3U5G3S",
-      "desc": "Save $630 on the Jaszdot 32\" Touch Screen Kiosk with coupon code.",
+      "desc": "Apply coupon code for a savings of $630 on Jaszdot Touch Screen Kiosk.",
       "discount": "$630 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
     },
     {
-      "store": "XGIMI",
-      "code": "XGDEALN12",
-      "desc": "Get the XGIMI Horizon 20 Pro Holiday Edition 4K Projector for $1,569.",
-      "discount": "Special price",
-      "expires": 1,
-      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss-c39"
+      "store": "Digitalkeysbox",
+      "code": "DNBF3PC",
+      "desc": "Get Microsoft Office Standard 2024 for 3 PCs for $13.99 with promo code.",
+      "discount": "90% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
       "store": "Amazon",
       "code": "APTDDFB1",
-      "desc": "Save $60 on the WDFUT 11\" 128GB Android Tablet Bundle with keyboard and case.",
+      "desc": "Apply coupon code for a savings of $60 on WDFUT Android Tablet Bundle.",
       "discount": "$60 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
@@ -180,26 +124,34 @@
     {
       "store": "Digitalkeysbox",
       "code": "WINHOLIDAY26",
-      "desc": "Upgrade to Microsoft Windows 11 Pro for just $8.99 using promo code at checkout.",
+      "desc": "Upgrade your PC to Windows 11 Pro for $8.99 with promo code.",
       "discount": "64% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "MACHOLIDAY26",
-      "desc": "Get Microsoft Office Standard 2024 for Mac for just $12.99.",
+      "code": "DNBUNDLE",
+      "desc": "Get three professional Microsoft software products in one bundle for $16.99.",
       "discount": "Special price",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Get Microsoft Office Standard 2024 for 3 Windows PCs for $13.99.",
+      "code": "HOLIDAYOFFICE",
+      "desc": "Get Microsoft Office Professional 2024 for Windows for $12.99 with promo code.",
+      "discount": "74% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "MACHOLIDAY26",
+      "desc": "Get Microsoft Office Standard 2024 for Mac for $12.99 using promo code.",
       "discount": "Special price",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
     }
   ]
 }
