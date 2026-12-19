@@ -1,138 +1,103 @@
 {
-  "generated_at": "2026-12-19T16:47:36.831401+00:00",
+  "generated_at": "2026-12-19T21:02:17.947563+00:00",
   "articles": [
     {
-      "cat": "Other",
-      "title": "Manchester City Midfield Evolution",
-      "summary": "BBC Sport examines the changing tactical profiles of Manchester City's number ten role, specifically analyzing the different qualities that Enzo Fernandez and Rayan Cherki bring to the team's midfield setup.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg"
+      "cat": "Match Report",
+      "title": "Gakpo scores twice as Liverpool defeat Tottenham 2-1",
+      "summary": "Cody Gakpo scored two goals to lead Liverpool to a hard-fought 2-1 victory over Tottenham Hotspur at Anfield. The crucial win lifts Liverpool into third place in the Premier League table, keeping the pressure on the teams at the very top of the standings after a tightly contested encounter.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "cat": "Transfer",
-      "title": "Mourinho Rules Out Endrick Exit",
-      "summary": "Real Madrid manager Jose Mourinho has stated that Endrick's chances of leaving the club have only diminished following the young striker's public request to depart during the current transfer window.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg"
+      "cat": "Match Report",
+      "title": "Haaland double gives Manchester City win over Hull City",
+      "summary": "Erling Haaland scored either side of half-time to secure a 2-1 victory for Manchester City against Hull City at the Etihad Stadium. The win represents only City's second Premier League victory in two months, moving them to within three points of league leaders Arsenal.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Barnes scores twice as Newcastle beat 10-man Brentford",
+      "summary": "Harvey Barnes scored two goals as Newcastle United came from behind to secure an impressive 4-1 victory against 10-man Brentford at the Gtech Community Stadium in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Calvert-Lewin scores two as Leeds defeat Fulham",
+      "summary": "Dominic Calvert-Lewin scored twice to help Leeds United secure a comfortable 3-0 victory against 10-man Fulham at Elland Road. The win moves Leeds up into fifth place in the Premier League table.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Coventry secure late draw to extend Bournemouth winless run",
+      "summary": "Substitute Tatsuhiro Sakamoto scored an 89th-minute equaliser to earn Coventry City a 1-1 away draw against Bournemouth. The result extends Marco Rose's side's winless streak to six matches across all competitions.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg"
     },
     {
       "cat": "Other",
-      "title": "Celtic Goalkeeping Uncertainty",
-      "summary": "As a crucial and potentially season-defining period approaches for Celtic, BBC Scotland takes a closer look at the ongoing uncertainty surrounding the club's current goalkeeping situation.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7cec/live/e1c66f00-f964-11f1-86f1-6bc2a33d8627.jpg"
+      "title": "Rotherham United sack manager Alex Bruce",
+      "summary": "League Two strugglers Rotherham United have dismissed manager Alex Bruce after he spent less than five months in charge of the club.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png"
     },
     {
       "cat": "Rumor",
-      "title": "Chiesa Seeks Serie A Return",
-      "summary": "Federico Chiesa is reportedly looking for a way out of Liverpool to secure a return to Serie A. Meanwhile, Real Madrid hope to finalize a deal for JJ Gabriel, and midfielder Bruno Fernandes is attracting interest from multiple European clubs.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png"
-    },
-    {
-      "cat": "Other",
-      "title": "Premier League Suicide Prevention Campaign",
-      "summary": "All twenty Premier League clubs are actively participating in the league's Together Against Suicide campaign this season, joining forces with people across football who share a vital mission to help save lives.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png"
-    },
-    {
-      "cat": "Other",
-      "title": "Netflix Secures World Cup Broadcast Deal",
-      "summary": "BBC Sport reports on Netflix's massive 3.1 billion pound agreement to broadcast the men's World Cup tournaments in 2030 and 2034 within the United States.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg"
+      "title": "Watkins attracts Premier League interest in Sunday gossip",
+      "summary": "Ollie Watkins could be handed a potential route back to the Premier League. Meanwhile, Manchester United are actively assessing various left-back options, and Dominik Szoboszlai is reportedly considering his long-term future at Liverpool among other transfer developments.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png"
     },
     {
       "cat": "Match Report",
-      "title": "Bayern Defeat Werder Bremen",
-      "summary": "Goals from Diaz and Upamecano helped Bayern Munich secure a comfortable home victory over Werder Bremen, successfully concluding their footballing commitments for the year 2026 in the Bundesliga.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "cat": "Injury",
-      "title": "Frank Highlights Player Welfare Concerns",
-      "summary": "Crystal Palace manager Thomas Frank expressed frustration and anger regarding his team's fixture schedule after they advanced to the EFL Cup semi-finals, bringing written notes to a press conference to emphasize growing concerns about player welfare.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Chelsea Reach Champions League Quarter-Finals",
-      "summary": "Goals from teenagers Nelly Las and Lola Brown powered Chelsea to a convincing 4-0 victory over Belgian champions OH Leuven, securing the club's qualification for the quarter-finals of the Women's Champions League.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b9be/live/1df14f50-f9fa-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Russo Hat-Trick as Arsenal Thrash Inter",
-      "summary": "Alessia Russo scored a brilliant hat-trick as Arsenal secured a dominant victory against Inter Milan in Italy. Despite the emphatic win, the English side must settle for a place in the Women's Champions League knockout play-offs.",
-      "link": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a7c/live/f082dbf0-fa0e-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Man City Beat Austria Vienna",
-      "summary": "Manchester City defeated Austria Vienna 3-0 in their final league phase fixture. However, due to results elsewhere, they missed out on automatic qualification and must now navigate a two-legged play-off to reach the Champions League last eight.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6016/live/6661d0b0-f9fb-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Newcastle Hit Four Past Brentford",
-      "summary": "Newcastle came from behind to thrash ten-man Brentford 4-1 after Caoimhin Kelleher was sent off in the 31st minute. The impressive away win helps Newcastle pull level on points with their opponents and firmly eases any lingering relegation anxiety.",
-      "link": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/fd22351dd3bb9b6ea78430777fd59bdf543d39fd/84_8_1623_1298/master/1623.jpg?width=1000&quality=85&auto=format&fit=max&s=f1f086250489675455784ae02c4b5985"
-    },
-    {
-      "cat": "Match Report",
-      "title": "West Ham End Away-Day Blues",
-      "summary": "West Ham secured a 2-0 victory away against Birmingham City to end their poor run on the road. Konstantinos Mavropanos scored his eighth league goal of the season alongside a debut strike from Josh Ajala.",
+      "title": "Championship roundup: Boro lead and Burnley draw with Stoke",
+      "summary": "Burnley fought back from two goals down to secure an entertaining 3-3 draw with Stoke City at Turf Moor. Elsewhere in the Championship, Middlesbrough claimed a narrow 1-0 victory over Portsmouth to reach the top of the standings.",
       "link": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
-      "image": "https://i.guim.co.uk/img/media/d8b5e953be503bfc5fc98e64fef74207402e4f61/151_0_4031_3225/master/4031.jpg?width=1000&quality=85&auto=format&fit=max&s=9046e4f773d99c149920c188bc0a3229"
+      "image": "https://i.guim.co.uk/img/media/13b0986ffe250ac9f97c89bac8d6b545dc0e2df9/749_249_3332_2665/master/3332.jpg?width=1000&quality=85&auto=format&fit=max&s=fe87fc36fbb3af8f1071b99aa5e6e43d"
     },
     {
       "cat": "Match Report",
-      "title": "Earps Saves Penalty in Lionesses Win",
-      "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in just four days to help London City Lionesses secure a 1-0 victory over Aston Villa, with Jana Fernandez scoring the winning goal in the second half.",
+      "title": "Leverkusen go top of Bundesliga after beating Frankfurt",
+      "summary": "Bayer Leverkusen cruised to a 4-1 victory over 10-man Eintracht Frankfurt to claim top spot in the Bundesliga table. The victory marks their sixth consecutive league win, moving them one point ahead of Borussia Dortmund after 31 matches.",
+      "link": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+      "image": "https://i.guim.co.uk/img/media/cece218c9fc145e094acbd83bc1827d9fe5cc156/1093_345_3326_2661/master/3326.jpg?width=1000&quality=85&auto=format&fit=max&s=3aa56f9afdae81aaa92a38f3962753a9"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Mary Earps saves penalty as London City defeat Villa",
+      "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in four days to help London City Lionesses secure a narrow 1-0 away victory against Aston Villa. Jana Fern\u00e1ndez scored the decisive goal with a header in the second half.",
       "link": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
       "image": "https://i.guim.co.uk/img/media/45a8db9e834af52b693a146f0796ecc3bca0f360/80_0_2250_1800/master/2250.jpg?width=1000&quality=85&auto=format&fit=max&s=fb63f2ed565496fa8183c96e8cde6425"
     },
     {
+      "cat": "Match Report",
+      "title": "Falkirk secure thrilling comeback draw at St Mirren",
+      "summary": "Falkirk substitutes Ross MacIver and Ethan Laidlaw both scored to secure manager John McGlynn a thrilling 2-2 comeback draw away at St Mirren on the occasion of his 65th birthday.",
+      "link": "https://www.skysports.com/football/st-mirren-vs-falkirk/report/558446",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ethan-laidlaw-falkirk_7437730.jpg?20261219180458"
+    },
+    {
+      "cat": "Match Report",
+      "title": "St Johnstone earn late draw against Hibernian",
+      "summary": "Cheick Diabate scored a crucial stoppage-time goal to earn St Johnstone a dramatic point as the visitors completed a stunning fightback to leave Hibernian stunned.",
+      "link": "https://www.skysports.com/football/hibernian-vs-st-johnstone/report/558443",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-cheick-diabate-st-johnstone_7437754.jpg?20261219181436"
+    },
+    {
       "cat": "Other",
-      "title": "Schlager Emphasizes Mental Training",
-      "summary": "Nottingham Forest midfielder Xaver Schlager has opened up about his humble lifestyle and low-key personality off the pitch, emphasizing that players should train their minds just as rigorously as they condition their bodies.",
-      "link": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-      "image": "https://i.guim.co.uk/img/media/46a8675b00738c5ed35a6f7624a3721c3501f746/681_0_6830_5464/master/6830.jpg?width=1000&quality=85&auto=format&fit=max&s=40e60e4cb458ef931ee7d6267b88a51a"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Cushing Appointed Arsenal Women Boss",
-      "summary": "Nick Cushing has been named the new head coach of Arsenal Women on a contract that runs until the summer of 2029. The English manager takes over during the winter break with clear ambitions to win trophies.",
-      "link": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
-      "image": "https://i.guim.co.uk/img/media/288386c4685a344570b38b05b368a6d7b0d38fdc/780_0_5164_4131/master/5164.jpg?width=1000&quality=85&auto=format&fit=max&s=33fe8c89f011b86daac6ca86fa93749d"
+      "title": "Anderson backs Root to break Tendulkar record",
+      "summary": "James Anderson has backed his former England teammate Joe Root to surpass Sachin Tendulkar as the leading Test run-scorer in cricket history after Root reached another major milestone with a century against South Africa.",
+      "link": "https://www.skysports.com/cricket/news/12040/13625864/england-captain-joe-root-will-pass-sachin-tendulkar-as-leading-all-time-test-run-scorer-says-sir-james-anderson",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-root-england_7437731.jpg?20261219180615"
     },
     {
       "cat": "Match Report",
-      "title": "Root Century Puts England in Charge",
-      "summary": "Joe Root scored a magnificent 42nd Test century before suffering a brief injury scare on day three against South Africa. Despite a rapid century from Marques Ackerman, England capitalized on strong performances to take firm control of the first Test.",
-      "link": "https://www.skysports.com/cricket/news/12040/13625700/englands-joe-root-scores-superb-century-vs-south-africa-in-first-test-before-marques-ackerman-slams-87-ball-ton",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-root-england_7437162.jpg?20261219121857"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Wade Out Wins Long Walk Hurdle",
-      "summary": "Starting as the outsider in a field of seven runners, Wade Out produced a stunning front-running performance to claim a surprise victory in the prestigious Grade One Long Walk Hurdle.",
-      "link": "https://www.skysports.com/watch/video/13625675/wade-out-springs-a-surprise-in-the-long-walk-hurdle",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wade-out-ascot-olly-murphy_7437395.jpg?20261219145246"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Barnes Double Inspires Newcastle Comeback",
-      "summary": "Harvey Barnes scored twice to lead Newcastle's impressive 4-1 comeback victory over Brentford. Brentford initially took the lead but suffered a major turning point when goalkeeper Caoimhin Kelleher received a red card in the first half.",
-      "link": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle-united_7437286.jpg?20261219134621"
+      "title": "Sale Sharks secure impressive upset win over Leicester",
+      "summary": "George Ford delivered an inspirational performance to help the Sale Sharks pull off a major upset in the Gallagher Premiership, defeating league leaders Leicester Tigers 31-24 away from home at Welford Road.",
+      "link": "https://www.skysports.com/rugby-union/news/12040/13625751/prem-rugby-george-ford-guides-sale-sharks-to-huge-upset-win-over-leicester-tigers-as-saracens-make-up-ground-on-league-leaders",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-sale-sharks-leicester_7437791.jpg?20261219182711"
     }
   ]
 }
