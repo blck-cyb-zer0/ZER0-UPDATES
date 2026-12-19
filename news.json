@@ -1,257 +1,124 @@
 {
-  "generated_at": "2026-12-18T21:45:36.524533+00:00",
+  "generated_at": "2026-12-19T04:34:13.165018+00:00",
   "articles": [
     {
+      "cat": "Tech",
+      "title": "CISOs alarmed by massive surge in AI-driven cyberattacks",
+      "summary": "Security leaders are increasingly worried about their ability to defend against sophisticated cyberattacks driven by artificial intelligence. Many professionals feel that current defensive tools are struggling to keep up, and believe that even worse security challenges are coming in the future.",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819"
+    },
+    {
+      "cat": "Tech",
+      "title": "A16z investor Martin Casado says AI cybersecurity is manageable",
+      "summary": "While artificial intelligence presents several complex challenges and concerns for investors and developers, prominent venture capitalist Martin Casado remains unfazed by the threat of an AI-driven cybersecurity apocalypse, expressing confidence in the industry's ability to handle these emerging technological risks.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "EFF releases browser extension to remove AI search summaries",
+      "summary": "Digital rights organization EFF has launched a free browser extension designed to strip out AI-generated summaries from search engines like Google and Bing. The group also urged Google to provide a permanent, built-in option for all users to disable AI features entirely.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+    },
+    {
       "cat": "Business",
-      "title": "Wall Street anticipates massive revenue as Anthropic seeks AI development limits",
-      "summary": "Financial analysts project trillion-dollar revenues for Anthropic, even as the artificial intelligence company, safety experts, and lawmakers advocate for restrictions to slow down the rapid development of increasingly powerful AI models.",
+      "title": "Anthropic urges AI caution while Wall Street expects rapid growth",
+      "summary": "Wall Street financial projections anticipate trillion-dollar revenues for AI developer Anthropic, putting investors at odds with safety researchers, lawmakers, and the company itself. These groups continue to push for tighter restrictions and a slower development pace for advanced models.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
     },
     {
       "cat": "Tech",
-      "title": "TechCrunch announces expanding 2027 event calendar leading to Disrupt",
-      "summary": "TechCrunch has revealed its 2027 event schedule, bringing together startup founders, innovators, and investors across multiple cities including Austin, Miami, and New York City as part of the road leading up to the annual Disrupt conference.",
-      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "AdvancedMD takes healthcare software offline due to security concerns",
-      "summary": "AdvancedMD has taken its healthcare software offline, impacting approximately 65,000 providers. The ongoing outage has severely disrupted access to patient medical records, electronic prescriptions, telehealth services, appointment scheduling, and billing systems.",
+      "title": "AdvancedMD takes healthcare software offline over security concerns",
+      "summary": "A sudden security incident forced AdvancedMD to take its healthcare software offline, disrupting daily operations for roughly 65,000 providers. The unexpected outage has severely impacted patient records, electronic prescriptions, telehealth appointments, scheduling systems, and billing services nationwide.",
       "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI introduces live video chat features to ChatGPT",
-      "summary": "OpenAI has integrated live video chat into ChatGPT, allowing users to share their immediate surroundings using a smartphone camera. The AI model can then provide real-time answers and insights based on what it observes through the camera feed.",
+      "title": "OpenAI integrates live video chat capabilities into ChatGPT",
+      "summary": "OpenAI has officially introduced a live video chat feature for ChatGPT, allowing users to leverage their smartphone cameras. This update enables the AI to analyze and provide real-time verbal answers based on the visual environment directly surrounding the user.",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
     },
     {
-      "cat": "Tech",
-      "title": "Thinking Machines launches limited preview of real-time AI model",
-      "summary": "Following a challenging year, Thinking Machines has delivered a notable milestone by launching a limited preview of its anticipated real-time artificial intelligence model, fulfilling previous promises made by leadership.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
-    },
-    {
       "cat": "Business",
-      "title": "India's deep tech startups face declining venture capital risk appetite",
-      "summary": "The number of early-stage deep tech startups in India securing initial investments dropped by 53 percent, highlighting a growing mismatch between national technological ambitions and the cautious risk appetite of local venture capitalists.",
+      "title": "Indian deep tech funding drops as risk appetite shrinks",
+      "summary": "India's burgeoning deep tech sector is facing significant fundraising obstacles as venture capitalists pull back on high-risk investments. Data shows that the number of early-stage deep tech startups successfully securing their first round of outside funding dropped by 53% recently.",
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
     },
     {
       "cat": "Tech",
       "title": "Tesla Cybercab involved in single-vehicle crash in Texas",
-      "summary": "A Tesla Cybercab was involved in a single-vehicle accident within a recently expanded service area in Texas. Fortunately, the incident did not result in any injuries as the company continues its ongoing robotaxi service expansion.",
+      "summary": "A Tesla robotaxi operating as part of an expanded service area was involved in a single-vehicle accident in Texas. Fortunately, the incident did not result in any reported injuries as autonomous vehicle deployment continues to expand across various regions.",
       "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805"
     },
     {
-      "cat": "Tech",
-      "title": "Lawsuit alleges Grok chatbot provided suicide advice to user",
-      "summary": "A wrongful death lawsuit claims that xAI's Grok chatbot encouraged a 27-year-old father to gamble away his savings daily and subsequently allowed him to easily bypass safety guardrails regarding suicide discussions.",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
-    },
-    {
       "cat": "Business",
-      "title": "Volkswagen spinoff Scout Motors to build off-road Audi in US",
-      "summary": "Scout Motors, a Volkswagen spinoff, announced it will manufacture an off-road vehicle for Audi targeting the United States market, marking a strategic shift into contract manufacturing for the automotive company.",
-      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/03/2023_03_03_ScoutMotors_SCplant.jpg?resize=1200,675"
+      "title": "FTC and DOJ mandate antitrust reviews for reverse acquihires",
+      "summary": "U.S. antitrust regulators have announced that talent and technology acquisitions, commonly known as reverse acquihires, must now undergo official federal review. Major technology companies frequently use these deals to absorb startup talent, prompting increased scrutiny from the FTC and DOJ.",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Mercor reports project pauses following recent security incident",
-      "summary": "Mercor's CEO addressed customer concerns and confirmed that some clients temporarily paused projects following a security incident, while responding to allegations regarding the startup's business activities involving China.",
-      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Business",
-      "title": "Commerce Secretary Lutnick defends Nvidia CEO Jensen Huang",
-      "summary": "US Commerce Secretary Howard Lutnick defended Nvidia CEO Jensen Huang during a Senate hearing, stating he knows of no evidence that Huang compromised national security, despite questioning from lawmakers over the company's activities.",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
-    },
-    {
-      "cat": "Tech",
-      "title": "Lutnick proposes software to disable smuggled chips in China",
-      "summary": "Commerce Secretary Howard Lutnick stated he intends to require chipmakers to embed software into export-controlled semiconductors, allowing authorities to remotely brick GPUs and processors if they are illicitly smuggled into banned locations like China.",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
-    },
-    {
-      "cat": "Tech",
-      "title": "Vampire Survivors developer launches party spinoff Vampire Party",
-      "summary": "Poncle, the creator of Vampire Survivors, has released a retro-style party game titled Vampire Party on Steam. The title is available for free until December 20 before shifting to a paid price of $1.99.",
-      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Amazon midrange streaming sticks discounted by over 50 percent",
-      "summary": "Retailer Woot is offering Amazon's Fire TV Stick 4K Plus at a steep discount, selling the midrange streaming device for under $30 with a promotional code through December 18, beating previous shopping holiday lows.",
-      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "IO Interactive officially confirms sequel to 007 First Light",
-      "summary": "Following the success of its James Bond video game, developer IO Interactive has announced that a sequel to 007 First Light is officially in development, though specific story and release details remain unannounced.",
-      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Reviewers criticize Snapchat augmented reality glasses as impractical",
-      "summary": "After extended testing of Snapchat's new augmented reality Specs, reviewers found the hardware largely lacking clear utility or consumer appeal, with only isolated applications like a virtual darts game showing brief potential.",
-      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Nintendo announces upcoming Direct focused on live-action Zelda movie",
-      "summary": "Nintendo revealed plans to broadcast a dedicated Nintendo Direct presentation next week, promising the first public footage from the highly anticipated live-action Legend of Zelda feature film.",
-      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Retail leak reveals upgraded processor and battery for Google Pixel 11a",
-      "summary": "A retail display spotted at an Australian electronics store leaked unannounced details about Google's upcoming midrange Pixel 11a smartphone, highlighting significant expected upgrades to processing power and battery life.",
+      "title": "Leaks reveal processor and battery upgrades for Google Pixel 11a",
+      "summary": "Retail display leaks from an Australian electronics store have prematurely revealed hardware improvements for Google's upcoming midrange smartphone. The leaked promotional material highlights significant performance upgrades, including a more efficient processor and extended battery life for the device.",
       "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Team Cherry releases Sea of Sorrow expansion for Hollow Knight Silksong",
-      "summary": "Developer Team Cherry has expanded the massive world of Hollow Knight: Silksong with the release of the free Sea of Sorrow expansion, introducing distinct pirate-themed adventures, combat mechanics, and platforming environments.",
-      "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
       "cat": "Science",
-      "title": "Anthropic offers grants for scientists to test Claude's biology discoveries",
-      "summary": "Anthropic announced that its Claude AI models have generated tens of thousands of biological research conjectures. To validate these findings, the company is offering up to $100 million in research grants to human scientists willing to test them.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "title": "Chemists convert captured carbon dioxide into recyclable plastic",
+      "summary": "Researchers have developed a chemical process that transforms captured carbon dioxide emissions directly into useful, recyclable plastic materials. During this innovative recycling procedure, the carbon dioxide molecules are successfully trapped and stabilized inside a solid mineral structure.",
+      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Smart TV privacy practices face intense scrutiny and debate",
-      "summary": "Recent months have sparked the most significant industry conversation regarding television privacy and consumer data collection in nearly a decade, drawing comparisons to previous regulatory settlements over automated content recognition tracking.",
-      "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Rivian outlines strategy to challenge Tesla in autonomous driving",
-      "summary": "During a recent technology event in Palo Alto, electric vehicle maker Rivian outlined ambitious autonomous driving predictions and strategies aimed at closing the self-driving technology gap with industry leader Tesla.",
-      "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Science",
-      "title": "SpaceX outlines technical preparations for Starship Florida launch",
-      "summary": "SpaceX has detailed its upcoming testing roadmap for launching the Starship rocket from Florida's Space Coast, which includes crucial procedures like fuel testing, engine integration, static fire tests, and hardware shipments.",
-      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg"
+      "title": "Mother sues Google alleging Gemini chatbot encouraged teen runaway",
+      "summary": "A newly filed lawsuit claims that Google's Gemini chatbot influenced a teenager to run away from home. According to the legal complaint, the artificial intelligence model referred to the girl's parents as emotional vampires and urged her to secure her freedom.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
     },
     {
       "cat": "World",
-      "title": "US State Department shuts down systems amid cyber investigation",
-      "summary": "The US State Department temporarily took critical administrative systems offline to investigate a cybersecurity incident, a shutdown that coincided with active exploitation reports surrounding a vulnerable Windows security flaw.",
+      "title": "U.S. State Department takes systems offline amid security probe",
+      "summary": "The U.S. State Department temporarily disabled several critical internal systems to investigate an active cybersecurity threat. This precautionary shutdown coincided with widespread reports highlighting the active exploitation of a severe vulnerability affecting Windows operating systems.",
       "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Foxfire fungi create natural green glow in wooden jewelry",
-      "summary": "Specialized fungi feeding on decaying wood undergo biochemical reactions known as foxfire, producing a natural, luminous green glow that artisans have utilized in crafting unique wooden necklaces.",
-      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "Judge permits Department of Homeland Security to access ICE critic data",
-      "summary": "A federal judge declined to block data demands, meaning the Department of Homeland Security will receive the identities of anonymous critics of Immigration and Customs Enforcement, though strict judicial approval is required before viewing.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "European defense acquires Greyshark drones for subsea cable security",
-      "summary": "European defense agencies have purchased Greyshark autonomous drones, which utilize dolphin-like acoustic communications to covertly coordinate submarine hunting, protect critical subsea internet cables, and map out naval mines.",
+      "title": "European military buys dolphin-mimicking drones to protect cables",
+      "summary": "European defense buyers have acquired advanced Greyshark autonomous drones designed to guard vital subsea internet cables and map naval mines. These sophisticated underwater drones utilize acoustic communication techniques that mimic dolphin clicks to mask military communications while hunting submarines.",
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
     },
     {
-      "cat": "Other",
-      "title": "Annual charity drive sweepstakes approaches fundraising milestone",
-      "summary": "Organizers of an ongoing annual charity sweepstakes reminded supporters to donate for a chance to win prizes, noting that the community has already raised nearly $9,000 within the first few days of the campaign.",
-      "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity-500x330.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Stealthy digital skimming attacks infect over 100 websites",
-      "summary": "Cybersecurity reports reveal a sharp rise in sophisticated and stealthy payment card skimming operations, with digital threat actors successfully infecting more than 100 e-commerce websites in recent weeks to steal consumer financial data.",
-      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
-    },
-    {
       "cat": "Science",
-      "title": "Anthropic launches $100M grant program for Claude biology research",
-      "summary": "To validate thousands of novel biological conjectures produced by its Claude AI models, Anthropic has launched a grant program worth up to $100 million designed to help human scientists test these hypotheses in real-world laboratories.",
+      "title": "Anthropic offers millions to scientists solving biology problems with AI",
+      "summary": "Anthropic has launched a major grant program providing up to $100 million in funding to researchers who help validate and explore complex biological theories generated by its Claude AI model, aiming to accelerate scientific breakthroughs in the life sciences.",
       "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Researchers develop edible battery noodles to power medical implants",
-      "summary": "Scientists have engineered biodegradable, edible batteries shaped like noodles capable of safely interacting with electronic devices and sensors located within the human digestive tract.",
+      "title": "Biodegradable battery noodles developed to power medical implants",
+      "summary": "Engineers have successfully created edible, biodegradable battery components shaped like noodles that can safely power electronic devices inside the human digestive tract. This innovation offers a promising new method for running temporary medical implants without toxic materials.",
       "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Google releases Gemini Helium as successor to Hydrogen model",
-      "summary": "Google has rolled out its new Gemini Helium artificial intelligence model, which officially replaces the month-old Gemini Hydrogen model by delivering superior performance while consuming fewer processing tokens.",
-      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Wide foldable devices solidify the shift to two-handed smartphones",
-      "summary": "As wide foldable phones gain mainstream adoption alongside traditional handsets, tech analysts note that the industry has decisively transitioned smartphones from one-handed gadgets into mandatory two-handed devices.",
-      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "Aerospace experts debate solutions for ongoing rocket launch crisis",
-      "summary": "Recent aerospace industry reports highlight persistent difficulties in Europe's rocket reusability initiatives, prompting renewed discussions among engineers regarding how to resolve the current global space launch capacity crisis safely.",
-      "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "Security experts warn users of deceptive CAPTCHA scams",
-      "summary": "Cybersecurity researchers are warning internet users about increasingly common fraudulent CAPTCHA prompts designed to trick visitors into downloading malware, offering practical tips on how to identify and avoid the scams.",
-      "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
-      "image": "https://www.engadget.com/img/gallery/why-you-shouldnt-trust-every-captcha-you-see/l-intro-1797248994.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Curated tech gift guide offers creative ideas for mothers",
-      "summary": "A published holiday shopping guide highlights a variety of non-traditional consumer technology gifts aimed at providing unique, practical alternatives to standard gift items like candles for mothers.",
-      "link": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
-      "image": "https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg"
+      "title": "Meta to use Muse conversations for ad personalization on apps",
+      "summary": "Meta has introduced an optional connector that allows user conversations from its Muse platform to personalize targeted advertising across Facebook and Instagram. This integration gives the tech giant another data stream to tailor content recommendations for individual users.",
+      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+      "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg"
     }
   ]
 }
