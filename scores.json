@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-19T19:14:12.486461+00:00",
+  "generated_at": "2026-12-19T22:26:04.221427+00:00",
   "matches": [
     {
       "competition": "PL",
       "home": "Brentford FC",
       "away": "Newcastle United FC",
-      "status": "FINISHED",
+      "status": "TIMED",
       "utc_date": "2026-12-19T12:30:00Z",
-      "home_score": 1,
-      "away_score": 4
+      "home_score": null,
+      "away_score": null
     },
     {
       "competition": "PL",
       "home": "Leeds United FC",
       "away": "Fulham FC",
-      "status": "FINISHED",
+      "status": "TIMED",
       "utc_date": "2026-12-19T15:00:00Z",
-      "home_score": 3,
-      "away_score": 0
+      "home_score": null,
+      "away_score": null
     },
     {
       "competition": "PL",
       "home": "Manchester City FC",
       "away": "Hull City AFC",
-      "status": "FINISHED",
+      "status": "TIMED",
       "utc_date": "2026-12-19T15:00:00Z",
-      "home_score": 2,
-      "away_score": 1
+      "home_score": null,
+      "away_score": null
     },
     {
       "competition": "PL",
       "home": "AFC Bournemouth",
       "away": "Coventry City FC",
-      "status": "FINISHED",
+      "status": "TIMED",
       "utc_date": "2026-12-19T15:00:00Z",
-      "home_score": 1,
-      "away_score": 1
+      "home_score": null,
+      "away_score": null
     },
     {
       "competition": "PL",
       "home": "Liverpool FC",
       "away": "Tottenham Hotspur FC",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "utc_date": "2026-12-19T17:30:00Z",
-      "home_score": 1,
-      "away_score": 1
+      "home_score": null,
+      "away_score": null
     },
     {
       "competition": "PL",
@@ -92,36 +92,5 @@
       "away_score": null
     }
   ],
-  "predictions": [
-    {
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
-      "prediction": "Liverpool's attacking intensity at Anfield should give them the momentum to edge past a dangerous Tottenham side."
-    },
-    {
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "prediction": "Brighton's fluid possession game and creative quality make them strong favorites to claim all three points at home."
-    },
-    {
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
-      "prediction": "A tight and physical battle is expected, with Nottingham Forest's home crowd likely tilting the balance in their favor."
-    },
-    {
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
-      "prediction": "Crystal Palace's top-flight pedigree and counter-attacking threat should see them edge out a determined Sunderland side."
-    },
-    {
-      "home": "Arsenal FC",
-      "away": "Manchester United FC",
-      "prediction": "Arsenal's defensive stability and cohesive frontline position them well to control this high-profile rivalry clash."
-    },
-    {
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "prediction": "Expect an open, tactical duel where Chelsea's home advantage gives them a slight edge over a well-drilled Villa team."
-    }
-  ]
+  "predictions": []
 }
