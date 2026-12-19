@@ -26,6 +26,7 @@
   "fdroid:io.github.kotchwane.arkitekturo",
   "fdroid:io.github.probecat.airplanescheduler",
   "fdroid:io.github.xtratter.appshelf",
+  "fdroid:nz.diaswarm.ayni",
   "fdroid:org.anonomi.postbox",
   "fdroid:org.arkikeskus.launcher",
   "fdroid:org.codeberg.patkek.ascomplete",
@@ -43,12 +44,14 @@
   "github:appimagecommunity/appimageupdate",
   "github:appimagecrafters/appimage-builder",
   "github:aristocratos/btop4win",
+  "github:aunchagaonkar/networkswitch",
   "github:auth0/auth0-cli",
   "github:balena-io/balena-cli",
   "github:bankkroll/clipy",
   "github:bazel-contrib/buildtools",
   "github:bazelbuild/bazel",
   "github:bernaferrari/changedetection",
+  "github:bilibilivideodownload/bilibilivideodownload",
   "github:bitshank-2338/clicky-windows",
   "github:bmx666/android-appcachecleaner",
   "github:browseros-ai/browseros",
@@ -129,6 +132,7 @@
   "github:retransmit/atrium",
   "github:roxycon-dev/ciallo-reader",
   "github:rozpierog/cofi",
+  "github:rumanzo/bt2qbt",
   "github:rushb-fr/freekiosk",
   "github:sdex/activitymanager",
   "github:simonschubert/braincup",
@@ -149,6 +153,7 @@
   "github:wsk-build/dshbox",
   "github:xiaochangxu/avbox",
   "github:yashoncode/meetube",
-  "github:yogeshpaliyal/keypass"
+  "github:yogeshpaliyal/keypass",
+  "github:ztftrue/monstermusic"
  ]
 }
