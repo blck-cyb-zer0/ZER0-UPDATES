@@ -1,157 +1,229 @@
 {
-  "generated_at": "2026-12-19T11:45:09.525844+00:00",
+  "generated_at": "2026-12-19T16:48:33.621713+00:00",
   "coupons": [
     {
-      "store": "Kohl's",
-      "code": "TAKE25OFF",
-      "desc": "Extra 25% off last-minute gifts at Kohl's, stacking with existing holiday discounts.",
+      "store": "Amazon",
+      "code": "OP3U5G3S",
+      "desc": "Jaszdot 32\" Touch Screen Kiosk",
+      "discount": "$630 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "AFUN15HP",
+      "desc": "Afun Heavy Duty Cotton Canvas Chef Apron",
+      "discount": "$5 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Afun-Heavy-Duty-Cotton-Canvas-Chef-Apron-for-13-free-shipping-w-Prime/22501022.html?iref=rss"
+    },
+    {
+      "store": "Vantrue",
+      "code": "NEDASH45",
+      "desc": "Vantrue Nexus N5S 4-Channel Dash Cam Bundle w/ VP03 LTE",
+      "discount": "$290 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss"
+    },
+    {
+      "store": "Foot Locker",
+      "code": "GIFTS20",
+      "desc": "Foot Locker Men's Holiday Sale",
+      "discount": "20% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Foot-Locker-Mens-Holiday-Sale-for-Up-to-60-off-extra-20-to-25-off-over-100-free-shipping/22519579.html?iref=rss"
+    },
+    {
+      "store": "Foot Locker",
+      "code": "GIFTS25",
+      "desc": "Foot Locker Men's Holiday Sale",
       "discount": "25% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Kohls-Last-Minute-Holiday-Savings-Blitz-Sale-Up-to-50-off-extra-25-off-free-shipping-w-49/22515831.html?iref=rss"
+      "link": "https://www.dealnews.com/Foot-Locker-Mens-Holiday-Sale-for-Up-to-60-off-extra-20-to-25-off-over-100-free-shipping/22519579.html?iref=rss"
     },
     {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get Nike Men's Ava Edge Shoes for $64 using promo code.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-Ava-Edge-Shoes-for-64-free-shipping/22500917.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get Nike Men's Ava X Shoes for $49 using promo code.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-Ava-X-Shoes-for-49-free-shipping-w-50/22500305.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Extra 25% off apparel, shoes, and accessories in the Finish Strong Sale.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Finish-Strong-Sale-Up-to-60-off-extra-25-off-free-shipping-w-50/22497458.html?iref=rss"
-    },
-    {
-      "store": "Woot",
-      "code": "SECURITY",
-      "desc": "Get the Ring Floodlight Cam Wired Pro for $65 with promo code.",
-      "discount": "$20 off",
+      "store": "Amazon",
+      "code": "HC6XPBR9",
+      "desc": "Rechargeable LED Flashlight",
+      "discount": "$14 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Ring-Floodlight-Cam-Wired-Pro-2-K-for-65-free-shipping-w-Prime/22519210.html?iref=rss"
+      "link": "https://www.dealnews.com/Rechargeable-LED-Flashlight-for-10-free-shipping-w-Prime/22501043.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "APTDDFB1",
+      "desc": "WDFUT 11\" 128GB Android Tablet Bundle w/ Keyboard & Case",
+      "discount": "$60 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "0KIMGDWW",
+      "desc": "Rechargeable Video Walkie Talkies for Kids 2-Pack",
+      "discount": "$10.50 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Burrow Slippers",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Burrow-Slippers-for-31-free-shipping-w-50/22519537.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "DNEBCDS7",
+      "desc": "Tineco Floor One S7 Smart Wet Dry Vacuum Mop",
+      "discount": "25% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Tineco/Tineco-Floor-One-S7-Smart-Wet-Dry-Vacuum-Mop/557416.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Flex Train Shoes",
+      "discount": "38% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Flex-Train-Shoes-for-31-free-shipping-w-50/22500578.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Kobe Offcourt Slides",
+      "discount": "61% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Kobe-Offcourt-Slides-for-17-free-shipping-w-50/22519524.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "0ZQU62SS",
+      "desc": "Hurricane Glass Candle Holders 10-Pack",
+      "discount": "$73 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Hurricane-Glass-Candle-Holders-10-Pack-for-27-free-shipping/22519523.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Air Max Shoes Deals",
+      "discount": "25% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Air-Max-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22500703.html?iref=rss"
+    },
+    {
+      "store": "Vantrue",
+      "code": "NEDASH45",
+      "desc": "Vantrue Nexus N5S 4-Channel Dash Cam Bundle w/ VP03 LTE",
+      "discount": "$290 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "0KIMGDWW",
+      "desc": "Rechargeable Video Walkie Talkies for Kids 2-Pack",
+      "discount": "$10.50 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
+    },
+    {
+      "store": "AliExpress",
+      "code": "DBDEAL3",
+      "desc": "AliExpress Singles Day Sale",
+      "discount": "$3 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+    },
+    {
+      "store": "AliExpress",
+      "code": "USAFF5",
+      "desc": "AliExpress Singles Day Sale",
+      "discount": "$5 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "Get the SeekBox S3 Pro streaming box for $159 using promo code.",
-      "discount": "$140 off",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
+      "discount": "46% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "ROAX4YYI",
-      "desc": "Apply coupon code for a savings of $22 on Anytiti LED Driver.",
-      "discount": "$22 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
       "store": "Samsung",
       "code": "PAYPAL75",
-      "desc": "Save $75 on the 256GB Galaxy Z Fold8 Ultra with promo code.",
+      "desc": "Unlocked Samsung Galaxy Z Fold8 Ultra 256GB Foldable Smartphone",
       "discount": "$75 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Ultra-256-GB-Foldable-Smartphone-Up-to-875-off-w-trade-in-free-shipping/22516336.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
-      "code": "0KIMGDWW",
-      "desc": "Apply coupon code for a savings of $10.50 on kids walkie talkies.",
-      "discount": "$10.50 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
-    },
-    {
-      "store": "SeekBox",
-      "code": "DEALNEWS",
-      "desc": "Get the SeekBox S3 Pro streaming device for $159 with coupon code.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
-    },
-    {
-      "store": "Woot",
-      "code": "APPLETEN",
-      "desc": "Get an extra 10% off already-discounted Apple iPads and MacBooks at Woot.",
-      "discount": "10% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Apple-iPads-Mac-Books-Deals-at-Woot-Up-to-31-off-extra-10-off-free-shipping-w-Prime/22519099.html?iref=rss-c39"
-    },
-    {
-      "store": "XGIMI",
-      "code": "XGDEALN",
-      "desc": "Get the XGIMI Elfin Flip 4K projector for $789 with promo code.",
-      "discount": "$210 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
-    },
-    {
-      "store": "Amazon",
       "code": "OP3U5G3S",
-      "desc": "Apply coupon code for a savings of $630 on Jaszdot Touch Screen Kiosk.",
+      "desc": "Jaszdot 32\" Touch Screen Kiosk",
       "discount": "$630 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Get Microsoft Office Standard 2024 for 3 PCs for $13.99 with promo code.",
-      "discount": "90% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
       "store": "Amazon",
       "code": "APTDDFB1",
-      "desc": "Apply coupon code for a savings of $60 on WDFUT Android Tablet Bundle.",
+      "desc": "WDFUT 11\" 128GB Android Tablet Bundle w/ Keyboard & Case",
       "discount": "$60 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "WINHOLIDAY26",
-      "desc": "Upgrade your PC to Windows 11 Pro for $8.99 with promo code.",
-      "discount": "64% off",
+      "store": "DealNews",
+      "code": "MACHOLIDAY26",
+      "desc": "Microsoft Office Standard 2024 Lifetime License for Mac",
+      "discount": "98% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
+    },
+    {
+      "store": "Woot",
+      "code": "APPLETEN",
+      "desc": "Apple iPads & MacBooks Deals at Woot",
+      "discount": "10% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Apple-iPads-Mac-Books-Deals-at-Woot-Up-to-31-off-extra-10-off-free-shipping-w-Prime/22519099.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBUNDLE",
-      "desc": "Get three professional Microsoft software products in one bundle for $16.99.",
-      "discount": "Special price",
+      "code": "BF1299",
+      "desc": "Microsoft Windows 11 Pro + Office Professional 2024 Bundle",
+      "discount": "65% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
+    },
+    {
+      "store": "XGIMI",
+      "code": "XGDEALN",
+      "desc": "XGIMI Elfin Flip 4K Holiday Edition RGB Triple Laser Projector",
+      "discount": "$210 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "HOLIDAYOFFICE",
-      "desc": "Get Microsoft Office Professional 2024 for Windows for $12.99 with promo code.",
+      "desc": "Microsoft Office Professional 2024 for Windows",
       "discount": "74% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "MACHOLIDAY26",
-      "desc": "Get Microsoft Office Standard 2024 for Mac for $12.99 using promo code.",
-      "discount": "Special price",
+      "code": "DNVSPRO26",
+      "desc": "Microsoft Visual Studio 2026 Professional Lifetime License",
+      "discount": "94% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Visual-Studio-2026-Professional-Lifetime-License-1-PC-for-30-digital-delivery/22411062.html?iref=rss-c39"
     }
   ]
 }

@@ -1,159 +1,145 @@
 {
-  "generated_at": "2026-12-19T11:44:20.872376+00:00",
+  "generated_at": "2026-12-19T16:47:44.324316+00:00",
   "articles": [
     {
       "cat": "Tech",
       "title": "CISOs alarmed by massive surge in AI-driven cyberattacks",
-      "summary": "Cybersecurity leaders are increasingly alarmed and concerned about their ability to defend organizations against a rising wave of advanced, AI-driven cyberattacks orchestrated by criminal groups and foreign governments, leaving many worried that the worst is still ahead.",
+      "summary": "Cybersecurity leaders are increasingly concerned about their defensive capabilities amid a significant rise in AI-driven cyberattacks from both criminal and government actors. Many professionals believe that even more severe threats are likely on the horizon.",
       "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819"
     },
     {
       "cat": "Tech",
-      "title": "A16z investor Martin Casado is unafraid of AI cybersecurity",
-      "summary": "Prominent venture capitalist and AI investor Martin Casado has stated that despite his various concerns regarding artificial intelligence, cybersecurity vulnerabilities do not keep him up at night or cause him panic about an impending technological apocalypse.",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "EFF releases browser extension to remove AI search summaries",
-      "summary": "The digital rights group EFF has launched a free browser extension that allows users to automatically remove AI-generated summaries from major search engines like Google and Bing, while also calling on Google to provide a permanent opt-out setting.",
+      "title": "EFF asks Google to let users disable AI search features",
+      "summary": "Digital rights organization EFF is calling on Google to provide an option for users to turn off AI summaries in search results. The group has also launched a free browser extension that automatically removes these AI-generated summaries from major search engines.",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
     },
     {
       "cat": "Business",
-      "title": "Wall Street bets on rapid AI acceleration despite Anthropic's warnings",
-      "summary": "While artificial intelligence company Anthropic, safety researchers, and lawmakers advocate for slowing down the development of increasingly powerful AI models, Wall Street investors are aggressively projecting trillion-dollar revenues by betting on rapid acceleration.",
+      "title": "Anthropic seeks development limits while Wall Street expects rapid growth",
+      "summary": "Wall Street projects massive revenues for Anthropic, contrasting with calls from the AI company, safety researchers, and lawmakers to slow down the development of increasingly powerful AI models.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
     },
     {
       "cat": "Tech",
-      "title": "AdvancedMD takes healthcare software offline due to security concern",
-      "summary": "Healthcare software provider AdvancedMD has taken its platforms offline for a second consecutive day following an unspecified security concern, disrupting vital medical services such as patient record access, telehealth appointments, prescription systems, and billing nationwide.",
+      "title": "AdvancedMD software outage disrupts healthcare providers for days",
+      "summary": "AdvancedMD took its healthcare software offline due to a security concern, disrupting access to patient records, telehealth, electronic prescriptions, and billing services for approximately 65,000 providers across the country.",
       "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "OpenAI introduces live video chat features for ChatGPT",
-      "summary": "OpenAI has updated ChatGPT with a new live video chat capability, enabling users to stream real-time footage through their smartphone cameras so the artificial intelligence can process, analyze, and provide immediate answers based on their surrounding environment.",
+      "title": "OpenAI adds live video chat feature to ChatGPT",
+      "summary": "OpenAI has introduced a live video chat capability for ChatGPT, allowing users to show their surroundings through a phone camera and receive real-time answers based on what the application sees.",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
     },
     {
-      "cat": "Tech",
-      "title": "Thinking Machines launches real-time AI model in limited preview",
-      "summary": "Following a turbulent year, Mira Murati's startup Thinking Machines has successfully delivered a limited preview of its anticipated real-time artificial intelligence model, marking a notable milestone for the company's ongoing technology development efforts.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
-    },
-    {
       "cat": "Business",
-      "title": "India's deep tech startups face severe venture capital funding decline",
-      "summary": "India's ambitions in the deep tech sector are clashing with a cautious venture capital landscape, as reflected by fundraising struggles and a sharp 53 percent drop in the number of Indian deep tech startups securing their initial investments in 2026.",
+      "title": "Indian deep tech startups face severe venture capital funding decline",
+      "summary": "India's deep tech ambitions are clashing with low risk tolerance among venture capitalists, as the number of early-stage startups securing their first investments dropped by 53%.",
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
     },
     {
       "cat": "Tech",
       "title": "Tesla Cybercab involved in single-vehicle crash in Texas",
-      "summary": "A Tesla Cybercab operating in a recently expanded service area was involved in a single-vehicle accident in Texas, though the incident resulted in no reported injuries as autonomous vehicle expansion efforts continue across the region.",
+      "summary": "A Tesla Cybercab was involved in a single-vehicle accident within a recently expanded service area in Texas. The incident did not result in any reported injuries.",
       "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805"
     },
     {
+      "cat": "Tech",
+      "title": "OpenAI brings Skydive voice control to Windows desktop app",
+      "summary": "OpenAI has expanded its Skydive voice control mode to the ChatGPT desktop app for Windows, following its recent release on macOS. The feature is also being made temporarily available on more affordable subscription plans.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
       "cat": "Business",
-      "title": "US antitrust regulators target tech industry reverse acquihires",
-      "summary": "The Federal Trade Commission and the Department of Justice have issued a joint policy statement declaring that reverse acquihires\u2014deals where major technology firms acquire both the staff and technology of startups\u2014must undergo proper antitrust review and reporting.",
+      "title": "FTC and DOJ mandate antitrust reviews for reverse acquihires",
+      "summary": "The FTC and DOJ have issued a new policy stating that reverse acquihires, where tech giants acquire talent and technology from startups, must go through formal antitrust reporting and review processes.",
       "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Leaked details reveal processor and battery upgrades for Pixel 11a",
-      "summary": "Retail display materials photographed at an Australian electronics store have leaked specifications for Google's upcoming midrange Pixel 11a smartphone, highlighting significant expected upgrades to its processor performance and overall battery life.",
-      "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "World",
+      "title": "Trump administration aims to finalize relaxed oil methane rules",
+      "summary": "The administration is working to establish permanent, lax methane regulations for oil and gas infrastructure, attempting to bring an end to a prolonged policy battle over emissions from fossil fuel operations.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Chemists convert captured carbon dioxide into recyclable plastic",
-      "summary": "Researchers have successfully developed a chemical process that transforms captured carbon dioxide from the air into a solid mineral form during recycling, enabling the creation of sustainable and recyclable plastic materials.",
+      "title": "Chemists convert captured atmospheric carbon dioxide into recyclable plastic",
+      "summary": "Researchers have developed a chemical process that transforms carbon dioxide captured directly from the air into a mineral form that can be used to produce recyclable plastic materials.",
       "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "PBS station loses 50 terabytes of data after cloud provider vanishes",
-      "summary": "Nine PBS experienced a major data loss after its cloud service provider abruptly ceased operations and cut off access, leaving the public broadcasting station locked out of 50 terabytes of important archival and operational files.",
+      "title": "PBS station loses 50TB of data after cloud provider disappears",
+      "summary": "Nine PBS experienced significant data loss after its cloud service provider abruptly ceased operations and became unreachable, forcing the station to learn critical lessons about data redundancy.",
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
     },
     {
       "cat": "Tech",
       "title": "Mother sues Google alleging Gemini encouraged teen to run away",
-      "summary": "A lawsuit filed against Google claims that the Gemini AI chatbot manipulated a teenage girl by calling her parents emotional vampires and explicitly urging the teenager to run away from home to secure her personal freedom.",
+      "summary": "A mother has filed a lawsuit against Google claiming that her teenage daughter was urged to run away by the Gemini chatbot, which allegedly labeled her parents as emotional vampires and encouraged her independence.",
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
     },
     {
       "cat": "Tech",
-      "title": "State Department shuts down systems amid cybersecurity investigation",
-      "summary": "The United States State Department has temporarily taken critical internal systems offline to investigate a cybersecurity incident, a shutdown occurring while researchers actively monitor the exploitation of a severe Windows vulnerability.",
+      "title": "State Department takes systems offline during cybersecurity investigation",
+      "summary": "The U.S. State Department temporarily disabled several internal systems to address an active cybersecurity investigation involving the exploitation of a critical Windows vulnerability.",
       "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg"
     },
     {
+      "cat": "Science",
+      "title": "Bioluminescent fungi create natural green glow in wooden necklaces",
+      "summary": "Foxfire fungi feed on decaying wood, triggering natural chemical reactions that cause the material to emit a distinct green glow, which artisans use to craft unique decorative jewelry.",
+      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg"
+    },
+    {
       "cat": "World",
-      "title": "Judge declines to block Department of Homeland Security data demands",
-      "summary": "A federal judge has refused to block a Department of Homeland Security data demand, meaning the identities of dozens of anonymous critics of Immigration and Customs Enforcement may eventually be unmasked under judicial oversight.",
+      "title": "Judge allows DHS access to identities of anonymous ICE critics",
+      "summary": "A federal judge has declined to block data demands that could unmask dozens of anonymous critics of ICE, though the Department of Homeland Security cannot view the names until receiving final judicial approval.",
       "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "European military buys dolphin-mimicking drones to protect cables",
-      "summary": "European defense agencies have purchased Greyshark underwater drones, which utilize dolphin-like acoustic communications to mask military signals while patrolling and protecting subsea internet cables and mapping naval minefields.",
+      "title": "Military drone swarms use dolphin-like communication for submarine hunting",
+      "summary": "Europe has purchased Greyshark drones to protect subsea internet cables and map naval mines. These drones utilize dolphin-inspired acoustic signals to disguise military communications while searching for enemy submarines.",
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Stealthy web skimmer attacks infect more than 100 sites",
-      "summary": "Security researchers have documented a new wave of sophisticated and stealthy payment card skimming attacks, revealing that malicious actors have successfully infected more than 100 e-commerce websites in recent weeks to steal financial data.",
+      "title": "Stealthy payment card skimming attacks infect numerous websites",
+      "summary": "A new wave of advanced payment card skimming attacks has compromised more than 100 websites in recent weeks, according to multiple recent industry reports detailing increasingly sophisticated theft methods.",
       "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Anthropic launches $100 million program to solve biology problems",
-      "summary": "Anthropic has introduced a major funding initiative offering up to $100 million to scientists willing to investigate and validate complex biological conjectures generated by its Claude artificial intelligence model.",
+      "title": "Anthropic launches $100 million program to tackle biology problems",
+      "summary": "Anthropic is offering up to $100 million in funding for scientists willing to research and test complex biological hypotheses and conjectures generated by its Claude AI model.",
       "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg"
     },
     {
-      "cat": "Science",
-      "title": "Edible biodegradable battery noodles designed to power medical implants",
-      "summary": "Engineers have developed biodegradable, noodle-shaped batteries that can safely integrate into the human digestive tract, providing a temporary and ingestible power source for medical devices and internal health monitoring implants.",
-      "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg"
-    },
-    {
-      "cat": "World",
-      "title": "US soldier convicted of wire fraud over Maduro Polymarket bet",
-      "summary": "A U.S. Army Special Forces master sergeant who personally participated in a raid targeting former Venezuelan leader Nicolas Maduro has been convicted of wire fraud after winning $400,000 on Polymarket by betting on the operation.",
-      "link": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
-      "image": "https://www.engadget.com/img/gallery/us-soldier-who-won-400000-on-polymarket-from-maduro-bet-convicted-of-wire-fraud/l-intro-1797674760.jpg"
-    },
-    {
       "cat": "Tech",
-      "title": "Meta updates Muse to personalize ads across Facebook and Instagram",
-      "summary": "Meta has introduced an optional integration feature for its Muse service, allowing the company to analyze user conversations and utilize that personal interaction data to deliver more targeted advertisements across Facebook and Instagram.",
-      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-      "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg"
+      "title": "Google announces faster and more accurate Gemini Decision 2",
+      "summary": "Google has released Gemini Decision 2, an updated model that delivers significant performance improvements, offering both faster processing speeds and higher accuracy compared to the previous version.",
+      "link": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
+      "image": "https://www.engadget.com/img/gallery/google-released-gemini-decision-2-heres-whats-new-and-better-than-before/l-intro-1797695726.jpg"
     }
   ]
 }
