@@ -1,10 +1,58 @@
 {
-  "generated_at": "2026-12-20T17:04:28.144924+00:00",
+  "generated_at": "2026-12-20T21:19:43.176311+00:00",
   "coupons": [
+    {
+      "store": "Vantrue",
+      "code": "NEDASH45",
+      "desc": "Vantrue Nexus N5S 4-channel dash cam bundle with VP03 LTE module",
+      "discount": "$290 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "DNEBCDSPT",
+      "desc": "Tineco Carpet One Spot DualHeat spot cleaner",
+      "discount": "$59.01 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Tineco/Tineco-Carpet-One-Spot-Dual-Heat-Spot-Cleaner/560680.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "SENSEROBOTDN",
+      "desc": "SenseRobot AI chess robot with moving pieces and training tools",
+      "discount": "$270 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss"
+    },
+    {
+      "store": "Walmart",
+      "code": "62BTQ7P5",
+      "desc": "Full body zero gravity shiatsu recliner electric massage chair",
+      "discount": "56% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Full-Body-Zero-Gravity-Shiatsu-Recliner-Electric-Massage-Chair-for-523-free-shipping/22486144.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "18HN5VJM9EBF",
+      "desc": "Memoket Gem wearable AI voice recorder and note taker",
+      "discount": "$46.90 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Memoket/Memoket-Gem-Wearable-AI-Voice-Recorder/563722.html?iref=rss"
+    },
+    {
+      "store": "RVshare",
+      "code": "NEWYEAR100",
+      "desc": "RV rental bookings of $600 or more",
+      "discount": "$100 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-600-free-shipping/22477011.html?iref=rss"
+    },
     {
       "store": "Nike",
       "code": "FINISH",
-      "desc": "Get Nike Men's Ava X Shoes for $49 with promo code.",
+      "desc": "Nike men's Ava X shoes",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nike-Mens-Ava-X-Shoes-for-49-free-shipping/22522773.html?iref=rss"
@@ -12,7 +60,7 @@
     {
       "store": "Nike",
       "code": "FINISH",
-      "desc": "Get an extra 25% off Nike men's slides starting at $13.",
+      "desc": "Select Nike men's slides",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nike-Mens-Slides-for-Deals-from-13-free-shipping-w-50/22522772.html?iref=rss"
@@ -20,7 +68,7 @@
     {
       "store": "Nike",
       "code": "FINISH",
-      "desc": "Get Nike Men's Air Max Ishod Shoes for $55 with promo code.",
+      "desc": "Nike men's Air Max Ishod skate shoes",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nike-Air-Max-Ishod-Skate-Shoes-for-55-free-shipping/22522770.html?iref=rss"
@@ -28,7 +76,7 @@
     {
       "store": "Nike",
       "code": "FINISH",
-      "desc": "Get an extra 25% off discounted Nike Jordan shoes deals.",
+      "desc": "Discounted Nike Jordan shoes selection",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nike-Finish-Strong-Jordan-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22522756.html?iref=rss"
@@ -36,15 +84,23 @@
     {
       "store": "Nike",
       "code": "FINISH",
-      "desc": "Get Nike Men's Air Force 1 '07 LV8 Shoes for $71 with code.",
+      "desc": "Nike men's Air Force 1 '07 LV8 shoes",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nike-Mens-Air-Force-1-07-LV8-Shoes-for-71-free-shipping/22522755.html?iref=rss"
     },
     {
+      "store": "WeShare Health",
+      "code": "SANTADEAL",
+      "desc": "Healthcare sharing membership application fee",
+      "discount": "$149 off",
+      "expires": 6,
+      "link": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-less-149-off/22516033.html?iref=rss"
+    },
+    {
       "store": "Nike",
       "code": "FINISH",
-      "desc": "Take an extra 25% off Air Force 1 sneakers using promo code.",
+      "desc": "Nike Air Force 1 sneakers collection",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nike-Finish-Strong-Air-Force-1-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22522754.html?iref=rss"
@@ -52,186 +108,162 @@
     {
       "store": "Nike",
       "code": "FINISH",
-      "desc": "Get an extra 25% off a large selection of discounted Nike men's shoes.",
+      "desc": "Nike men's shoes selection",
       "discount": "25% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Nike-Finish-Strong-Mens-Shoes-Deals-Extra-25-off-free-shipping-w-50/22522753.html?iref=rss"
     },
     {
-      "store": "Amazon",
-      "code": "18HN5VJM9EBF",
-      "desc": "Get the Memoket Gem AI voice recorder for $152 via coupon code.",
-      "discount": "$48 off",
+      "store": "Vantrue",
+      "code": "NEDASH45",
+      "desc": "Vantrue Nexus N5S 4-channel dash cam bundle with VP03 LTE module",
+      "discount": "$290 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Memoket/Memoket-Gem-Wearable-AI-Voice-Recorder/563722.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get an extra 25% off apparel, shoes, and accessories at Nike sale.",
-      "discount": "25% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Nike-Finish-Strong-Sale-Up-to-60-off-extra-25-off-free-shipping-w-50/22522752.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "DNEBCDS7",
-      "desc": "Apply coupon code to save $174.95 on Tineco Floor One S7 Smart Vacuum Mop.",
-      "discount": "25% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Tineco/Tineco-Floor-One-S7-Smart-Wet-Dry-Vacuum-Mop/557416.html?iref=rss"
-    },
-    {
-      "store": "Woot",
-      "code": "HOWDY",
-      "desc": "New customers use promo code to cut an extra $15 off clearance items.",
-      "discount": "$15 off",
-      "expires": 8,
-      "link": "https://www.dealnews.com/Woot-Under-the-Couch-Cushions-Clearance-Sale-Up-to-72-off-15-off-free-shipping-w-Prime/22522734.html?iref=rss"
-    },
-    {
-      "store": "RVshare",
-      "code": "NEWYEAR100",
-      "desc": "Save $100 on RV bookings of $600 or more with code.",
-      "discount": "$100 off",
-      "expires": 14,
-      "link": "https://www.dealnews.com/RVshare-RV-Rental-Deals-for-100-off-RV-rentals-of-600-free-shipping/22477011.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "Y4JE3WJG",
-      "desc": "Apply coupon code for a savings of $11 on PrunePro Pruning Shears.",
-      "discount": "55% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Prune-Pro-8-2-Bypass-Pruning-Shears-for-9-free-shipping-w-Prime/22458883.html?iref=rss"
-    },
-    {
-      "store": "WeShare Health",
-      "code": "SANTADEAL",
-      "desc": "Use code to waive the $149 application fee through December 26.",
-      "discount": "$149 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/We-Share-Health-Nonprofit-Healthcare-Sharing-Membership-Up-to-60-off-149-off/22516014.html?iref=rss"
-    },
-    {
-      "store": "Zupapa",
-      "code": "YVK68K8BFRRC",
-      "desc": "Apply coupon code for a savings of $900 on rectangular gymnastics trampoline.",
-      "discount": "50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Zupapa-Rectangular-Gymnastics-Trampoline-for-900-free-shipping/22477381.html?iref=rss"
+      "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "0KIMGDWW",
-      "desc": "Apply coupon code for a savings of $10.50 on kids walkie talkies.",
-      "discount": "50% off",
+      "desc": "Rechargeable video walkie talkies for kids 2-pack",
+      "discount": "$10.50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "ROAX4YYI",
-      "desc": "Apply coupon code for a savings of $22 on Anytiti Dimmable LED Driver.",
-      "discount": "50% off",
+      "desc": "Anytiti 60W 24V dimmable LED driver",
+      "discount": "$22 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss-c142"
     },
     {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "Use promo code to get an extra 8% off Walmart Outlet clearance at eBay.",
-      "discount": "8% off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Walmart-Outlet-Clearance-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22522289.html?iref=rss-c142"
-    },
-    {
       "store": "Amazon",
       "code": "18HN5VJM9EBF",
-      "desc": "Get the Memoket Gem AI voice recorder for $152 via coupon code.",
+      "desc": "Memoket Gem wearable AI voice recorder",
       "discount": "$48 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Memoket/Memoket-Gem-Wearable-AI-Voice-Recorder/563722.html?iref=rss-c142"
     },
     {
+      "store": "eBay",
+      "code": "VIPDEC2026SAVE8",
+      "desc": "Clearance tech and home items at Walmart Outlet on eBay",
+      "discount": "8% off",
+      "expires": 14,
+      "link": "https://www.dealnews.com/Walmart-Outlet-Clearance-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22522289.html?iref=rss-c142"
+    },
+    {
       "store": "Samsung",
       "code": "PAYPAL75",
-      "desc": "Promo code takes another $75 off Samsung Galaxy Z Fold8 when paying via PayPal.",
+      "desc": "Unlocked Samsung Galaxy Z Fold8 foldable smartphone with PayPal checkout",
       "discount": "$75 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Foldable-Smartphone-for-From-1-025-w-trade-in-free-shipping/22485672.html?iref=rss-c142"
     },
     {
-      "store": "Vantrue",
-      "code": "NEDASH45",
-      "desc": "Apply coupon code for a savings of $290 on Vantrue Dash Cam Bundle.",
-      "discount": "50% off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K streaming box",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "With promo code, the SeekBox S3 Pro streaming box costs $159.",
-      "discount": "47% off",
+      "desc": "SeekBox S3 Pro Android 4K streaming box",
+      "discount": "$140 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
+    },
+    {
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K streaming box",
+      "discount": "$140 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
     },
     {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "AliExpress Singles Day Sale coupon for $3 off $15 orders.",
-      "discount": "$3 off",
+      "store": "Amazon",
+      "code": "OP3U5G3S",
+      "desc": "Jaszdot 32-inch commercial multi-touch screen kiosk",
+      "discount": "$630 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "WINHOLIDAY26",
-      "desc": "Use promo code at checkout to unlock holiday price on Microsoft Windows 11 Pro.",
-      "discount": "64% off",
+      "store": "Amazon",
+      "code": "APTDDFB1",
+      "desc": "WDFUT 11-inch Android tablet bundle with keyboard and case",
+      "discount": "$60 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Get Microsoft Office Standard 2024 for 3 PCs for $14 with promo code.",
-      "discount": "90% off",
+      "store": "DigitalKeysBox",
+      "code": "HOLIDAYOFFICE",
+      "desc": "Microsoft Office Professional 2024 for Windows 2 PCs with Excel templates",
+      "discount": "$37.01 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
+    },
+    {
+      "store": "XGIMI",
+      "code": "XGDEALN",
+      "desc": "XGIMI Elfin Flip 4K Holiday Edition RGB triple laser projector",
+      "discount": "$210 off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
     },
     {
       "store": "Woot",
       "code": "APPLETEN",
-      "desc": "Woot offers an extra 10% off Apple iPads and MacBooks with promo code.",
+      "desc": "Discounted Apple iPads and MacBooks",
       "discount": "10% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Apple-iPads-Mac-Books-Deals-at-Woot-Up-to-31-off-extra-10-off-free-shipping-w-Prime/22519099.html?iref=rss-c39"
     },
     {
-      "store": "XGIMI",
-      "code": "XGDEALN12",
-      "desc": "With promo code, XGIMI Horizon 20 Pro 4K Projector costs $1,569.",
-      "discount": "37% off",
+      "store": "DigitalKeysBox",
+      "code": "DNBF3PC",
+      "desc": "Microsoft Office Standard 2024 lifetime license for 3 Windows PCs",
+      "discount": "$136 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
-      "store": "JQ Chess Studio",
-      "code": "DEALNEWS50",
-      "desc": "JQ Chess Studio for Windows is $50 via coupon code.",
-      "discount": "50% off",
+      "store": "DigitalKeysBox",
+      "code": "DNBUNDLE12",
+      "desc": "Microsoft Windows 11 Pro and Office Professional Plus 2024 bundle",
+      "discount": "$11.99 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DNVSPRO26",
-      "desc": "Get Microsoft Visual Studio 2026 Professional lifetime license for $30 with promo code.",
-      "discount": "94% off",
+      "store": "DigitalKeysBox",
+      "code": "DNBUNDLE",
+      "desc": "Microsoft Office 2024 Pro Plus, Project 2024, and Visio 2024 bundle",
+      "discount": "$16.99",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Visual-Studio-2026-Professional-Lifetime-License-1-PC-for-30-digital-delivery/22411062.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+    },
+    {
+      "store": "Amazon",
+      "code": "IX9DEALSBF",
+      "desc": "VZMORE iX9 Max Intel Core Ultra 9 mini desktop PC",
+      "discount": "$301.84 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/VZMORE-iX9-Max-Intel-Core-Ultra-9-Mini-Desktop-PC-for-797-free-shipping/22411449.html?iref=rss-c39"
+    },
+    {
+      "store": "DigitalKeysBox",
+      "code": "BF1299",
+      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 bundle",
+      "discount": "$24 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     }
   ]
 }

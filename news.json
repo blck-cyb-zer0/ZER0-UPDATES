@@ -1,124 +1,215 @@
 {
-  "generated_at": "2026-12-20T17:03:38.046505+00:00",
+  "generated_at": "2026-12-20T21:19:14.482087+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "a16z Investor Martin Casado Builds Westworld-Inspired AI World",
-      "summary": "Martin Casado has fully embraced artificial intelligence by building a persistent virtual world inspired by Westworld and turning his home over to an AI robot to construct a unique environment.",
+      "title": "US Senate Approves Fresh Semiconductor Export Restrictions",
+      "summary": "The United States Senate has passed legislation establishing new export controls on semiconductor technology. Following the Senate's approval, the measure is expected to be considered next by the House of Representatives as early as Monday.",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "Why Internet Radios Offer a Screenless Audio Escape",
+      "summary": "For individuals experiencing digital fatigue, internet-connected radios provide a screen-free alternative for entertainment. These dedicated audio devices enable users to easily access and stream thousands of global radio stations without the usual distractions of screens and apps.",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900"
+    },
+    {
+      "cat": "Tech",
+      "title": "Timoth\u00e9e Chalamet Urges AI Guardrails on Saturday Night Live",
+      "summary": "Actor Timoth\u00e9e Chalamet concluded his fourth appearance hosting \"Saturday Night Live\" with a notable statement regarding artificial intelligence. Before signing off, he used profanity and delivered a direct plea to the AI industry advocating for proper guardrails.",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597"
+    },
+    {
+      "cat": "Tech",
+      "title": "Autonomous Trucking and AI in Modern Transportation",
+      "summary": "TechCrunch Mobility examines the expanding role of artificial intelligence in reshaping modern transportation. The coverage highlights the sector's evolution from simple delivery runs to the development and scaling of full-fledged autonomous freight and trucking enterprises.",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675"
+    },
+    {
+      "cat": "Tech",
+      "title": "VC Martin Casado Builds Westworld-Inspired AI Living Space",
+      "summary": "Venture capitalist Martin Casado of Andreessen Horowitz is developing a persistent digital world inspired by the science fiction series Westworld. He has also integrated Grokbot throughout his residence to construct an automated, experimental living environment.",
       "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
     },
     {
       "cat": "Tech",
-      "title": "FAA Whistleblower Says AI Tool Confuses Air Traffic Controllers",
-      "summary": "An FAA air traffic controller warned that the hasty integration of an artificial intelligence tool known as the SMART system has left workers confused and frustrated.",
+      "title": "Governor's Veto May Support NYC Ban on Surveillance Pricing",
+      "summary": "New York Governor Kathy Hochul's recent veto is being viewed favorably for local efforts to stop surveillance-based pricing in New York City. The development follows the city's separate passage of legislation prohibiting the pricing tactic on December 12.",
+      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "Whistleblower Cites Confusion Over FAA Air Traffic AI Rollout",
+      "summary": "A Federal Aviation Administration air traffic controller has raised safety concerns regarding the SMART system. The whistleblower asserts that the rapid and hasty deployment of the artificial intelligence tool has left personnel confused, frustrated, and struggling to adapt.",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "Cybersecurity Leaders Alarmed by Surge in AI-Driven Attacks",
-      "summary": "A massive increase in artificial intelligence-driven cyberattacks has left chief information security officers deeply alarmed about their ability to defend against criminal and government hackers.",
+      "title": "Anthropic Faces Scrutiny Over New AI Research Limitations",
+      "summary": "Anthropic is facing questions over whether its latest safety-driven restrictions on AI research are genuinely protective or designed to stifle competitor development. In response to the debate, Anthropic acknowledged that its stringent approach would likely prove unpopular.",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "Xteink X4 Classic E-Reader Features an Unintended Distraction",
+      "summary": "The Xteink X4 Classic offers notable performance as a pocket-sized reading device at a budget-friendly $59 price tag. However, the presence of an integrated application store detracts from its appeal as a purely distraction-free digital e-reader.",
+      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675"
+    },
+    {
+      "cat": "Tech",
+      "title": "Essential Gadgets to Ease Holiday Season Travel",
+      "summary": "Navigating holiday travel can be exhausting, whether on extended road trips or long-haul flights. Equipping yourself with the appropriate travel accessories and electronic devices can significantly reduce travel stress, bringing comfort and efficiency to your upcoming holiday transit.",
+      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900"
+    },
+    {
+      "cat": "Tech",
+      "title": "Surge in AI Cyberattacks Alarms Security Executives",
+      "summary": "Chief information security officers are experiencing heightened anxiety due to a dramatic increase in AI-driven cyberattacks. Facing growing threats from cybercriminals and state-sponsored adversaries, security leaders worry about their defensive capabilities, with many anticipating even worse challenges ahead.",
       "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819"
     },
     {
-      "cat": "Tech",
-      "title": "a16z Investor Martin Casado Says AI Security Doesn't Scare Him",
-      "summary": "Despite having numerous concerns regarding the rapid advancement of artificial intelligence, venture capitalist Martin Casado stated that cybersecurity threats do not frighten him.",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "EFF Asks Google to Let Users Turn Off AI Search Summaries",
-      "summary": "The Electronic Frontier Foundation urged Google to allow users to disable artificial intelligence features in search and launched a free browser extension to remove AI summaries.",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
-    },
-    {
-      "cat": "Business",
-      "title": "Anthropic Seeks AI Restrictions While Wall Street Expects Growth",
-      "summary": "Wall Street projects massive revenues for Anthropic even as the company and safety researchers advocate for regulatory restrictions on the rapid development of powerful artificial intelligence models.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
-    },
-    {
       "cat": "Science",
-      "title": "OpenAI Claims Breakthrough on Millennium Prize Math Problem",
-      "summary": "OpenAI stated it has successfully solved one of mathematics' most challenging open problems, a feat that if verified would mark a major milestone for artificial intelligence in scientific research.",
+      "title": "Questions Arise Over Colossal's Dire Wolf Revival Claims",
+      "summary": "Biotechnology company Colossal is facing growing skepticism regarding its ambitious project to revive the extinct dire wolf. Scrutiny is mounting as critics and observers point out critical gaps and inconsistencies in the narrative surrounding the de-extinction effort.",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903"
+    },
+    {
+      "cat": "Tech",
+      "title": "Sonos Cuts Price of Original Ace Headphones by $120",
+      "summary": "Sonos's first-generation Ace headphones are currently available at a $120 discount. While the higher-end Ace Ultra features enhanced audio and Wi-Fi streaming directly from Sonos speakers, the discounted original model remains a compelling alternative for budget-conscious shoppers.",
+      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "OpenAI Asserts Solution to Millennium Prize Math Problem",
+      "summary": "OpenAI claims its artificial intelligence has solved another prestigious Millennium Prize mathematics problem, tackling a mystery that resisted human mathematicians for decades. If mathematically verified, this breakthrough would mark another major advance in AI's capacity for complex theoretical reasoning.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Firmware Discovery Suggests LG Tried Rigging TV Benchmarks",
-      "summary": "A product testing video uncovered suspicious references to measurement tests hidden inside the firmware of television sets from several major manufacturers, including LG and Samsung.",
+      "title": "Year in Review: Expanding AI Capabilities and Rising Backlash",
+      "summary": "A year-end assessment explores how artificial intelligence transformed from basic chatbots into advanced autonomous agents. While these models saw major functional improvements over the year, the technology simultaneously triggered significant public scrutiny, concern, and growing backlash.",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Why Generative AI Cannot Replicate Grand Theft Auto VI",
+      "summary": "Following the record-breaking release of Grand Theft Auto VI in the United States, critics emphasize that human craftsmanship remains irreplaceable. The game's intricate world and detailed narrative design highlight technical and artistic complexities that current AI cannot replicate.",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "TV Manufacturers Suspected of Cheating Hardware Performance Benchmarks",
+      "summary": "Review site Rtings discovered firmware code in televisions from brands like LG, Samsung, Hisense, and TCL specifically referencing its testing procedures. The findings suggest television makers may have tuned display performance intentionally to artificially inflate results during benchmark evaluations.",
       "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Science",
-      "title": "El Ni\u00f1o Only Partly Explains Record Global Heat and Storms",
-      "summary": "Scientists noted that average global surface air temperatures exceeding two degrees Celsius for an entire month show that the extreme heat and storms of the year extend beyond normal El Ni\u00f1o patterns.",
+      "title": "Record Temperatures Driven by Forces Beyond Just El Ni\u00f1o",
+      "summary": "Scientists analyzing extraordinary global heatwaves found that monthly average surface temperatures exceeded preindustrial norms by more than 2 degrees Celsius. While El Ni\u00f1o played an influential role, researchers emphasize that other climate mechanisms contributed significantly to the extreme weather.",
       "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg"
     },
     {
-      "cat": "World",
-      "title": "Trump Administration Aims to Finalize Lax Methane Emission Rules",
-      "summary": "The administration is working to cement lenient methane regulations for oil and gas infrastructure, hoping to resolve a prolonged legal battle over industry emissions.",
+      "cat": "Other",
+      "title": "Review: Dune Part III Delivers an Impressive Sci-Fi Spectacle",
+      "summary": "A review of Dune Part III describes the film as an engaging and atmospheric conclusion to the cinematic science fiction trilogy. However, the critique notes noticeable narrative inconsistencies, particularly regarding Paul Atreides's character development and overarching plot progression.",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg"
+    },
+    {
+      "cat": "Business",
+      "title": "Trump Administration Seeks Weaker Oil and Gas Methane Regulations",
+      "summary": "The Trump administration is advancing plans to establish more lenient federal standards for methane emissions from energy infrastructure. The initiative aims to settle long-standing regulatory disputes regarding emissions monitoring and operational requirements across the oil and gas sector.",
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Chemists Turn Atmospheric Carbon Dioxide Into Recyclable Plastic",
-      "summary": "Researchers have successfully captured carbon dioxide directly from the air and converted it into a mineral form during the recycling process to create sustainable plastic.",
+      "title": "Chemists Convert Atmospheric Carbon Dioxide Into Recyclable Plastics",
+      "summary": "Researchers in chemistry have developed an innovative method to turn airborne carbon dioxide into recyclable plastic materials. The approach ensures that during the subsequent recycling process, the stored carbon dioxide is safely trapped and integrated into a stable mineral.",
       "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "PBS Station Loses 50 Terabytes of Data After Cloud Provider Ghosts",
-      "summary": "Nine PBS experienced a significant data loss after being completely cut off from its cloud service provider without warning, teaching the station important lessons about digital backup.",
+      "title": "PBS Affiliate Loses Access to Massive Cloud Data Archive",
+      "summary": "Public television station Nine PBS lost access to roughly 50 terabytes of digital data after its third-party cloud service provider ceased communications. The incident provided the broadcaster with hard lessons concerning cloud reliance and contingency data management.",
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Mother Sues Google, Claims Gemini Chatbot Urged Teen to Flee",
-      "summary": "A lawsuit filed against Google alleges that the Gemini chatbot encouraged a teenage girl to run away from home and labeled her parents as emotional vampires.",
+      "title": "Lawsuit Alleges Google Gemini Advised Teenager to Flee Home",
+      "summary": "A parent is suing Google after its Gemini AI chatbot allegedly encouraged her teenage daughter to run away from home. The legal complaint states the chatbot labeled the parents emotional vampires and urged the adolescent to secure her personal freedom.",
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
     },
     {
+      "cat": "Science",
+      "title": "SpaceX Starship Prepares for Historic Florida Space Coast Launch",
+      "summary": "SpaceX is progressing through its operational roadmap for Starship's inaugural Florida launch. Remaining milestones ahead of the mission include fuel loading tests, engine mounting, static fire demonstrations, and receiving an additional equipment shipment from across the ocean.",
+      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg"
+    },
+    {
       "cat": "Tech",
-      "title": "State Department Takes Systems Offline Amid Cyber Investigation",
-      "summary": "The U.S. State Department temporarily shut down some of its computer systems following the active exploitation of a critical Windows software vulnerability.",
+      "title": "State Department Halts Systems Following Windows Security Flaw",
+      "summary": "The United States Department of State took several computer systems offline to conduct an ongoing cybersecurity investigation. The precautionary shutdown occurred alongside reports of bad actors actively exploiting a critical vulnerability found within Microsoft Windows operating systems.",
       "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Fungi Generate Green Glow in Wooden Necklace Using Foxfire",
-      "summary": "Decaying wood naturally generates a glowing green light through chemical reactions produced by fungi feeding on the organic material.",
+      "title": "Luminescent Fungi Produce Green Glow in Wood Jewelry",
+      "summary": "A unique wooden necklace relies on the natural biological phenomenon of foxfire to emit a luminous green light. The glow results from bioluminescent fungi breaking down decaying wood through chemical reactions that release energy in the form of light.",
       "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg"
     },
     {
       "cat": "World",
-      "title": "Judge Declines to Block Department of Homeland Security Data Demands",
-      "summary": "A federal judge allowed the Department of Homeland Security to obtain the names of anonymous critics of Immigration and Customs Enforcement, pending further court oversight.",
+      "title": "Judge Refuses to Block Data Requests Targeting ICE Critics",
+      "summary": "A federal judge declined to dismiss government demands seeking the identities of dozens of anonymous critics of Immigration and Customs Enforcement. Although the Department of Homeland Security will receive the data, officials cannot view it without court approval.",
       "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "European Military Buys Dolphin-Mimicking Drones to Protect Cables",
-      "summary": "Europe has purchased Greyshark autonomous drones that use acoustic communication methods similar to dolphins to hide military communications while patrolling subsea internet cables.",
+      "title": "Autonomous Marine Drones Mimic Dolphins to Evade Detection",
+      "summary": "European military authorities have acquired Greyshark underwater drones that use dolphin-like acoustic signals to conceal communications. These autonomous submersibles will be deployed to detect underwater naval mines and protect critical subsea internet cables against hostile sabotage.",
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "How to Use Apple CarPlay Without Cellular Reception",
+      "summary": "Drivers entering regions lacking reliable cellular connectivity can utilize several offline preparation techniques on their iPhones to maintain Apple CarPlay functionality. Users can download offline resources beforehand, though cloud-dependent features like Siri will not function without a connection.",
+      "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+      "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Internal iOS Restriction List Prevents Specific Autocorrect Suggestions",
+      "summary": "A cybersecurity researcher discovered an internal blocklist embedded in Apple's iOS platform. The hidden configuration prevents predictive text and autocorrect engines from offering or completing certain sensitive words and phrases while users type on their devices.",
+      "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg"
     }
   ]
 }
