@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:13:56.943652+00:00",
+  "generated_at": "2026-12-20T06:47:39.569544+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -47,5 +47,31 @@
       "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "prediction": "Brighton's attacking fluidity and home advantage make them strong favorites to control possession and secure a victory against Ipswich."
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "prediction": "Expect a fiercely contested, low-scoring battle with Forest aiming to leverage home support against a resilient Everton defense."
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "prediction": "Sunderland will rely on intense home backing, but Crystal Palace's established Premier League quality could give them the decisive edge."
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "prediction": "Arsenal should dominate territory at home, but Manchester United's counter-attacking threat ensures a tightly matched, high-stakes encounter."
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "prediction": "A dynamic clash between two quality sides where Villa's tactical discipline will severely test Chelsea's attacking firepower at Stamford Bridge."
+    }
+  ]
 }
