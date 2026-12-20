@@ -1,122 +1,42 @@
 {
-  "generated_at": "2026-12-20T04:22:31.748607+00:00",
+  "generated_at": "2026-12-20T11:51:14.691068+00:00",
   "coupons": [
     {
-      "store": "Samsung",
-      "code": "PAYPAL75",
-      "desc": "Save an extra $75 on unlocked Samsung Galaxy Z Fold8 via PayPal checkout.",
-      "discount": "$75 off",
+      "store": "Amazon",
+      "code": "APTDDFB1",
+      "desc": "Save $60 on the WDFUT 11-inch Android tablet bundle using the promo code at checkout.",
+      "discount": "$60 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Foldable-Smartphone-for-From-1-025-w-trade-in-free-shipping/22485672.html?iref=rss"
+      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss"
     },
     {
-      "store": "Kohl's",
-      "code": "TAKE25OFF",
-      "desc": "Take an extra 25% off most items during the Kohl's Holiday Blitz sale event.",
-      "discount": "25% off",
+      "store": "Amazon",
+      "code": "HC6XPBR9",
+      "desc": "Get a rechargeable LED flashlight for $10 by applying this coupon code at Amazon checkout.",
+      "discount": "$14 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Kohls-Holiday-Blitz-Stocking-Stuffers-for-All-under-10-extra-25-off-most-items-free-shipping/22519631.html?iref=rss"
-    },
-    {
-      "store": "Foot Locker",
-      "code": "GIFTS20",
-      "desc": "Save an extra 20% off orders over $100 on footwear and apparel.",
-      "discount": "20% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Foot-Locker-Mens-Holiday-Sale-for-Up-to-60-off-extra-20-to-25-off-over-100-free-shipping/22519579.html?iref=rss"
-    },
-    {
-      "store": "Foot Locker",
-      "code": "GIFTS25",
-      "desc": "Save an extra 25% off orders over $200 on footwear and apparel.",
-      "discount": "25% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Foot-Locker-Mens-Holiday-Sale-for-Up-to-60-off-extra-20-to-25-off-over-100-free-shipping/22519579.html?iref=rss"
+      "link": "https://www.dealnews.com/Rechargeable-LED-Flashlight-for-10-free-shipping-w-Prime/22501043.html?iref=rss"
     },
     {
       "store": "Costco",
       "code": "NEWMBR26",
-      "desc": "Get a $45 Digital Costco Shop Card when joining as a new member with auto-renewal.",
+      "desc": "Join Costco as a new Gold Star member and receive a $45 Digital Costco Shop Card.",
       "discount": "$45 card",
       "expires": 5,
       "link": "https://www.dealnews.com/Costco-1-Year-Gold-Star-Membership-for-65-w-45-Costco-Shop-Card-free-shipping/22519337.html?iref=rss"
     },
     {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get Nike Men's Burrow Slippers for $31 with promo code.",
-      "discount": "Extra 25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-Burrow-Slippers-for-31-free-shipping-w-50/22519537.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get Nike Men's Flex Train Shoes for $31 using promo code.",
-      "discount": "Extra 25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-Flex-Train-Shoes-for-31-free-shipping-w-50/22500578.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get Nike Men's Kobe Offcourt Slides for $17 using promo code.",
-      "discount": "Extra 25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-Kobe-Offcourt-Slides-for-17-free-shipping-w-50/22519524.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "0ZQU62SS",
-      "desc": "Save $73 on Hurricane Glass Candle Holders 10-Pack with coupon code.",
-      "discount": "$73 off",
+      "store": "eBay",
+      "code": "VIPDEC2026SAVE8",
+      "desc": "Take an extra 8% off Walmart outlet clearance items on eBay using this promo code.",
+      "discount": "8% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Hurricane-Glass-Candle-Holders-10-Pack-for-27-free-shipping/22519523.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get an extra 25% off Nike Air Max shoes selection using promo code.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Air-Max-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22500703.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get an extra 25% off Nike men's slides using promo code.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Mens-Slides-for-From-13-ending-today-free-shipping-w-50/22497508.html?iref=rss"
-    },
-    {
-      "store": "WeShare Health",
-      "code": "SANTADEAL",
-      "desc": "WeShare Health is waiving its $149 application fee with promo code.",
-      "discount": "$149 off",
-      "expires": 7,
-      "link": "https://www.dealnews.com/We-Share-Health-Non-Profit-Healthcare-Membership-Up-to-60-off-extra-149-off/22519379.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get an extra 25% off Nike Jordan shoes deals using promo code.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Finish-Strong-Jordan-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22497492.html?iref=rss"
-    },
-    {
-      "store": "Nike",
-      "code": "FINISH",
-      "desc": "Get an extra 25% off Nike men's shoes deals using promo code.",
-      "discount": "25% off",
-      "expires": 1,
-      "link": "https://www.dealnews.com/Nike-Finish-Strong-Mens-Shoes-Deals-Up-to-60-off-extra-25-off-free-shipping-w-50/22497459.html?iref=rss"
+      "link": "https://www.dealnews.com/Walmart-Outlet-Clearance-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22522289.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "ROAX4YYI",
-      "desc": "Save $22 on Anytiti 60W Dimmable LED Driver with coupon code.",
+      "desc": "Save $22 on the Anytiti 60W 24V Dimmable LED Driver with this checkout promo code.",
       "discount": "$22 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Anytiti-60-W-24-V-Dimmable-LED-Driver-for-21-free-shipping-w-Prime/22501055.html?iref=rss-c142"
@@ -124,7 +44,7 @@
     {
       "store": "Samsung",
       "code": "PAYPAL75",
-      "desc": "Save an extra $75 on unlocked Samsung Galaxy Z Fold8 via PayPal checkout.",
+      "desc": "Take an extra $75 off the unlocked Samsung Galaxy Z Fold8 when paying via PayPal.",
       "discount": "$75 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Unlocked-Samsung-Galaxy-Z-Fold8-Foldable-Smartphone-for-From-1-025-w-trade-in-free-shipping/22485672.html?iref=rss-c142"
@@ -132,7 +52,7 @@
     {
       "store": "Vantrue",
       "code": "NEDASH45",
-      "desc": "Save $290 on Vantrue Nexus N5S Dash Cam Bundle with coupon code.",
+      "desc": "Save $290 on the Vantrue Nexus N5S 4-Channel Dash Cam Bundle using this coupon code.",
       "discount": "$290 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Vantrue/Vantrue-Nexus-N5-S-4-Channel-Dash-Cam-Bundle-w-VP03-LTE/572184.html?iref=rss-c142"
@@ -140,122 +60,90 @@
     {
       "store": "Amazon",
       "code": "0KIMGDWW",
-      "desc": "Save $10.50 on Rechargeable Video Walkie Talkies for Kids 2-Pack with coupon code.",
+      "desc": "Save $10.50 on a 2-pack of rechargeable video walkie talkies for kids at Amazon checkout.",
       "discount": "$10.50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
     },
     {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Save $3 off orders of $15 or more during the Singles Day Sale.",
-      "discount": "$3 off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get the SeekBox S3 Pro Android 4K Streaming Box for a discounted price using this code.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "USAFF5",
-      "desc": "Save $5 off orders of $29 or more during the Singles Day Sale.",
-      "discount": "$5 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159 using promo code.",
-      "discount": "47% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "Get SeekBox S3 Pro Android 4K Streaming Box for $159 using promo code.",
-      "discount": "47% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "Get SeekBox S3 Pro 4K Streaming Device for $159 using coupon code.",
-      "discount": "47% off",
+      "desc": "Get the SeekBox S3 Pro 4K Streaming Device for $159 using this coupon code at checkout.",
+      "discount": "$140 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "OP3U5G3S",
-      "desc": "Save $630 on Jaszdot 32\" Touch Screen Kiosk using coupon code.",
+      "desc": "Save $630 on the Jaszdot 32-inch Touch Screen Kiosk using this coupon code at checkout.",
       "discount": "$630 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
     },
     {
-      "store": "Amazon",
-      "code": "APTDDFB1",
-      "desc": "Save $60 on WDFUT 11\" Android Tablet Bundle with keyboard using coupon code.",
-      "discount": "$60 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
-    },
-    {
       "store": "Digitalkeysbox",
       "code": "MACHOLIDAY26",
-      "desc": "Get Microsoft Office Standard 2024 for Mac for $12.99 using promo code.",
+      "desc": "Get Microsoft Office Standard 2024 for Mac for a special holiday price using this code.",
       "discount": "Special price",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
     },
     {
+      "store": "Digitalkeysbox",
+      "code": "BF1299",
+      "desc": "Get Microsoft Windows 11 Pro and Office Professional 2024 bundle for $13 using this code.",
+      "discount": "65% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
+    },
+    {
       "store": "Woot",
       "code": "APPLETEN",
-      "desc": "Get an extra 10% off already-discounted Apple iPads and MacBooks with promo code.",
-      "discount": "Extra 10% off",
+      "desc": "Get an extra 10% off already-discounted Apple iPads and MacBooks at Woot with this code.",
+      "discount": "10% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Apple-iPads-Mac-Books-Deals-at-Woot-Up-to-31-off-extra-10-off-free-shipping-w-Prime/22519099.html?iref=rss-c39"
     },
     {
-      "store": "XGIMI",
-      "code": "XGDEALN12",
-      "desc": "Get XGIMI Horizon 20 Pro Holiday Edition 4K Projector for $1,569 using promo code.",
-      "discount": "Special price",
-      "expires": 1,
-      "link": "https://www.dealnews.com/XGIMI-Horizon-20-Pro-Holiday-Edition-4-K-Projector-for-1-569-free-shipping/22489063.html?iref=rss-c39"
-    },
-    {
       "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Get Microsoft Office Standard 2024 for 3 Windows PCs for $13.99 using promo code.",
+      "code": "DNMACBF",
+      "desc": "Get Microsoft Office 2024 for Mac and a habit tracker bundle for $13 using this code.",
       "discount": "Special price",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBUNDLE",
-      "desc": "Get Microsoft Office 2024 Professional Plus bundle for $16.99 using promo code.",
-      "discount": "Special price",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
       "store": "XGIMI",
       "code": "XGDEALN",
-      "desc": "Get XGIMI Elfin Flip 4K Holiday Edition Projector for $789 using promo code.",
-      "discount": "Special price",
-      "expires": 1,
+      "desc": "Get the XGIMI Elfin Flip 4K Holiday Edition Projector for $789 using this promo code.",
+      "discount": "$210 off",
+      "expires": 5,
       "link": "https://www.dealnews.com/XGIMI-Elfin-Flip-4-K-Holiday-Edition-RGB-Triple-Laser-Projector-for-789-shipping-varies/22485376.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "WINHOLIDAY26",
-      "desc": "Get Microsoft Windows 11 Pro Lifetime License for $8.99 using promo code.",
+      "desc": "Upgrade to Microsoft Windows 11 Pro for just $8.99 using this holiday checkout promo code.",
       "discount": "64% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
+    },
+    {
+      "store": "Amazon",
+      "code": "IX9DEALSBF",
+      "desc": "Get the VZMORE iX9 Max Mini Desktop PC for $797 using this checkout promo code.",
+      "discount": "$300 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/VZMORE-iX9-Max-Intel-Core-Ultra-9-Mini-Desktop-PC-for-797-free-shipping/22411449.html?iref=rss-c39"
     }
   ]
 }
