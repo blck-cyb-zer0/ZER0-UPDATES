@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-20T17:36:50.286846+00:00",
+  "generated_at": "2026-12-20T20:55:33.445215+00:00",
   "matches": [
     {
       "competition": "PL",
       "home": "Brighton & Hove Albion FC",
       "away": "Ipswich Town FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-20T14:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 4,
+      "away_score": 0
     },
     {
       "competition": "PL",
       "home": "Nottingham Forest FC",
       "away": "Everton FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-20T14:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 2,
+      "away_score": 1
     },
     {
       "competition": "PL",
       "home": "Sunderland AFC",
       "away": "Crystal Palace FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-20T14:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 2,
+      "away_score": 2
     },
     {
       "competition": "PL",
       "home": "Arsenal FC",
       "away": "Manchester United FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-20T16:30:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 3,
+      "away_score": 2
     },
     {
       "competition": "PL",
@@ -49,29 +49,9 @@
   ],
   "predictions": [
     {
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "prediction": "Brighton's attacking fluidity and home advantage should give them the edge over a resilient Ipswich side."
-    },
-    {
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
-      "prediction": "A tightly contested physical battle is expected, with Forest likely using home support to narrowly edge Everton."
-    },
-    {
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
-      "prediction": "Crystal Palace's top-flight quality and pace on the counter could prove difficult for Sunderland to contain."
-    },
-    {
-      "home": "Arsenal FC",
-      "away": "Manchester United FC",
-      "prediction": "Arsenal's tactical structure at the Emirates should give them the upper hand in a high-intensity, competitive clash."
-    },
-    {
       "home": "Chelsea FC",
       "away": "Aston Villa FC",
-      "prediction": "Both sides possess potent attacking options, pointing toward an entertaining and closely fought encounter at Stamford Bridge."
+      "prediction": "Chelsea's home advantage gives them a slight edge, though Aston Villa's disciplined setup promises a competitive, closely fought encounter."
     }
   ]
 }
