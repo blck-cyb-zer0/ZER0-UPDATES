@@ -1,51 +1,6 @@
 {
-  "generated_at": "2026-12-19T22:26:04.221427+00:00",
+  "generated_at": "2026-12-20T01:13:56.943652+00:00",
   "matches": [
-    {
-      "competition": "PL",
-      "home": "Brentford FC",
-      "away": "Newcastle United FC",
-      "status": "TIMED",
-      "utc_date": "2026-12-19T12:30:00Z",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "competition": "PL",
-      "home": "Leeds United FC",
-      "away": "Fulham FC",
-      "status": "TIMED",
-      "utc_date": "2026-12-19T15:00:00Z",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "competition": "PL",
-      "home": "Manchester City FC",
-      "away": "Hull City AFC",
-      "status": "TIMED",
-      "utc_date": "2026-12-19T15:00:00Z",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "competition": "PL",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City FC",
-      "status": "TIMED",
-      "utc_date": "2026-12-19T15:00:00Z",
-      "home_score": null,
-      "away_score": null
-    },
-    {
-      "competition": "PL",
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
-      "status": "TIMED",
-      "utc_date": "2026-12-19T17:30:00Z",
-      "home_score": null,
-      "away_score": null
-    },
     {
       "competition": "PL",
       "home": "Brighton & Hove Albion FC",
