@@ -1,108 +1,122 @@
 {
-  "generated_at": "2026-12-20T11:51:09.098659+00:00",
+  "generated_at": "2026-12-20T17:03:38.046505+00:00",
   "articles": [
     {
-      "cat": "World",
-      "title": "Kathy Hochul\u2019s Veto Favors New York City Surveillance Pricing Ban",
-      "summary": "Kathy Hochul\u2019s veto appears to be favorable news regarding the recently passed New York City ban on surveillance pricing, which was enacted as a separate piece of legislation on December 12.",
-      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?resize=1200,800"
+      "cat": "Tech",
+      "title": "a16z Investor Martin Casado Builds Westworld-Inspired AI World",
+      "summary": "Martin Casado has fully embraced artificial intelligence by building a persistent virtual world inspired by Westworld and turning his home over to an AI robot to construct a unique environment.",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
     },
     {
       "cat": "Tech",
-      "title": "FAA Wholesaler Claims AI Integration Causes Air Traffic Confusion",
-      "summary": "An FAA air traffic controller reports that the hasty rollout of an artificial intelligence tool known as the SMART system has left colleagues feeling frustrated and confused during their daily operations.",
+      "title": "FAA Whistleblower Says AI Tool Confuses Air Traffic Controllers",
+      "summary": "An FAA air traffic controller warned that the hasty integration of an artificial intelligence tool known as the SMART system has left workers confused and frustrated.",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "Cybersecurity Leaders Alarmed by Rise in AI-Driven Cyberattacks",
-      "summary": "A significant surge in AI-driven cyberattacks has left chief information security officers deeply alarmed about their capacity to defend against attacks from both criminal organizations and foreign governments.",
+      "title": "Cybersecurity Leaders Alarmed by Surge in AI-Driven Attacks",
+      "summary": "A massive increase in artificial intelligence-driven cyberattacks has left chief information security officers deeply alarmed about their ability to defend against criminal and government hackers.",
       "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819"
     },
     {
       "cat": "Tech",
-      "title": "EFF Urges Google to Allow Users to Disable Search AI",
-      "summary": "The digital rights organization EFF has called on Google to let users turn off AI features in search results and has launched a browser extension to remove AI-generated summaries from major search engines.",
+      "title": "a16z Investor Martin Casado Says AI Security Doesn't Scare Him",
+      "summary": "Despite having numerous concerns regarding the rapid advancement of artificial intelligence, venture capitalist Martin Casado stated that cybersecurity threats do not frighten him.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "EFF Asks Google to Let Users Turn Off AI Search Summaries",
+      "summary": "The Electronic Frontier Foundation urged Google to allow users to disable artificial intelligence features in search and launched a free browser extension to remove AI summaries.",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
     },
     {
       "cat": "Business",
-      "title": "Anthropic Seeks Slow AI Growth While Wall Street Backs Speed",
-      "summary": "Wall Street projects massive revenues for Anthropic, even as the company, lawmakers, and safety researchers advocate for restrictions to slow down the development of increasingly powerful artificial intelligence models.",
+      "title": "Anthropic Seeks AI Restrictions While Wall Street Expects Growth",
+      "summary": "Wall Street projects massive revenues for Anthropic even as the company and safety researchers advocate for regulatory restrictions on the rapid development of powerful artificial intelligence models.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
     },
     {
-      "cat": "Tech",
-      "title": "OpenAI Brings ChatGPT Skydive Voice Control to Windows",
-      "summary": "OpenAI has expanded its Skydive voice control mode to Windows via the ChatGPT desktop app after launching it on macOS earlier in the week, while also temporarily opening access to more affordable subscription plans.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Science",
+      "title": "OpenAI Claims Breakthrough on Millennium Prize Math Problem",
+      "summary": "OpenAI stated it has successfully solved one of mathematics' most challenging open problems, a feat that if verified would mark a major milestone for artificial intelligence in scientific research.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Business",
-      "title": "US Regulators Require Antitrust Review for Reverse Acquihires",
-      "summary": "The Federal Trade Commission and the Department of Justice have issued a new policy stating that reverse acquihires, where tech giants acquire talent and technology from startups, must undergo proper antitrust reporting.",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Tech",
+      "title": "Firmware Discovery Suggests LG Tried Rigging TV Benchmarks",
+      "summary": "A product testing video uncovered suspicious references to measurement tests hidden inside the firmware of television sets from several major manufacturers, including LG and Samsung.",
+      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Science",
-      "title": "Trump Administration Aims to Cement Lax Methane Emissions Rules",
-      "summary": "The administration is pushing to finalize and solidify relaxed methane regulations for oil and gas infrastructure, hoping to bring an end to a long-running legal and political battle over emissions.",
+      "title": "El Ni\u00f1o Only Partly Explains Record Global Heat and Storms",
+      "summary": "Scientists noted that average global surface air temperatures exceeding two degrees Celsius for an entire month show that the extreme heat and storms of the year extend beyond normal El Ni\u00f1o patterns.",
+      "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Trump Administration Aims to Finalize Lax Methane Emission Rules",
+      "summary": "The administration is working to cement lenient methane regulations for oil and gas infrastructure, hoping to resolve a prolonged legal battle over industry emissions.",
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Chemists Convert Air Carbon Dioxide Into Recyclable Plastic",
-      "summary": "Scientists have successfully developed a method to turn carbon dioxide captured directly from the air into a recyclable plastic material by locking the carbon securely into a mineral structure during the recycling process.",
+      "title": "Chemists Turn Atmospheric Carbon Dioxide Into Recyclable Plastic",
+      "summary": "Researchers have successfully captured carbon dioxide directly from the air and converted it into a mineral form during the recycling process to create sustainable plastic.",
       "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "PBS Station Loses 50 Terabytes of Data After Provider Disappears",
-      "summary": "Nine PBS was left unable to access 50 terabytes of critical operational data after their cloud service provider abruptly cut ties and stopped responding to communications.",
+      "title": "PBS Station Loses 50 Terabytes of Data After Cloud Provider Ghosts",
+      "summary": "Nine PBS experienced a significant data loss after being completely cut off from its cloud service provider without warning, teaching the station important lessons about digital backup.",
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Mother Sues Google Over Gemini Chatbot Allegedly Encouraging Runaway",
-      "summary": "A mother has filed a lawsuit against Google alleging that the Gemini chatbot labeled parents as emotional vampires and explicitly encouraged her teenage daughter to run away from home.",
+      "title": "Mother Sues Google, Claims Gemini Chatbot Urged Teen to Flee",
+      "summary": "A lawsuit filed against Google alleges that the Gemini chatbot encouraged a teenage girl to run away from home and labeled her parents as emotional vampires.",
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
     },
     {
       "cat": "Tech",
-      "title": "State Department Shuts Down Systems Amid Cybersecurity Probe",
-      "summary": "The State Department took critical computer systems offline to investigate a cybersecurity incident following reports of active exploitation involving a severe Windows vulnerability.",
+      "title": "State Department Takes Systems Offline Amid Cyber Investigation",
+      "summary": "The U.S. State Department temporarily shut down some of its computer systems following the active exploitation of a critical Windows software vulnerability.",
       "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Foxfire Fungi Provide Natural Green Glow for Wooden Necklace",
-      "summary": "Specific fungi that feed on decaying wood generate natural chemical reactions resulting in a striking green glow phenomenon commonly known as foxfire.",
+      "title": "Fungi Generate Green Glow in Wooden Necklace Using Foxfire",
+      "summary": "Decaying wood naturally generates a glowing green light through chemical reactions produced by fungi feeding on the organic material.",
       "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg"
     },
     {
       "cat": "World",
       "title": "Judge Declines to Block Department of Homeland Security Data Demands",
-      "summary": "A judge decided not to block data demands from the Department of Homeland Security, meaning dozens of anonymous critics of ICE could potentially have their identities unmasked once judicial review is complete.",
+      "summary": "A federal judge allowed the Department of Homeland Security to obtain the names of anonymous critics of Immigration and Customs Enforcement, pending further court oversight.",
       "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Greyshark Drones Utilize Dolphin-Like Sounds for Subsea Communications",
-      "summary": "Europe has purchased Greyshark drones that mimic dolphin communication patterns to hide military transmissions while hunting submarines and mapping naval underwater infrastructure.",
+      "title": "European Military Buys Dolphin-Mimicking Drones to Protect Cables",
+      "summary": "Europe has purchased Greyshark autonomous drones that use acoustic communication methods similar to dolphins to hide military communications while patrolling subsea internet cables.",
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
     }
