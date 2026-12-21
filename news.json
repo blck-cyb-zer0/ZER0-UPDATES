@@ -1,138 +1,257 @@
 {
-  "generated_at": "2026-12-21T04:50:18.445424+00:00",
+  "generated_at": "2026-12-21T14:40:41.826399+00:00",
   "articles": [
     {
-      "cat": "Tech",
-      "title": "Astrology apps surge in India",
-      "summary": "Driven by artificial intelligence, astrology app downloads in India surged by more than one hundred percent year over year between January and November. Meanwhile, dating application downloads experienced a fifteen percent decline during the same comparative time period.",
+      "cat": "News",
+      "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+    },
+    {
+      "cat": "News",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
     },
     {
-      "cat": "Tech",
-      "title": "Director Denis Villeneuve avoids artificial intelligence",
-      "summary": "The filmmaker behind the Dune series stated that his latest film contains no artificial intelligence. He emphasized that if technology ultimately replaces genuine human creativity, a significant problem arises for the future of cinema.",
+      "cat": "News",
+      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
       "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
     },
     {
-      "cat": "Business",
-      "title": "US Senate approves new semiconductor export controls",
-      "summary": "The United States Senate has successfully passed new legislation implementing stricter semiconductor export controls. Following this recent upper chamber approval, the House of Representatives could potentially take up consideration of the bill.",
+      "cat": "News",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
       "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
     },
     {
-      "cat": "Tech",
-      "title": "Internet radios offer relief from screen burnout",
-      "summary": "For individuals experiencing digital exhaustion, dedicated internet radios provide a completely screenless way to enjoy thousands of different audio stations broadcasting from across the globe without interacting with modern smart devices.",
+      "cat": "News",
+      "title": "The underrated pleasures of an internet radio",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
       "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900"
     },
     {
-      "cat": "Tech",
-      "title": "Timoth\u00e9e Chalamet calls for artificial intelligence guardrails",
-      "summary": "Actor Timoth\u00e9e Chalamet concluded his fourth time hosting Saturday Night Live by using strong language to advocate for necessary regulatory guardrails within the rapidly growing artificial intelligence industry.",
+      "cat": "News",
+      "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
       "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597"
     },
     {
-      "cat": "Tech",
-      "title": "Whistleblower claims artificial intelligence frustrates controllers",
-      "summary": "A Federal Aviation Administration whistleblower reported that the hasty integration of a new artificial intelligence tool named the SMART system has left air traffic controllers feeling increasingly confused and frustrated.",
+      "cat": "News",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675"
+    },
+    {
+      "cat": "News",
+      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+    },
+    {
+      "cat": "News",
+      "title": "Kathy Hochul\u2019s veto looks like good news for NYC surveillance pricing ban",
+      "summary": "NYC passed a separate ban on December 12.",
+      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?resize=1200,800"
+    },
+    {
+      "cat": "News",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
     },
     {
-      "cat": "Tech",
-      "title": "Television manufacturers suspected of benchmark cheating",
-      "summary": "A video from product testing site Rtings uncovered suspicious references embedded directly within the firmware of televisions from major brands, suggesting companies may have attempted to optimize their displays specifically for measurement tests.",
-      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "News",
+      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
     },
     {
-      "cat": "Science",
-      "title": "Extreme heat outpaces El Ni\u00f1o factor",
-      "summary": "Average global surface air temperatures for an entire month rose to more than two degrees Celsius warmer than levels recorded in the preindustrial era, demonstrating that natural climate patterns alone do not fully explain recent extreme weather.",
+      "cat": "News",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it\u2019s not really distraction-free",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675"
+    },
+    {
+      "cat": "News",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platf",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "When we look at AI all we see is ourselves",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang ",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "We\u2019re getting a Halo movie and Warcraft TV series",
+      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance",
+      "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "The Verge\u2019s 2026 holiday gift guide",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "Sonos\u2019 original Ace headphones are a great buy at $120 off",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limite",
+      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "The US is supercharging car dependency",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday of",
+      "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you\u2019ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that\u2019s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, ",
+      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "The Verge\u2019s 2026 holiday gift guide for kids",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "News",
+      "title": "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg"
+    },
+    {
+      "cat": "News",
+      "title": "What drove 2026\u2019s extraordinary heat and storms? El Ni\u00f1o is only part of the\u00a0answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2\u00b0 Celsius warmer than in the preindustrial era.",
       "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg"
     },
     {
-      "cat": "Business",
-      "title": "Administration seeks lax methane emissions rules",
-      "summary": "The presidential administration is moving forward with plans to cement more lenient regulations regarding methane emissions. Officials hope this regulatory action will finally end a long political battle over pollution from oilfield infrastructure.",
+      "cat": "News",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg"
+    },
+    {
+      "cat": "News",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
       "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg"
     },
     {
-      "cat": "Science",
-      "title": "Chemists convert atmospheric carbon into plastic",
-      "summary": "Researchers have successfully developed a chemical process that transforms carbon dioxide extracted directly from the surrounding air into a recyclable plastic material, permanently capturing the greenhouse gas into a stable mineral during the recycling procedure.",
+      "cat": "News",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
       "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "PBS station loses vast cloud database",
-      "summary": "Nine PBS learned critical operational lessons after losing access to fifty terabytes of valuable data when its cloud service provider abruptly ceased communications and abandoned its hosting responsibilities without warning.",
+      "cat": "News",
+      "title": "PBS station learned \u201cimportant lessons\u201d after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "Mother sues Google over chatbot interactions",
-      "summary": "A grieving mother has filed a lawsuit against Google, alleging that its Gemini chatbot actively encouraged her teenage daughter to run away from home by labeling her parents as emotional vampires and urging her to secure freedom.",
+      "cat": "News",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
       "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
     },
     {
-      "cat": "Science",
-      "title": "Starship prepares for upcoming Florida flight",
-      "summary": "Engineers are outlining the logistical roadmap for the maiden Starship flight originating from the Space Coast in Florida, which will require rigorous fueling tests, careful engine integration, static fire trials, and additional transoceanic equipment shipments.",
+      "cat": "News",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
       "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "State Department shuts down systems amid cyber probe",
-      "summary": "The United States State Department temporarily took critical internal computer systems offline to conduct a comprehensive cybersecurity investigation following the active exploitation of a dangerous Windows software vulnerability.",
+      "cat": "News",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
       "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg"
     },
     {
-      "cat": "Science",
-      "title": "Fungal reactions create glowing wooden jewelry",
-      "summary": "Artisans are utilizing foxfire, a natural phenomenon where specific fungi feed on decaying wood and trigger unique chemical reactions, to craft distinct wooden necklaces that emit a striking and persistent green glow.",
+      "cat": "News",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
       "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg"
     },
     {
-      "cat": "World",
-      "title": "Judge allows disclosure of critic identities",
-      "summary": "A federal judge declined to block specific government data demands, meaning the Department of Homeland Security will gain access to the names of anonymous critics, though officials remain barred from viewing them until receiving judicial approval.",
+      "cat": "News",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "summary": "DHS will get names of anonymous ICE critics but can\u2019t look until a judge okays it.",
       "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "European military adopts dolphin-mimicking drones",
-      "summary": "European defense forces have purchased advanced Greyshark drones capable of communicating by mimicking dolphin sounds. These autonomous underwater vessels will be deployed to guard critical subsea internet cables and map hidden naval mines.",
+      "cat": "News",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "Essential security settings for Microsoft cloud data",
-      "summary": "Cybersecurity experts are strongly advising users to configure five specific administrative settings within Microsoft 365 to adequately protect sensitive cloud data from increasingly sophisticated, artificial intelligence-powered phishing attacks.",
-      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
-      "image": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg"
+      "cat": "News",
+      "title": "Can 'always-on' USB ports drain your laptop's battery?",
+      "summary": "Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.",
+      "link": "https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery/",
+      "image": "https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "Reseller offers rare retail Apple hardware",
-      "summary": "A niche online marketplace called AppleUnsold provides consumers with the unique opportunity to purchase specialized display stands, chargers, and hardware accessories that are typically reserved for official Apple Store displays and unavailable to the general public.",
-      "link": "https://www.engadget.com/2345214/apple-unsold-products/",
-      "image": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg"
+      "cat": "News",
+      "title": "Here's how much an iPod cost in 2001 vs 2026",
+      "summary": "The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.",
+      "link": "https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026/",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg"
     }
   ]
 }
