@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:59:44.389316+00:00",
+  "generated_at": "2026-12-21T14:23:28.422670+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -11,11 +11,5 @@
       "away_score": null
     }
   ],
-  "predictions": [
-    {
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "prediction": "Chelsea's home advantage gives them a slight edge, but Aston Villa's organized counter-attack makes this a tightly contested encounter."
-    }
-  ]
+  "predictions": []
 }
