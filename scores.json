@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T14:23:28.422670+00:00",
+  "generated_at": "2026-12-21T22:09:35.499806+00:00",
   "matches": [
     {
       "competition": "PL",
       "home": "Chelsea FC",
       "away": "Aston Villa FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-21T20:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 0,
+      "away_score": 2
     }
   ],
   "predictions": []
