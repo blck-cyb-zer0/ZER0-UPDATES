@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:45:50.864448+00:00",
+  "generated_at": "2026-12-22T13:09:14.987615+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -13,103 +13,103 @@
       "image": ""
     },
     {
-      "cat": "Outdoors",
-      "hot": false,
-      "title": "Nike Flex Train Shoes",
-      "desc": "Men's training shoes priced at $31, free shipping.",
-      "now": 31,
-      "was": 50,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Nike-Mens-Flex-Train-Shoes-for-31-free-shipping-w-50/22526268.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797860507-product-trimmed.jpg?h=250&w=248"
+      "cat": "Tech",
+      "hot": true,
+      "title": "Vamvo 1080p Mini Projector",
+      "desc": "Portable 1080p projector with Wi\u2011Fi and Bluetooth for home cinema.",
+      "now": 60,
+      "was": 120,
+      "expires": 7,
+      "link": "https://www.dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797272018-black-projector-1080p-wifi6-ijuc.png?h=250&w=250"
     },
     {
-      "cat": "Outdoors",
-      "hot": false,
-      "title": "adidas Men's Shoes Sale",
-      "desc": "Sneakers start at $12, free shipping on all pairs.",
-      "now": 12,
-      "was": 25,
-      "expires": 5,
-      "link": "https://www.dealnews.com/adidas-Mens-Shoes-End-of-Year-Deals-for-From-12-sneakers-from-21-free-shipping/22526267.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797860408-product-trimmed.jpg?h=250&w=246"
+      "cat": "Tech",
+      "hot": true,
+      "title": "70mai A810 Lite 4K Dash Cam",
+      "desc": "Front and rear 4K dash camera with night vision and Wi\u2011Fi.",
+      "now": 85,
+      "was": 170,
+      "expires": 7,
+      "link": "https://www.dealnews.com/products/70-mai/70-mai-A810-Lite-4-K-Front-and-Rear-Dash-Cam/501532.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1782401160-draftworks_img_brrn5ijqo8p81hdahpk.jpeg?h=250&w=250"
     },
     {
       "cat": "Home",
+      "hot": true,
+      "title": "Cyber Heater 500W Portable Space Heater",
+      "desc": "Compact ceramic heater delivering quick warmth for small rooms.",
+      "now": 38,
+      "was": 70,
+      "expires": 7,
+      "link": "https://www.dealnews.com/products/Freeze2-Trim/Cyber-Heater-Portable-Electric-Ceramic-Space-Heater/573970.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797597818-draftworks_img_mbchhnnkdnadfjepdmb.jpeg?h=250&w=200"
+    },
+    {
+      "cat": "Outdoors",
       "hot": false,
-      "title": "Meshy Heavy-Duty Front Door Mat",
-      "desc": "Durable door mat for $17 with free Prime shipping.",
-      "now": 17,
-      "was": 30,
+      "title": "CVLife Omnitrek 5\" Hunting Survival Knife",
+      "desc": "Fixed\u2011blade hunting knife with durable sheath for outdoor use.",
+      "now": 20,
+      "was": 40,
       "expires": 5,
-      "link": "https://www.dealnews.com/Meshy-Mat-Heavy-Duty-Front-Door-Mat-for-17-free-shipping-w-Prime/22526233.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797858150-911y0bsbxfl.jpg?h=250&w=250"
+      "link": "https://www.dealnews.com/products/CVlife/CVLIFE-Omnitrek-5-inch-Fixed-Blade-Hunting-Knife-with-Sheath/575256.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797943383-draftworks_img_h15kf27see2r5aphoim.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": false,
+      "title": "Merrell Cham Redux Sieve SE Hiking Shoes",
+      "desc": "Lightweight unisex hiking shoes with breathable mesh and sturdy sole.",
+      "now": 54,
+      "was": 108,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Merrell-Unisex-Cham-Redux-Sieve-SE-Hiking-Shoes-for-54-free-shipping-w-89/22529926.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797943116-product-trimmed.jpg?h=147&w=250"
     },
     {
       "cat": "Tech",
       "hot": false,
-      "title": "Amazon Echo Time Smart Clock",
-      "desc": "Smart clock with Alexa for $100, includes free shipping.",
-      "now": 100,
-      "was": 150,
+      "title": "Vobot AI Voice Recorder with NFC Card",
+      "desc": "AI\u2011powered recorder that transcribes meetings and stores NFC business cards.",
+      "now": 55,
+      "was": 110,
       "expires": 5,
-      "link": "https://www.dealnews.com/Amazon-Echo-Time-Smart-Clock-for-100-free-shipping/22526215.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797857421-product-trimmed.jpg?h=229&w=250"
+      "link": "https://www.dealnews.com/Vobot-AI-Voice-Recorder-with-NFC-Business-Card-for-Meetings-and-Phone-Calls-for-55-free-shipping/22529912.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797942458-draftworks_img_3p2oie0iclgh1jhhgbb.jpeg?h=250&w=250"
     },
     {
-      "cat": "Outdoors",
+      "cat": "Home",
       "hot": false,
-      "title": "Vortex GlassPak Binocular Harness",
-      "desc": "Sport harness for binoculars priced at $51, free shipping.",
-      "now": 51,
+      "title": "Bestier 44\" RGB Gaming Desk",
+      "desc": "LED\u2011lit gaming desk with reversible 4\u2011tier storage and cable management.",
+      "now": 80,
+      "was": 160,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Bestier-44-RGB-Gaming-Desk-with-Reversible-4-Tier-Storage-and-LED-Lighting-for-80-free-shipping/22529909.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797942474-421815a5-7908-4c47-9343-d8c6e1947392.webp?h=250&w=250"
+    },
+    {
+      "cat": "Other",
+      "hot": false,
+      "title": "Bluvol R10 Apex Cordless Hair Curler",
+      "desc": "Automatic cordless curler with fast heating and multiple temperature settings.",
+      "now": 40,
       "was": 80,
       "expires": 5,
-      "link": "https://www.dealnews.com/Vortex-Optics-Glass-Pak-Sport-Binocular-Harness-for-51-free-shipping/22489096.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796979091-vortex-optics-glasspak-sport-binocular-harness-large-1845265-1.jpg?h=250&w=250"
+      "link": "https://www.dealnews.com/products/Bluvol/Bluvol-R10-Apex-1-Cordless-Automatic-Hair-Curler/498998.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1788499280-draftworks_img_h537r2hh9iljejhpigj.jpeg?h=250&w=250"
     },
     {
-      "cat": "Tech",
-      "hot": true,
-      "title": "Ring Battery Doorbell Plus",
-      "desc": "Video doorbell for $90, free shipping, no subscription required.",
-      "now": 90,
-      "was": 130,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Ring/Ring-Battery-Doorbell-Plus/514581.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1785984507-draftworks_img_1vqdck6fb4g14apfdpg.jpeg?h=250&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": true,
-      "title": "Zero-Gravity Shiatsu Recliner Chair",
-      "desc": "Full-body massage recliner for $523, free shipping.",
-      "now": 523,
-      "was": 800,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Full-Body-Zero-Gravity-Shiatsu-Recliner-Electric-Massage-Chair-for-523-free-shipping/22486144.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1796924473-real-relax-full-body-zero-gravity-shiatsu-recliner-electric-massage-chair-black_c36bacb1-8949-4a8c-a604-31b3d3cef3ff-f37b5ff5fa2c1fb5a3679e27d398d41e.avif?h=250&w=250"
-    },
-    {
-      "cat": "Audio",
+      "cat": "Other",
       "hot": false,
-      "title": "Tozo PM1 Wearable Bluetooth Speaker",
-      "desc": "Portable smart speaker for $20, free Prime shipping.",
-      "now": 20,
-      "was": 35,
+      "title": "Amazon Essentials Men's Skinny Jeans",
+      "desc": "Classic stretch skinny jeans for men, comfortable everyday wear.",
+      "now": 7,
+      "was": 30,
       "expires": 5,
-      "link": "https://www.dealnews.com/Tozo-PM1-Wearable-Bluetooth-Smart-Speaker-for-20-free-shipping-w-Prime/22526165.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797854945-71wobhjuhil.jpg?h=250&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": true,
-      "title": "Tineco Floor One S7 Wet/Dry Vacuum",
-      "desc": "Smart vacuum-mop combo for $524, includes free shipping.",
-      "now": 524,
-      "was": 800,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Tineco/Tineco-Floor-One-S7-Smart-Wet-Dry-Vacuum-Mop/557416.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1794499159-draftworks_img_uvtfdg62olscahknoli.jpeg?h=250&w=200"
+      "link": "https://www.dealnews.com/Amazon-Essentials-Mens-Skinny-Fit-Stretch-Jeans-for-7-free-shipping-w-Prime/22529911.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1797942533-product-trimmed.jpg?h=250&w=117"
     }
   ]
 }
