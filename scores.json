@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:02:18.125165+00:00",
+  "generated_at": "2026-12-23T09:42:39.946140+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -65,5 +65,41 @@
       "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "prediction": "Aston Villa's formidable home record and attacking depth make them strong favorites to overcome an energetic Leeds side."
+    },
+    {
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "prediction": "Everton should hold the upper hand at Goodison Park, relying on physical presence against a spirited Sunderland team."
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "prediction": "An open, tactical contest is expected, with Brighton's creative flair slightly edging Fulham's balanced setup."
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "prediction": "Tottenham's high-intensity attacking football should give them the advantage at home, though Bournemouth will pose counter-attacking threats."
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "prediction": "Brentford's clinical finishing and top-flight experience will likely prove decisive against a resilient Ipswich team."
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "prediction": "Liverpool's overwhelming quality and relentless forward line should secure a comfortable away victory over Hull City."
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "prediction": "Manchester City face a fierce test at St James' Park, but their elite control could tip a tight match in their favor."
+    }
+  ]
 }
