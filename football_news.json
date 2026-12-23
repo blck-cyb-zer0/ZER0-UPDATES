@@ -1,131 +1,75 @@
 {
-  "generated_at": "2026-12-23T13:25:22.651605+00:00",
+  "generated_at": "2026-12-23T22:42:14.771695+00:00",
   "articles": [
     {
-      "cat": "Other",
-      "title": "Maresca Backs Donnarumma Despite Errors",
-      "summary": "Manchester City manager Enzo Maresca has reiterated his support for goalkeeper Gianluigi Donnarumma following recent mistakes. Maresca insisted that back-up option Geronimo Rulli is also good enough to play when called upon, showing complete confidence in his current goalkeeping squad despite external criticism over recent performances and defensive vulnerabilities during matches this season.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Manchester United Relegation Warning Issued",
-      "summary": "Veteran Sammy McIlroy, who experienced Manchester United's relegation campaign in 1973-74, has warned the current squad that the nightmare of going down could happen again 53 years later. His comments come as the club struggles at the bottom of the Premier League table, facing intense pressure and an urgent need to turn their season around quickly.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Palmer's Mansion Burgled During Chelsea Match",
-      "summary": "Police confirmed that a property in Cobham, Surrey, belonging to Chelsea player Palmer was burgled while the team was playing against Aston Villa. An item of jewellery and a watch were reported stolen from the premises. Authorities are currently investigating the incident to find those responsible for the theft during the match.",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg"
-    },
-    {
-      "cat": "Transfer",
-      "title": "McInnes Confident Over Penrice Deal",
-      "summary": "Manager Derek McInnes has stated he is pretty sure left-back James Penrice will permanently stay at Rangers after his current loan deal from AEK Athens successfully concludes. Additionally, McInnes dropped hints regarding ongoing talks for potential future additions, as the club looks to plan ahead and secure key personnel for the remainder of the season.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Ipswich Nears Appointment of Anthony Barry",
-      "summary": "Ipswich Town are reportedly moving closer to appointing England assistant manager Anthony Barry as their new head coach. The club hopes that bringing in Barry will help reverse their fortunes and provide a much-needed boost to their Premier League campaign as they seek an experienced and tactically astute leader from the coaching setup.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Sam Kerr Rejoins Chelsea from Gotham FC",
-      "summary": "Australia striker Sam Kerr has officially re-signed for Chelsea from Gotham FC on a three-and-a-half-year contract. This surprising move comes just six months after she originally left the English club. Kerr's return brings back a legendary figure to the women's team, aiming to bolster their attacking options significantly for the upcoming fixtures and seasons ahead.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Bolton Defender Taylor Charged with Rape",
-      "summary": "Bolton defender Richard Taylor has been suspended by the football club while an ongoing police investigation continues. The 26-year-old player has been formally charged with rape. The club released a brief statement confirming the suspension but refrained from making further public comments while legal proceedings and investigations take their due course.",
-      "link": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Man Utd Eye January Move for Toney",
-      "summary": "Manchester United are actively considering a move for England striker Ivan Toney as they evaluate various ways to strengthen their squad during the upcoming January transfer window. The club is looking to add proven goalscoring firepower to their attacking lineup to help rescue a difficult domestic campaign and improve their overall offensive output.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg"
+      "cat": "Injury",
+      "title": "Arteta wants to minimize risks regarding Bukayo Saka's return",
+      "summary": "Arsenal manager Mikel Arteta has emphasized the importance of minimizing every possible risk as winger Bukayo Saka gets closer to returning to first-team action for the club.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg"
     },
     {
       "cat": "Match Report",
-      "title": "Lammens Calls Forest Game Most Important Ever",
-      "summary": "Senne Lammens has declared that bottom-placed Manchester United must treat their upcoming Premier League fixture against Nottingham Forest as the most important game of their lives. Mauricio Pochettino's side will spend Christmas at the foot of the league table after collecting only 11 points from their opening 16 matches, raising serious concerns.",
+      "title": "Cristiano Ronaldo scores 992nd goal in Al-Nassr Super Cup win",
+      "summary": "Cristiano Ronaldo scored his 992nd career goal, moving closer to the milestone of 1,000 competitive goals, as Al-Nassr defeated Al-Ahli 3-1 to win the final of the Saudi Super Cup.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"
+    },
+    {
+      "cat": "Injury",
+      "title": "Bradley and Ekitike recoveries slower than expected says Iraola",
+      "summary": "Andoni Iraola has provided an update on his squad, confirming that Giovanni Leoni is set to return for Liverpool, but noting that both Conor Bradley and Hugo Ekitike have suffered minor recovery setbacks.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg"
+    },
+    {
+      "cat": "Rumor",
+      "title": "Manchester United push for January transfer deal for Darwin Nunez",
+      "summary": "Manchester United manager Mauricio Pochettino is reportedly pushing to secure a January transfer deal for Darwin Nunez. Meanwhile, Everton are reluctant to sell Michael Keane despite interest from Crystal Palace, and Liverpool are closely monitoring Lamine Camara.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
+    },
+    {
+      "cat": "Injury",
+      "title": "Sunderland forward Brian Brobbey suffers significant injury setback",
+      "summary": "Sunderland manager Regis le Bris has confirmed that forward Brian Brobbey has sustained a significant new injury setback, which will further delay his anticipated return to first-team action.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Senne Lammens calls upcoming Forest match crucial for Manchester United",
+      "summary": "Manchester United will spend Christmas at the bottom of the Premier League table after earning only 11 points from 16 matches. Ahead of their upcoming fixtures, Senne Lammens described the match against Nottingham Forest as the most important game of their lives.",
       "link": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
       "image": "https://i.guim.co.uk/img/media/61068f9f4df73adc798b8e111d660a0be4235e35/386_0_3581_2865/master/3581.jpg?width=1000&quality=85&auto=format&fit=max&s=d8c9947e7ff90715b6745044b1e0650b"
     },
     {
+      "cat": "Match Report",
+      "title": "Maresca defends Gianluigi Donnarumma despite costly errors for City",
+      "summary": "Manchester City manager Enzo Maresca stated he has no regrets about selling James Trafford to Leeds despite ongoing defensive errors from Gianluigi Donnarumma. Maresca defended his number one goalkeeper after another costly mistake during their recent fixture against Hull.",
+      "link": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+      "image": "https://i.guim.co.uk/img/media/34367ad87f61d9d84755c22de434ff5da1c5320d/369_55_2270_1817/master/2270.jpg?width=1000&quality=85&auto=format&fit=max&s=21150170043c80d4b646d457663c6efa"
+    },
+    {
       "cat": "Other",
-      "title": "Quincy Promes Jailed for Eight Years",
-      "summary": "Former Netherlands and Ajax international Quincy Promes has been sentenced to eight years in prison by a Dutch appeals court. The 34-year-old was convicted of drug trafficking, specifically helping to smuggle a massive amount of cocaine from Brazil, as well as previously stabbing his cousin during a heated family argument following an earlier court ruling.",
+      "title": "Quincy Promes jailed for eight years over drug smuggling",
+      "summary": "Former Netherlands and Ajax international Quincy Promes has had his prison sentence extended to eight years by a Dutch appeals court. The player was convicted of drug trafficking, specifically helping to smuggle over 1,300kg of cocaine from Brazil, and for assaulting his cousin.",
       "link": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
       "image": "https://i.guim.co.uk/img/media/7767de23c5e80efedb7e345dfc2ef2c89fc61a4c/363_0_3568_2855/master/3568.jpg?width=1000&quality=85&auto=format&fit=max&s=d616d4f13d8d2382d1feec9e22c2bd4d"
     },
     {
       "cat": "Transfer",
-      "title": "Maresca Has No Regrets Over Trafford Sale",
-      "summary": "Manchester City manager Enzo Maresca insists he has no regrets about selling James Trafford to Leeds in the summer, despite Gianluigi Donnarumma's recent costly errors. Donnarumma suffered a terrible lapse in concentration when trying to play out from the back against Hull, gifting an easy goal, but Maresca remains confident in his Italian goalkeeper's abilities.",
-      "link": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
-      "image": "https://i.guim.co.uk/img/media/34367ad87f61d9d84755c22de434ff5da1c5320d/369_55_2270_1817/master/2270.jpg?width=1000&quality=85&auto=format&fit=max&s=21150170043c80d4b646d457663c6efa"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Barry in Talks for Ipswich Manager Role",
-      "summary": "England assistant manager Anthony Barry is currently locked in advanced talks to become the new manager of Ipswich Town. The 40-year-old, who works alongside Thomas Tuchel, is closing in on his first senior managerial role as Ipswich look to replace the sacked Gary O'Neil and salvage their struggling Premier League season through this high-profile appointment.",
+      "title": "Anthony Barry in talks to become the new Ipswich manager",
+      "summary": "Ipswich are currently in talks with Anthony Barry and the Football Association to appoint the England men's team assistant as their new manager in an effort to turn around their difficult Premier League season.",
       "link": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
       "image": "https://i.guim.co.uk/img/media/7f58a61c0d668dfc930f476b219866f8ee75ddbb/507_276_3787_3029/master/3787.jpg?width=1000&quality=85&auto=format&fit=max&s=ffad0ca5c7df13a99a8011f8cfbcde8a"
     },
     {
-      "cat": "Contract",
-      "title": "O'Reilly Signs New Deal Amid City Probe",
-      "summary": "Nico O'Reilly has become the first Manchester City player to agree to a new contract extension since the club was formally charged with allegedly breaching more than 100 Premier League financial rules. This commitment provides a rare piece of positive news for the club off the pitch while they await the final verdict from ongoing legal hearings.",
+      "cat": "Transfer",
+      "title": "Nico O'Reilly agrees new Manchester City contract extension",
+      "summary": "Nico O'Reilly has become the first Manchester City player to agree to a new contract extension since the club was found guilty of breaching multiple Premier League financial rules.",
       "link": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nico-o-reilly-man-city_7440460.jpg?20261223115508"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Hussain Backs Tribe for Second Test",
-      "summary": "Former captain Nasser Hussain has expressed his support for keeping batter Asa Tribe in the England cricket team for the upcoming second Test against South Africa. Hussain highlighted Tribe's impressive calmness and composure at the crease, comparing his mature temperament to that of legendary former batsmen like Michael Vaughan during pressure situations.",
-      "link": "https://www.skysports.com/cricket/news/12040/13626890/nasser-hussain-would-keep-asa-tribe-in-england-side-for-second-south-africa-test-after-debut-reminiscent-of-michael-vaughans",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-asa-tribe-england-mens-test-cricket_7440029.jpg?20261222163807"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Sam Kerr Returns to Chelsea Women",
-      "summary": "Club legend Sam Kerr is officially set to rejoin Chelsea Women in January on a three-and-a-half-year contract after leaving Gotham FC. Her dramatic return provides a massive boost to the squad's attacking depth, bringing back a player who previously tormented opposition defenses and established herself as a vital figure in the club's recent history.",
-      "link": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
-      "image": "https://e2.365dm.com/24/06/1920x1080/sam-kerr-new-deal-kerr-chelsea_6580462.jpg?20240613113228"
-    },
-    {
-      "cat": "Transfer",
-      "title": "United Intensify Search for Striker Toney",
-      "summary": "Manchester United are weighing up a concrete January approach for England forward Ivan Toney. The Red Devils are eager to intensify their search for attacking reinforcements to solve their goalscoring woes and provide manager Mauricio Pochettino with more reliable options in the final third during the second half of the Premier League season.",
-      "link": "https://www.skysports.com/football/news/12040/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ivan-toney-al-ahli_7439993.jpg?20261222155134"
-    },
-    {
-      "cat": "Other",
-      "title": "Carse Escapes Ban After Nightclub Incident",
-      "summary": "Brydon Carse has successfully avoided receiving a fine or a suspension after accepting a charge for breaching the England and Wales Cricket Board's Professional Conduct Regulations. The disciplinary charge stemmed from an off-field incident that took place outside a Derby nightclub back in August, bringing a swift resolution to the internal review.",
-      "link": "https://www.skysports.com/cricket/news/12040/13627054/brydon-carse-avoids-england-ban-for-breaching-ecb-conduct-regulations-after-bowler-was-involved-in-nightclub-incident",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-brydon-carse_7433090.jpg?20261215103130"
-    },
-    {
-      "cat": "Other",
-      "title": "Santillan Handed Record Doping Ban",
-      "summary": "Japanese tennis player Akira Santillan has been suspended from the sport for a staggering seven years following a doping violation. According to tennis anti-doping prosecutors, this sanction represents the longest ban they have ever handed down in the sport's history, sending a strong deterrent message regarding integrity and banned substances.",
-      "link": "https://www.skysports.com/tennis/news/12040/13627010/japanese-tennis-player-akira-santillan-handed-longest-ever-ban-for-doping-after-admitting-to-breaches",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-akira-santillan_7440323.jpg?20261223084459"
     }
   ]
 }
