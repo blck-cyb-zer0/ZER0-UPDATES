@@ -1,26 +1,114 @@
 {
-  "generated_at": "2026-12-23T05:28:59.783113+00:00",
+  "generated_at": "2026-12-23T13:26:07.014007+00:00",
   "coupons": [
     {
-      "store": "Jomashop",
-      "code": "MORE100",
-      "desc": "Tissot Carson automatic men's watch",
-      "discount": "$486 off",
+      "store": "Kohl's",
+      "code": "GOSHOP40",
+      "desc": "Extra 40% off sitewide at Kohl's using promo code",
+      "discount": "40% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Tissot/Tissot-Mens-Carson-Automatic-Watch/575389.html?iref=rss"
+      "link": "https://www.dealnews.com/Kohls-Sale-Extra-40-off-sitewide-free-shipping-w-49/22532733.html?iref=rss"
     },
     {
-      "store": "Jomashop",
-      "code": "SUN40",
-      "desc": "Designer sunglasses including Gucci, Prada, and Versace",
-      "discount": "Extra 40% off",
+      "store": "Kohl's",
+      "code": "GOSHOP40",
+      "desc": "NutriBullet Juicer at Kohl's using promo code",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Designer-Sunglasses-Deals-at-Jomashop-Up-to-85-off-Extra-40-off-free-shipping-w-100/22530428.html?iref=rss"
+      "link": "https://www.dealnews.com/Nutri-Bullet-Juicer-for-48-free-shipping-w-49/22532732.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "VWNRTX09",
+      "desc": "Men's Casual Barefoot Shoes at Amazon with coupon code",
+      "discount": "$21 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Mens-Casual-Barefoot-Shoes-for-19-free-shipping-w-Prime/22532730.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "M2K5ECR5",
+      "desc": "Double-Base Floor Lamp at Amazon using coupon code",
+      "discount": "$11 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Double-Base-65-3-Adjustable-Head-Floor-Lamp-for-46-free-shipping/22489849.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Book 2 JB Shoes using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Book-2-JB-Shoes-for-70-free-shipping/22532696.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Calm Mules using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Calm-Mules-for-from-41-free-shipping-w-50/22532678.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Air Force 1 Shoes using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Air-Force-1-07-LX-Vibram-Shoes-for-58-free-shipping/22532674.html?iref=rss"
+    },
+    {
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro streaming box using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Free Metcon 7 Shoes using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Free-Metcon-7-Shoes-for-56-free-shipping/22532655.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Court Vision SE Shoes using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Court-Vision-SE-Shoes-for-47-free-shipping-w-50/22532653.html?iref=rss"
+    },
+    {
+      "store": "Nike",
+      "code": "FINISH",
+      "desc": "Nike Men's Air Max 95 Shoes using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Nike-Mens-Air-Max-95-Big-Bubble-Premium-Shoes-for-76-free-shipping/22532652.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "REI8BZ4J",
+      "desc": "Thinkcar OBD2 Diagnostic Scan Tool using coupon code",
+      "discount": "$100 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Thinkcar/Thinkcar-Thinkscan-Plus-S7-OBD2-Diagnostic-Scanner/550106.html?iref=rss"
+    },
+    {
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro streaming box using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "0KIMGDWW",
-      "desc": "Rechargeable video walkie talkies for kids 2-pack",
+      "desc": "Rechargeable Video Walkie Talkies using coupon code",
       "discount": "$10.50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
@@ -28,63 +116,39 @@
     {
       "store": "Amazon",
       "code": "2MOD33Q0",
-      "desc": "15.6-inch digital smart calendar and photo frame",
+      "desc": "Digital Smart Calendar and Photo Frame using coupon code",
       "discount": "$50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/15-6-Digital-Smart-Calendar-and-Photo-Frame-for-130-free-shipping/22530164.html?iref=rss-c142"
     },
     {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Singles Day sale extra discounts up to $155 off",
-      "discount": "$3 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
-    },
-    {
-      "store": "Amazon",
-      "code": "M29SP5OW",
-      "desc": "Vobot AI voice recorder with NFC business card",
-      "discount": "50% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Vobot-AI-Voice-Recorder-with-NFC-Business-Card-for-Meetings-and-Phone-Calls-for-55-free-shipping/22529912.html?iref=rss-c142"
-    },
-    {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K streaming box",
-      "discount": "$140 off",
+      "desc": "SeekBox S3 Pro streaming box using promo code",
+      "discount": "Unknown",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K streaming box",
-      "discount": "$140 off",
+      "store": "Amazon",
+      "code": "18HN5VJM9EBF",
+      "desc": "Memoket Gem Wearable AI Voice Recorder using coupon code",
+      "discount": "$48 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/products/Memoket/Memoket-Gem-Wearable-AI-Voice-Recorder/563722.html?iref=rss-c142"
     },
     {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K streaming box",
-      "discount": "$140 off",
+      "store": "Digitalkeysbox",
+      "code": "BF1299",
+      "desc": "Microsoft Windows 11 Pro and Office 2024 Bundle using promo code",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro 4K streaming device",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     },
     {
       "store": "Amazon",
       "code": "APTDDFB1",
-      "desc": "11\" 128GB Android tablet bundle with keyboard and case",
+      "desc": "WDFUT Android Tablet Bundle using coupon code",
       "discount": "$60 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
@@ -92,72 +156,72 @@
     {
       "store": "Amazon",
       "code": "OP3U5G3S",
-      "desc": "Jaszdot 32\" touch screen kiosk",
+      "desc": "Jaszdot Touch Screen Kiosk using coupon code",
       "discount": "$630 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "HOLIDAYOFFICE",
-      "desc": "Microsoft Office Professional 2024 for Windows 2 PCs",
-      "discount": "$37 off",
+      "code": "DNBUNDLE12",
+      "desc": "Microsoft Windows & Office bundle using promo code",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     },
     {
       "store": "Amazon",
       "code": "SI6EJSB3",
-      "desc": "512GB USB 3.0 flash drive",
-      "discount": "$30.40 off",
+      "desc": "512GB USB 3.0 Flash Drive using coupon code",
+      "discount": "43% off",
       "expires": 5,
       "link": "https://www.dealnews.com/512-GB-USB-3-0-Flash-Drive-for-40-free-shipping/22526484.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs",
-      "discount": "90% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
       "store": "Amazon",
       "code": "2RTL0VQ8",
-      "desc": "15.6\" 1080p IPS triple portable monitor",
-      "discount": "$50.79 off",
+      "desc": "15.6\" IPS Triple Portable Monitor using coupon code",
+      "discount": "21% off",
       "expires": 5,
       "link": "https://www.dealnews.com/15-6-1080-p-IPS-Triple-Portable-Monitor-for-189-free-shipping/22526378.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "WINHOLIDAY26",
-      "desc": "Microsoft Windows 11 Pro lifetime license",
-      "discount": "64% off",
+      "code": "DNMACBF",
+      "desc": "Microsoft Office 2024 for Mac using promo code",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBUNDLE12",
-      "desc": "Windows 11 Pro and Office Professional Plus 2024 bundle",
-      "discount": "32% off",
+      "code": "HOLIDAYOFFICE",
+      "desc": "Microsoft Office Professional 2024 for Windows using promo code",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
-      "store": "JQ Chess Studio",
-      "code": "DEALNEWS50",
-      "desc": "JQ Chess Studio software for Windows",
-      "discount": "50% off",
+      "store": "Digitalkeysbox",
+      "code": "DNBF3PC",
+      "desc": "Microsoft Office Standard 2024 for Windows using promo code",
+      "discount": "Unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
+    },
+    {
+      "store": "Amazon",
+      "code": "IX9DEALSBF",
+      "desc": "VZMORE Mini Desktop PC using promo code",
+      "discount": "Unknown",
+      "expires": 5,
+      "link": "https://www.dealnews.com/VZMORE-iX9-Max-Intel-Core-Ultra-9-Mini-Desktop-PC-for-797-free-shipping/22411449.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "DEALNEWS15",
-      "desc": "Microsoft Windows 11 Pro, Office, and Visio bundle",
-      "discount": "62% off",
+      "desc": "Microsoft Bundle with Windows 11 Pro using promo code",
+      "discount": "Unknown",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
     }
