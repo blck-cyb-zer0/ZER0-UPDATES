@@ -1,146 +1,90 @@
 {
-  "generated_at": "2026-12-23T22:43:12.102709+00:00",
+  "generated_at": "2026-12-24T05:31:30.019796+00:00",
   "coupons": [
     {
-      "store": "Amazon",
-      "code": "SENSEROBOTDN",
-      "desc": "Apply coupon code for a savings of $270 on the SenseRobot AI Chess Robot.",
-      "discount": "$270 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss"
+      "store": "Ulta",
+      "code": "FRAG20",
+      "desc": "Khlo\u00e9 Kardashian Almost Always 3-Piece Gift Set for $49 plus free shipping with $35 order.",
+      "discount": "$38 off",
+      "expires": 4,
+      "link": "https://www.dealnews.com/Khlo-Kardashian-Almost-Always-3-Piece-Gift-Set-for-49-free-shipping-w-35/22533573.html?iref=rss"
     },
     {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "Use promo code to drop the WorkPro 48-inch Multi Purpose Workbench to $68.08.",
-      "discount": "$81 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Work-Pro/Work-Pro-48-Multi-Purpose-Workbench-with-Work-Light/46723.html?iref=rss"
-    },
-    {
-      "store": "TV Store Online",
-      "code": "25OFF",
-      "desc": "Promo code drops select apparel and home goods down to just $3.75.",
-      "discount": "25% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/TV-Store-Online-Blockbuster-Holiday-Vault-Sale-for-4-free-shipping-w-35/22533337.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "OP3U5G3S",
-      "desc": "Apply coupon code for a savings of $630 on the Jaszdot 32-inch Touch Screen Kiosk.",
-      "discount": "$630 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss"
+      "store": "Ulta",
+      "code": "FRAG20",
+      "desc": "Burberry Hero Eau de Toilette and Eau de Parfum 2-Piece Mini Cologne Gift Set.",
+      "discount": "$8 off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/Burberry-Hero-Eau-de-Toilette-Eau-de-Parfum-2-Piece-Mini-Cologne-Gift-Set-for-29-free-shipping-w-35/22533556.html?iref=rss"
     },
     {
       "store": "Amazon",
       "code": "AKNYDMKN",
-      "desc": "Get the Nelko 2-in-1 Label Maker for $21.23 using the 15% off coupon code.",
+      "desc": "Nelko Mini Printer for Smartphone and Label Printer 2-in-1 Sticker Printer.",
       "discount": "15% off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Nelko/Nelko-2-in-1-Label-Maker-Sticker-Printer/569566.html?iref=rss"
     },
     {
-      "store": "eBay",
-      "code": "EUFYWINT26",
-      "desc": "With promo code, this certified refurb eufy SoloCam S3 security camera drops to $75.99.",
-      "discount": "unknown",
+      "store": "Marshalls",
+      "code": "SHIP89",
+      "desc": "Marshalls clearance sale with more than 12000 items across clothing, shoes, home, and beauty.",
+      "discount": "Up to 75% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/eufy/eufy-Solo-Cam-S3-3-K-Solar-Wireless-Security-Camera/575728.html?iref=rss"
+      "link": "https://www.dealnews.com/Marshalls-Clearance-Sale-Up-to-75-off-free-shipping-w-89/22533402.html?iref=rss"
     },
     {
-      "store": "eBay",
-      "code": "NICEFIND10",
-      "desc": "With promo code, this open-box Samsung Viewfinity S5 monitor drops to $134.99.",
-      "discount": "unknown",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Samsung/Samsung-Viewfinity-S5-34-Ultrawide-QHD-Curved-Monitor/575723.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "With promo code, this WorkPro wall garage cabinet drops to $51.52 at eBay.",
-      "discount": "unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Work-Pro/Work-Pro-28-Wall-Mounted-Garage-Storage-Cabinet/575708.html?iref=rss"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
     },
     {
       "store": "eBay",
       "code": "VIPDEC2026SAVE8",
-      "desc": "With promo code, this Vizio 75-inch 4K QLED smart TV drops to $281.52.",
-      "discount": "unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Vizio/Vizio-VQD75-M-0804-75-4-K-UHD-QLED-Smart-TV/575707.html?iref=rss"
-    },
-    {
-      "store": "Ulta",
-      "code": "FRAG20",
-      "desc": "Ulta is taking an extra 20% off fragrance with promo code in store and online.",
-      "discount": "20% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ulta-Holiday-Fragrance-Sale-Extra-20-off-free-shipping-w-35/22533226.html?iref=rss"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "With promo code, this Vizio 75-inch 4K QLED smart TV drops to $281.52.",
-      "discount": "unknown",
-      "expires": 5,
+      "desc": "Vizio VQD75M-0804 75 inch 4K UHD QLED Smart TV.",
+      "discount": "$216 low",
+      "expires": 3,
       "link": "https://www.dealnews.com/products/Vizio/Vizio-VQD75-M-0804-75-4-K-UHD-QLED-Smart-TV/575707.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "0KIMGDWW",
-      "desc": "Apply coupon code for a savings of $10.50 on the Rechargeable Video Walkie Talkies.",
+      "desc": "Rechargeable Video Walkie Talkies for Kids 2-Pack with built-in video screens.",
       "discount": "$10.50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
     },
     {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "AliExpress Singles Day Sale offers $3 off $15 via promo code.",
-      "discount": "$3 off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
-    },
-    {
-      "store": "AliExpress",
-      "code": "USAFF5",
-      "desc": "AliExpress Singles Day Sale offers $5 off $29 via promo code.",
-      "discount": "$5 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "With promo code, the SeekBox S3 Pro streaming box costs $159, dropping down from $299.",
-      "discount": "unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "With promo code, the SeekBox S3 Pro streaming box costs $159, dropping down from $299.",
-      "discount": "unknown",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
+      "discount": "$140 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "With promo code, the SeekBox S3 Pro streaming box costs $159, dropping down from $299.",
-      "discount": "unknown",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "OP3U5G3S",
-      "desc": "Apply coupon code for a savings of $630 on the Jaszdot 32-inch Touch Screen Kiosk.",
+      "desc": "Jaszdot 32 inch Touch Screen Kiosk for self-service checkouts and interactive displays.",
       "discount": "$630 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
@@ -148,74 +92,58 @@
     {
       "store": "eBay",
       "code": "NICEFIND10",
-      "desc": "With promo code, this open-box Samsung Viewfinity S5 monitor drops to $134.99.",
-      "discount": "unknown",
-      "expires": 5,
+      "desc": "Open-Box Samsung Viewfinity S5 34 inch Ultrawide QHD Curved Monitor.",
+      "discount": "$112 under cost",
+      "expires": 7,
       "link": "https://www.dealnews.com/products/Samsung/Samsung-Viewfinity-S5-34-Ultrawide-QHD-Curved-Monitor/575723.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "WINHOLIDAY26",
-      "desc": "Use promo code at checkout to unlock this special holiday price of $8.99 for Windows 11 Pro.",
-      "discount": "64% off",
+      "code": "HOLIDAYBUNDLE",
+      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 Bundle with instant digital delivery.",
+      "discount": "65% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
-    },
-    {
-      "store": "Amazon",
-      "code": "APTDDFB1",
-      "desc": "Apply coupon code for a savings of $60 on the WDFUT 11-inch Android Tablet Bundle.",
-      "discount": "$60 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/WDFUT/WDFUT-11-128-GB-Android-Tablet-with-Keyboard/570898.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Get Microsoft Office Standard 2024 for 3 PCs for just $13.99 with promo code applied at checkout.",
-      "discount": "unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "BF1299",
-      "desc": "Upgrade your PC with Windows 11 Pro and Office 2024 for $12.99 with promo code applied in cart.",
-      "discount": "unknown",
+      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 Bundle with instant digital delivery.",
+      "discount": "65% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNMACBF",
-      "desc": "Get Microsoft Office 2024 for Mac with lifetime license and planner for $12.99 with promo code.",
-      "discount": "unknown",
+      "code": "DNBUNDLE12",
+      "desc": "Microsoft Windows 11 Pro plus Office Professional Plus 2024 plus bonus budget planner.",
+      "discount": "32% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
+    },
+    {
+      "store": "Amazon",
+      "code": "MACHOLIDAY26",
+      "desc": "Microsoft Office Standard 2024 Lifetime License for Mac with instant email delivery.",
+      "discount": "Special holiday price",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBUNDLE",
-      "desc": "Get three professional Microsoft products in one bundle for $16.99 with promo code.",
-      "discount": "unknown",
+      "code": "DNBF3PC",
+      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs lifetime license with digital delivery.",
+      "discount": "90% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Get three Microsoft products in one bundle for $14.99 with exclusive promo code.",
-      "discount": "unknown",
+      "code": "DNVSPRO26",
+      "desc": "Microsoft Visual Studio 2026 Professional Lifetime License for 1 PC with digital delivery.",
+      "discount": "94% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "HOLIDAYBUNDLE",
-      "desc": "Upgrade your PC with Windows 11 Pro and Office Professional 2024 for $12.99 with promo code applied.",
-      "discount": "unknown",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Visual-Studio-2026-Professional-Lifetime-License-1-PC-for-30-digital-delivery/22411062.html?iref=rss-c39"
     }
   ]
 }
