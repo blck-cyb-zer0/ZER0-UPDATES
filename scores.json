@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:03:50.809279+00:00",
+  "generated_at": "2026-12-24T09:05:39.856475+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -92,5 +92,56 @@
       "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "prediction": "Aston Villa's formidable home record gives them a distinct edge against Leeds in what promises to be an open contest."
+    },
+    {
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "prediction": "Everton's defensive solidity at Goodison Park should be enough to see them edge past a resilient Sunderland squad."
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "prediction": "Both sides favour attacking football, pointing toward an entertaining and closely fought encounter at Craven Cottage."
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "prediction": "Tottenham's potent frontline is likely to overpower Bournemouth's defence, though the visitors remain dangerous on the break."
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "prediction": "A tightly contested affair is expected, with Brentford's counter-attacking speed slightly giving them the upper hand."
+    },
+    {
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "prediction": "Liverpool's superior squad depth and quality should guide them comfortably past a spirited Hull City side."
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "prediction": "A high-octane clash is in store, with Manchester City's control of possession challenging Newcastle's intense home pressure."
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "prediction": "Chelsea's individual quality across the pitch should prove decisive against an energetic Coventry team."
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "prediction": "Manchester United will aim to dominate proceedings at Old Trafford against a dangerous Nottingham Forest counter-attack."
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "prediction": "Arsenal will need to overcome a typically hostile Selhurst Park atmosphere to secure all three points."
+    }
+  ]
 }
