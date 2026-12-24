@@ -1,42 +1,90 @@
 {
-  "generated_at": "2026-12-24T05:31:30.019796+00:00",
+  "generated_at": "2026-12-24T13:34:17.872132+00:00",
   "coupons": [
     {
-      "store": "Ulta",
-      "code": "FRAG20",
-      "desc": "Khlo\u00e9 Kardashian Almost Always 3-Piece Gift Set for $49 plus free shipping with $35 order.",
-      "discount": "$38 off",
-      "expires": 4,
-      "link": "https://www.dealnews.com/Khlo-Kardashian-Almost-Always-3-Piece-Gift-Set-for-49-free-shipping-w-35/22533573.html?iref=rss"
+      "store": "AliExpress",
+      "code": "2DEALUS",
+      "desc": "Foldable solar charging panel with Type-C and USB output for $28.",
+      "discount": "$79 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Foldable-Solar-Charging-Panel-w-Type-C-USB-Output-for-28-free-shipping/22535297.html?iref=rss"
     },
     {
-      "store": "Ulta",
-      "code": "FRAG20",
-      "desc": "Burberry Hero Eau de Toilette and Eau de Parfum 2-Piece Mini Cologne Gift Set.",
-      "discount": "$8 off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Burberry-Hero-Eau-de-Toilette-Eau-de-Parfum-2-Piece-Mini-Cologne-Gift-Set-for-29-free-shipping-w-35/22533556.html?iref=rss"
+      "store": "AliExpress",
+      "code": "2DEALUS",
+      "desc": "Portable inflatable car air mattress with storage bag and repair kit.",
+      "discount": "$36 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Portable-Inflatable-Car-Air-Mattress-for-26-free-shipping/22535295.html?iref=rss"
+    },
+    {
+      "store": "AliExpress",
+      "code": "28DEALUS",
+      "desc": "5th Wheel AB17 700W electric bike with color LCD display.",
+      "discount": "$539 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/5-th-Wheel-AB17-700-W-Electric-Bike-for-265-free-shipping/22535279.html?iref=rss"
     },
     {
       "store": "Amazon",
-      "code": "AKNYDMKN",
-      "desc": "Nelko Mini Printer for Smartphone and Label Printer 2-in-1 Sticker Printer.",
-      "discount": "15% off",
+      "code": "LP9DY823",
+      "desc": "Vantrue jump starter and air compressor combo unit for $125.",
+      "discount": "$125 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Nelko/Nelko-2-in-1-Label-Maker-Sticker-Printer/569566.html?iref=rss"
+      "link": "https://www.dealnews.com/Vantrue-Power-JS3-3-250-A-160-PSI-Jump-Starter-and-Air-Compressor-for-125-free-shipping/22535246.html?iref=rss"
     },
     {
-      "store": "Marshalls",
-      "code": "SHIP89",
-      "desc": "Marshalls clearance sale with more than 12000 items across clothing, shoes, home, and beauty.",
-      "discount": "Up to 75% off",
+      "store": "Amazon",
+      "code": "N8H5IHYQ",
+      "desc": "3-in-1 Mag-Safe wireless charging stand for iPhone, Apple Watch, and AirPods.",
+      "discount": "$12 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Marshalls-Clearance-Sale-Up-to-75-off-free-shipping-w-89/22533402.html?iref=rss"
+      "link": "https://www.dealnews.com/products/Ouotoo/Ouotoo-3-in-1-Mag-Safe-Wireless-Charger-Stand-for-Apple-Devices/570908.html?iref=rss"
+    },
+    {
+      "store": "AliExpress",
+      "code": "5DEALUS",
+      "desc": "350W 12-inch electric snow shovel with free shipping from US.",
+      "discount": "$167 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/350-W-12-Electric-Snow-Shovel-for-61-free-shipping/22535243.html?iref=rss"
+    },
+    {
+      "store": "AliExpress",
+      "code": "2DEALUS",
+      "desc": "3500W instant electric water heater with LCD temperature display.",
+      "discount": "$62 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/3500-W-Instant-Electric-Water-Heater-w-LCD-Temperature-Display-for-24-free-shipping/22535241.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "KBZ3R1R0",
+      "desc": "Ordora expandable pot and pan organizer with 10 adjustable dividers.",
+      "discount": "$6.91 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Ordora/Ordora-Expandable-Pot-and-Pan-Organizer-with-10-Adjustable-Dividers/576007.html?iref=rss"
+    },
+    {
+      "store": "Amazon",
+      "code": "KCSBAWTW",
+      "desc": "AstroAI dual power 150-PSI tire inflator with auto shutoff.",
+      "discount": "57% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Astro-AI/Astro-AI-L4-S-Dual-Power-150-PSI-Tire-Inflator/576008.html?iref=rss"
+    },
+    {
+      "store": "WeShare Health",
+      "code": "SANTADEAL",
+      "desc": "Nonprofit Christian alternative healthcare coverage with application fee savings.",
+      "discount": "60% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Still-Time-to-Get-Healthcare-Coverage-for-up-to-60-off-149-bonus/22532997.html?iref=rss"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
+      "desc": "SeekBox S3 Pro Android 4K streaming box with Wi-Fi 6 connectivity.",
       "discount": "$140 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
@@ -44,23 +92,31 @@
     {
       "store": "eBay",
       "code": "VIPDEC2026SAVE8",
-      "desc": "Vizio VQD75M-0804 75 inch 4K UHD QLED Smart TV.",
-      "discount": "$216 low",
+      "desc": "Vizio 75-inch 4K UHD QLED smart TV with VIZIO OS.",
+      "discount": "$216 off",
       "expires": 3,
       "link": "https://www.dealnews.com/products/Vizio/Vizio-VQD75-M-0804-75-4-K-UHD-QLED-Smart-TV/575707.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "0KIMGDWW",
-      "desc": "Rechargeable Video Walkie Talkies for Kids 2-Pack with built-in video screens.",
+      "desc": "Rechargeable video walkie talkies for kids 2-pack with screens.",
       "discount": "$10.50 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Rechargeable-Video-Walkie-Talkies-for-Kids-2-Pack-for-10-free-shipping-w-Prime/22508718.html?iref=rss-c142"
     },
     {
+      "store": "AliExpress",
+      "code": "DBDEAL3",
+      "desc": "Singles Day Sale extra savings coupon code for orders.",
+      "discount": "$3 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+    },
+    {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
+      "desc": "SeekBox S3 Pro Android 4K streaming box with 4GB RAM.",
       "discount": "$140 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
@@ -68,23 +124,15 @@
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
+      "desc": "SeekBox S3 Pro 4K streaming device running Android 11.0.",
       "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box with live channels, movies, and shows.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "OP3U5G3S",
-      "desc": "Jaszdot 32 inch Touch Screen Kiosk for self-service checkouts and interactive displays.",
+      "desc": "Jaszdot 32-inch touch screen kiosk with Android 13 OS.",
       "discount": "$630 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
@@ -92,58 +140,50 @@
     {
       "store": "eBay",
       "code": "NICEFIND10",
-      "desc": "Open-Box Samsung Viewfinity S5 34 inch Ultrawide QHD Curved Monitor.",
-      "discount": "$112 under cost",
-      "expires": 7,
+      "desc": "Open-box Samsung Viewfinity S5 34-inch ultrawide QHD curved monitor.",
+      "discount": "$112 off",
+      "expires": 5,
       "link": "https://www.dealnews.com/products/Samsung/Samsung-Viewfinity-S5-34-Ultrawide-QHD-Curved-Monitor/575723.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "HOLIDAYBUNDLE",
-      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 Bundle with instant digital delivery.",
-      "discount": "65% off",
+      "code": "DNBUNDLE",
+      "desc": "Microsoft Office 2024 Professional Plus, Project, and Visio bundle.",
+      "discount": "Special price",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "BF1299",
-      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 Bundle with instant digital delivery.",
-      "discount": "65% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
+      "store": "DigitalKeysBox",
       "code": "DNBUNDLE12",
-      "desc": "Microsoft Windows 11 Pro plus Office Professional Plus 2024 plus bonus budget planner.",
-      "discount": "32% off",
+      "desc": "Microsoft Windows 11 Pro and Office 2024 Professional Plus bundle.",
+      "discount": "Special price",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     },
     {
-      "store": "Amazon",
+      "store": "Digitalkeysbox",
       "code": "MACHOLIDAY26",
-      "desc": "Microsoft Office Standard 2024 Lifetime License for Mac with instant email delivery.",
-      "discount": "Special holiday price",
+      "desc": "Microsoft Office Standard 2024 lifetime license for Mac.",
+      "discount": "Special price",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs lifetime license with digital delivery.",
-      "discount": "90% off",
+      "code": "BF1299",
+      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 bundle.",
+      "discount": "65% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DNVSPRO26",
-      "desc": "Microsoft Visual Studio 2026 Professional Lifetime License for 1 PC with digital delivery.",
-      "discount": "94% off",
+      "store": "DigitalKeysBox",
+      "code": "HOLIDAYOFFICE",
+      "desc": "Microsoft Office Professional 2024 for Windows for 2 PCs.",
+      "discount": "$37 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Visual-Studio-2026-Professional-Lifetime-License-1-PC-for-30-digital-delivery/22411062.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     }
   ]
 }
