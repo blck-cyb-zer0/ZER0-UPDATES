@@ -1,6 +1,7 @@
 {
  "seen": [
   "fdroid:arrowloop.halleluja.design",
+  "fdroid:com.alexcantini.blockstv",
   "fdroid:com.anchor.software",
   "fdroid:com.aradia.audiobook",
   "fdroid:com.astrostrike.game",
@@ -41,6 +42,7 @@
   "github:1remote/1remote",
   "github:abrignoni/vleapp",
   "github:adeeteya/fluttermarkdowneditor",
+  "github:alire-project/alire",
   "github:alistgo/alist",
   "github:amacneil/dbmate",
   "github:amicalhq/amical",
@@ -50,6 +52,8 @@
   "github:appimagecommunity/appimageupdate",
   "github:appimagecrafters/appimage-builder",
   "github:apps2samsung/apps2samsung",
+  "github:arcticons-team/arcticons",
+  "github:ardia-browser/ardia",
   "github:aristocratos/btop4win",
   "github:ast-grep/ast-grep",
   "github:aunchagaonkar/networkswitch",
@@ -126,6 +130,7 @@
   "github:kubernetes-sigs/aws-iam-authenticator",
   "github:kuiperzone/avantgarde",
   "github:kukuvm/kuku-remote",
+  "github:labsquare/fastqt",
   "github:leon-cleaning-services/leon",
   "github:lingyichen-ai/huiyi",
   "github:linx-systems/clamui",
