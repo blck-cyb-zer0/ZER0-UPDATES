@@ -1,66 +1,82 @@
 {
-  "generated_at": "2026-12-24T22:37:59.776303+00:00",
+  "generated_at": "2026-12-25T05:17:01.130579+00:00",
   "coupons": [
     {
-      "store": "Amazon",
-      "code": "M2K5ECR5",
-      "desc": "Save on the Double-Base 65.3\" Adjustable-Head Floor Lamp with coupon code.",
-      "discount": "$11 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Double-Base-65-3-Adjustable-Head-Floor-Lamp-for-46-free-shipping/22489849.html?iref=rss"
+      "store": "eBay",
+      "code": "VIPDEC2026SAVE8",
+      "desc": "LEGO Speed Champions BMW M3 (E30) drops to $20.24 with free shipping.",
+      "discount": "$4 off",
+      "expires": 3,
+      "link": "https://www.dealnews.com/products/LEGO/LEGO-Speed-Champions-BMW-M3-E30/576211.html?iref=rss"
     },
     {
-      "store": "WeShare Health",
-      "code": "SANTADEAL",
-      "desc": "Save on your healthcare sharing application fee with this promo code.",
-      "discount": "$149 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Still-Time-to-Get-Healthcare-Coverage-for-up-to-60-off-149-bonus/22532997.html?iref=rss"
+      "store": "eBay",
+      "code": "BIGSAVE",
+      "desc": "Eco-Worthy 5.5kW solar inverter drops to $401.39 with free shipping.",
+      "discount": "$124 off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Eco-Worthy-5-5-k-W-48-V-Split-Phase-Off-Grid-Solar-Inverter-for-401-free-shipping/22536116.html?iref=rss"
     },
     {
-      "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Save $3 on orders of $15 or more during the Singles Day Sale.",
-      "discount": "$3 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "store": "eBay",
+      "code": "BIGSAVE",
+      "desc": "Eco-Worthy 5.5kW solar inverter drops to $401.39 with free shipping.",
+      "discount": "$124 off",
+      "expires": 1,
+      "link": "https://www.dealnews.com/Eco-Worthy-5-5-k-W-48-V-Split-Phase-Off-Grid-Solar-Inverter-for-401-free-shipping/22536116.html?iref=rss-c142"
     },
     {
-      "store": "AliExpress",
-      "code": "USAFF5",
-      "desc": "Save $5 on orders of $29 or more during the Singles Day Sale.",
-      "discount": "$5 off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro streaming box costs $159, dropping down from $299.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
       "store": "Amazon",
       "code": "KN2LBFVB",
-      "desc": "Get the LISEN 100W 3-Port GaN Charger for a discounted price.",
-      "discount": "$36 off",
+      "desc": "LISEN 100W 3-port charger with cable is $24 down from $60.",
+      "discount": "60% off",
       "expires": 5,
       "link": "https://www.dealnews.com/LISEN-100-W-3-Port-Ga-N-Charger-w-240-W-Cable-for-24-free-shipping/22535657.html?iref=rss-c142"
     },
     {
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro streaming device is $159 down from $299.",
+      "discount": "$140 off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
+    },
+    {
       "store": "eBay",
       "code": "NICEFIND10",
-      "desc": "Get refurbished Apple AirPods 3rd Generation for a special discounted price.",
-      "discount": "10% off",
-      "expires": 5,
+      "desc": "Refurbished Apple AirPods 3rd Generation cost $53 with free shipping.",
+      "discount": "unknown",
+      "expires": 7,
       "link": "https://www.dealnews.com/products/Apple/3-rd-Gen-Apple-Air-Pods-w-Mag-Safe-Charging-Case/278333.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "Save on the SeekBox S3 Pro Android 4K Streaming Box with code.",
+      "desc": "SeekBox S3 Pro streaming box costs $159, dropping down from $299.",
       "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
+    },
+    {
+      "store": "AliExpress",
+      "code": "DBDEAL3",
+      "desc": "Singles Day Sale with markdowns of up to 77% off.",
+      "discount": "77% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
       "store": "Digitalkeysbox",
       "code": "HOLIDAYBUNDLE",
-      "desc": "Upgrade your PC with Windows 11 Pro and Office 2024 for less.",
+      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 bundle for $13.",
       "discount": "65% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
@@ -68,7 +84,7 @@
     {
       "store": "Amazon",
       "code": "01HNZ2P1",
-      "desc": "Get the Kodak Slide N Scan Max film and slide scanner on sale.",
+      "desc": "Kodak Slide N Scan Max film and slide scanner for $165.",
       "discount": "$40 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Kodak-Slide-N-Scan-Max-22-MP-Film-Slide-Scanner-for-210-free-shipping/22535454.html?iref=rss-c39"
@@ -76,7 +92,7 @@
     {
       "store": "Amazon",
       "code": "OP3U5G3S",
-      "desc": "Save big on the Jaszdot 32-inch Touch Screen Kiosk for business use.",
+      "desc": "Jaszdot 32\" Touch Screen Kiosk for $769 with free shipping.",
       "discount": "$630 off",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
@@ -84,7 +100,7 @@
     {
       "store": "InkSonic",
       "code": "USH1301",
-      "desc": "Get the InkSonic F1080 14\" DTF Printer for a steep discount.",
+      "desc": "InkSonic F1080 14\" DTF Printer for $2,483 with free shipping.",
       "discount": "36% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Ink-Sonic-F1080-14-DTF-Printer-for-2-483-free-shipping/22535401.html?iref=rss-c39"
@@ -92,58 +108,50 @@
     {
       "store": "Digitalkeysbox",
       "code": "HOLIDAYOFFICE",
-      "desc": "Get Microsoft Office Professional 2024 with Excel templates for a low price.",
-      "discount": "$37 off",
+      "desc": "Microsoft Office Professional 2024 for Windows with 10 Excel Templates for $13.",
+      "discount": "74% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
       "store": "eBay",
       "code": "NICEFIND10",
-      "desc": "Save on an open-box Samsung Viewfinity S5 34\" Ultrawide Curved Monitor.",
-      "discount": "10% off",
-      "expires": 5,
+      "desc": "Open-box Samsung Viewfinity S5 34\" Ultrawide Monitor drops to $135.",
+      "discount": "$112 off",
+      "expires": 3,
       "link": "https://www.dealnews.com/products/Samsung/Samsung-Viewfinity-S5-34-Ultrawide-QHD-Curved-Monitor/575723.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Get Microsoft Office Standard 2024 for 3 Windows PCs at a huge discount.",
-      "discount": "90% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
       "code": "WINHOLIDAY26",
-      "desc": "Upgrade your PC to Windows 11 Pro for a special holiday price.",
+      "desc": "Upgrade your PC with Microsoft Windows 11 Pro for just $8.99.",
       "discount": "64% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNMACBF",
-      "desc": "Get Microsoft Office 2024 for Mac and a habit tracker on sale.",
-      "discount": "74% off",
+      "code": "DNBF3PC",
+      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs for $14.",
+      "discount": "90% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "BF1299",
-      "desc": "Get Windows 11 Pro and Office Professional 2024 bundle for a low price.",
-      "discount": "65% off",
+      "code": "MACHOLIDAY26",
+      "desc": "Get Microsoft Office Standard 2024 for Mac for just $12.99.",
+      "discount": "unknown",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Get a 3-product Microsoft bundle including Windows 11 Pro and Office 2024.",
-      "discount": "62% off",
+      "store": "JQ Chess Studio",
+      "code": "DEALNEWS50",
+      "desc": "JQ Chess Studio is $49.99 via coupon code down from $99.99.",
+      "discount": "50% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
     }
   ]
 }
