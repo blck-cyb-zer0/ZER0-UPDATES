@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:13:57.766707+00:00",
+  "generated_at": "2026-12-26T22:59:21.057006+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -50,7 +50,7 @@
       "competition": "PL",
       "home": "Hull City AFC",
       "away": "Liverpool FC",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "utc_date": "2026-12-26T17:30:00Z",
       "home_score": 1,
       "away_score": 1
@@ -59,10 +59,10 @@
       "competition": "PL",
       "home": "Newcastle United FC",
       "away": "Manchester City FC",
-      "status": "TIMED",
+      "status": "FINISHED",
       "utc_date": "2026-12-26T20:00:00Z",
-      "home_score": null,
-      "away_score": null
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "competition": "PL",
@@ -119,46 +119,5 @@
       "away_score": null
     }
   ],
-  "predictions": [
-    {
-      "home": "Hull City AFC",
-      "away": "Liverpool FC",
-      "prediction": "Liverpool are expected to lean on their superior attacking quality to find a decisive winner despite Hull's spirited display."
-    },
-    {
-      "home": "Newcastle United FC",
-      "away": "Manchester City FC",
-      "prediction": "Manchester City's attacking depth and control should give them a slight edge in what promises to be an intense, high-tempo clash."
-    },
-    {
-      "home": "Coventry City FC",
-      "away": "Chelsea FC",
-      "prediction": "Chelsea's individual talent and top-flight experience will likely prove too strong for Coventry over ninety minutes."
-    },
-    {
-      "home": "Manchester United FC",
-      "away": "Nottingham Forest FC",
-      "prediction": "Manchester United should have enough firepower at home to control possession and secure a comfortable victory over Forest."
-    },
-    {
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "prediction": "Arsenal's defensive solidity and sharp front line make them strong favorites to claim all three points in this London derby."
-    },
-    {
-      "home": "Hull City AFC",
-      "away": "Leeds United FC",
-      "prediction": "A tight Yorkshire clash where Leeds' dynamic forward play should give them the advantage against a resilient Hull side."
-    },
-    {
-      "home": "Tottenham Hotspur FC",
-      "away": "Brighton & Hove Albion FC",
-      "prediction": "Expect an open, high-scoring contest where Tottenham's home advantage could make the crucial difference against a bold Brighton team."
-    },
-    {
-      "home": "Everton FC",
-      "away": "Manchester City FC",
-      "prediction": "Manchester City are heavily favored to dominate possession and break down Everton's resolute defensive structure at Goodison Park."
-    }
-  ]
+  "predictions": []
 }
