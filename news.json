@@ -1,129 +1,164 @@
 {
-  "generated_at": "2026-12-26T05:15:17.747865+00:00",
+  "generated_at": "2026-12-26T12:41:46.551175+00:00",
   "articles": [
     {
       "cat": "Business",
-      "title": "Europe generated 57 new startup unicorns in 2026",
-      "summary": "Throughout 2026, Europe successfully produced 57 new unicorn companies, maintaining a steady pace of over one startup reaching the coveted billion-dollar valuation mark every single week, reflecting continued regional growth in the tech sector.",
+      "title": "Europe saw 57 new startup unicorns emerge throughout 2026",
+      "summary": "Europe experienced steady startup growth in 2026, welcoming 57 new unicorn companies. This achievement highlights a strong entrepreneurial ecosystem across the continent, successfully maintaining a pace of more than one newly minted unicorn creation every single week.",
       "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "AI researchers are pace-quitting over safety concerns",
-      "summary": "Artificial intelligence researchers are increasingly resigning from their roles due to worries that rapid development is bypassing crucial safety measures, sparking fresh debates about industry regulation as the race toward superintelligence intensifies.",
+      "title": "AI researchers are pace-quitting over development speed and safety",
+      "summary": "Artificial intelligence researchers are increasingly engaging in pace-quitting due to concerns that rapid development is outpacing critical safety measures. This trend is fueling a stronger push for government regulation, potentially reshaping the ongoing race toward achieving superintelligence.",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
     },
     {
-      "cat": "Business",
-      "title": "Roblox agrees to pay $75 million settlement in Texas",
-      "summary": "Roblox has agreed to a $75 million settlement to resolve a child safety lawsuit in Texas, requiring the gaming platform to introduce stricter measures designed to shield young users from online predators and inappropriate content.",
+      "cat": "Tech",
+      "title": "Maven Pet turns dog collars into fitness trackers with chatbots",
+      "summary": "Maven Pet has introduced a new wearable device that transforms a standard dog collar into a health-tracking Fitbit paired with an interactive chatbot, allowing owners to closely monitor their pets' vital signs and discuss them with AI.",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140"
+    },
+    {
+      "cat": "Tech",
+      "title": "Roblox agrees to pay $75 million in Texas child safety lawsuit",
+      "summary": "Roblox has agreed to pay $75 million to resolve a child safety lawsuit filed in Texas. Under the terms of the settlement, the gaming platform must implement robust changes to protect minors from sexual predators and inappropriate content online.",
       "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200"
     },
     {
       "cat": "Tech",
-      "title": "Popular task manager Things integrates ChatGPT and Claude",
-      "summary": "Users of the popular task management application Things can now integrate artificial intelligence assistants like ChatGPT and Claude to streamline their daily workflows, helping them automatically create to-dos, structure projects, and organize schedules.",
+      "title": "Popular task management app Things adds ChatGPT and Claude integration",
+      "summary": "Users of the popular task management application Things can now integrate their accounts with ChatGPT and Claude. This new feature enables individuals to ask their preferred artificial intelligence assistant to create to-do items, organize projects, and manage schedules.",
       "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
     },
     {
       "cat": "Tech",
-      "title": "Tesla delivers its first steering-wheel-free Cybercab",
-      "summary": "Tesla has officially completed its first delivery of the Cybercab, a two-seater robotaxi completely devoid of a steering wheel and pedals, to a private buyer despite ongoing federal scrutiny regarding its safety compliance.",
+      "title": "Dutch court bans Meta smart glasses over public privacy concerns",
+      "summary": "A Dutch court has officially banned the sale of Meta smart glasses within the Netherlands, citing significant public privacy risks. Regulators highlighted that internet-connected wearables violate privacy standards by failing to provide people with an easy way to opt out of recordings.",
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704"
+    },
+    {
+      "cat": "Tech",
+      "title": "Sam Altman calls for a new federal agency for AI safety",
+      "summary": "OpenAI leader Sam Altman has proposed the creation of a dedicated federal agency to oversee artificial intelligence. He argues that modern AI models have become smarter than humans in crucial ways, requiring direct attention and oversight from the government.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+    },
+    {
+      "cat": "Tech",
+      "title": "Tesla delivers its first steering-wheel-free Cybercab to a private customer",
+      "summary": "Tesla has completed its first sale and delivery of a Cybercab robotaxi to a private customer. The two-seater autonomous vehicle lacks a traditional steering wheel and pedals, arriving amid an ongoing federal investigation into its overall safety compliance.",
       "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856"
     },
     {
       "cat": "Tech",
-      "title": "Palo Alto Networks to acquire Terra Security",
-      "summary": "Palo Alto Networks has announced plans to purchase Terra Security in a move aimed at helping corporate clients identify and patch critical software vulnerabilities before malicious actors can leverage artificial intelligence to exploit them.",
+      "title": "Palo Alto Networks to acquire Terra Security for threat defense",
+      "summary": "Palo Alto Networks has announced plans to acquire Terra Security to strengthen its defense against artificial intelligence security threats. The purchase aims to help organizations patch critical vulnerabilities before malicious actors can exploit them using automated tools.",
       "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
     },
     {
       "cat": "Business",
-      "title": "Volkswagen faces major financial crisis in China",
-      "summary": "German automotive giant Volkswagen is grappling with an existential crisis following a massive quarterly loss of $6.5 billion, struggling deeply against intense competitive pressures within the crucial Chinese automotive market.",
+      "title": "New European electric vehicles offer impressive driving ranges",
+      "summary": "European automakers are rolling out competitive electric vehicles, such as the 2027 BMW iX3, which boasts a real-world driving range of 430 miles. These advancements provide significantly longer travel times between recharges compared to many current American market options.",
+      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Business",
+      "title": "Volkswagen faces deep financial crisis amid China automotive market pressures",
+      "summary": "The Volkswagen Group is grappling with a severe financial crisis following a massive quarterly loss of $6.5 billion. The German automotive giant faces existential threats in the Chinese market that money alone cannot solve, raising questions about its long-term future.",
       "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Rabbit R1 receives major software overhaul via OS3",
-      "summary": "The Rabbit R1 handheld device is receiving a substantial software update called OS3, introducing an agentic operating system that developers hope will revitalize the poorly received AI gadget following its initial market launch.",
+      "title": "Rabbit R1 receives major software overhaul with OS3 update",
+      "summary": "Rabbit has released a significant software update called OS3 for its R1 device, aiming to revitalize the poorly received AI gadget. The update introduces an agentic operating system designed to enhance functionality across the previously criticized hardware platform.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Meta documents reveal internal concerns over publisher traffic",
-      "summary": "Unredacted court filings from a copyright lawsuit show that Meta employees explicitly discussed how their artificial intelligence answers could siphon web traffic away from publishers while benefiting from their copyrighted content without sharing financial rewards.",
+      "cat": "Business",
+      "title": "Internal Meta files reveal employee concerns over AI traffic diversion",
+      "summary": "Unredacted court filings from a copyright lawsuit show that Meta employees actively discussed how their AI models could divert web traffic away from publishers. Staff members acknowledged that the company was benefiting from third-party content without sharing financial rewards.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Dutch court orders Meta to halt smart glasses sales",
-      "summary": "A Dutch court has ordered Meta to immediately stop selling its internet-connected smart glasses in the Netherlands, ruling that the wearable devices fail to protect public privacy and violate European GDPR regulations during video recordings.",
+      "title": "Netherlands court orders Meta to stop selling smart glasses",
+      "summary": "A court in the Netherlands has ordered Meta to halt all sales of its smart glasses due to privacy violations. The judge determined that the wearable devices fail to safeguard bystanders' privacy and breach European GDPR regulations regarding camera footage processing.",
       "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "SpaceX proposes placing data centers in orbit",
-      "summary": "To combat widespread public opposition to terrestrial data centers and satisfy the surging global demand for computing power, SpaceX is exploring the possibility of launching server farms into orbit where they will not disturb local communities.",
+      "cat": "Science",
+      "title": "SpaceX receives approval to explore orbiting data center solutions",
+      "summary": "To address growing public opposition to terrestrial data centers near residential areas, SpaceX is exploring alternative locations for heavy computing power. The company has received approval to investigate the feasibility of launching and operating data server farms directly into space.",
       "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "FCC retroactively bans DJI white-label products",
-      "summary": "The Federal Communications Commission has enacted a retroactive ban on previously approved hardware products from nine different companies classified as DJI white-label entities, giving retailers a sixty-day window to comply with the new restrictions.",
-      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975"
-    },
-    {
       "cat": "Science",
-      "title": "Spacecraft studies Earth to detect exoplanet oceans",
-      "summary": "Astronomers utilized data from a spacecraft observing Earth from deep space to better understand the distinct optical signatures of a living, water-rich planet, helping researchers identify future habitable oceans on distant exoplanets.",
+      "title": "Spacecraft observations of Earth help scientists identify exoplanet oceans",
+      "summary": "Researchers are utilizing spacecraft observations looking back at Earth to understand how habitable planets appear from deep space. This research aims to develop reliable methods for identifying liquid oceans and signs of life on distant exoplanets in the future.",
       "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg"
     },
     {
       "cat": "World",
-      "title": "SpaceX details Starlink restrictions in Ukraine to Congress",
-      "summary": "In response to ongoing congressional inquiries, SpaceX has clarified the operational limitations placed on Starlink services in Ukraine, stating that its communication restrictions for military drones were fully coordinated with the U.S. Air Force.",
+      "title": "SpaceX details Starlink restrictions in Ukraine during congressional inquiries",
+      "summary": "Facing ongoing inquiries from lawmakers, SpaceX has provided detailed explanations regarding its restrictions on Starlink satellite internet usage in Ukraine. The company stated that its communication limits on military drone operations aligned with agreements made with the U.S. Air Force.",
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg"
     },
     {
       "cat": "Science",
-      "title": "BepiColombo mission faces complications from stuck sunshield",
-      "summary": "The intricate BepiColombo planetary mission experienced a technical setback when it failed to jettison its protective sunshield, though scientists expect the overall scientific return of the mission to remain largely unaffected by the complication.",
+      "title": "BepiColombo planetary mission encounters complications with sunshield deployment",
+      "summary": "The complex BepiColombo space mission has experienced a technical setback after failing to properly jettison its sunshield. While this complication presents operational hurdles, scientists anticipate the overall impact on the mission's ultimate scientific data return will remain relatively limited.",
       "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg"
     },
     {
       "cat": "Science",
-      "title": "Investigation reveals hundreds of papers contain random data",
-      "summary": "A review of academic literature has found that hundreds of published research papers incorporate randomly generated data sets, though only a specific fraction of those cases intentionally attempted to present the randomized information as authentic.",
+      "title": "Investigation reveals numerous academic papers contain randomly generated data",
+      "summary": "A review of academic literature has found that hundreds of published research papers incorporate randomly generated data. While investigators note that only a subset of these cases explicitly presented the fabricated data as genuine, the finding highlights ongoing integrity challenges.",
       "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "Global chip shortage may worsen amid trade war threats",
-      "summary": "Industry analysts warn that global semiconductor shortages could intensify in 2027, driven by potential trade conflicts and anticipated Chinese restrictions on critical rare earth elements necessary for advanced hardware manufacturing.",
+      "title": "Global semiconductor crunch expected to worsen amid trade war warnings",
+      "summary": "Industry analysts predict that the global computer chip shortage will intensify in 2027, driven by warnings of a large-scale trade war. Potential crackdowns by China on the export of rare earth elements threaten to significantly slow down semiconductor manufacturing worldwide.",
       "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "AppleCare pricing for iPhones increases significantly",
-      "summary": "Apple has transitioned its AppleCare coverage plans from traditional one-time purchases into recurring subscriptions, resulting in a roughly 50 percent price increase for protecting high-end Pro iPhone models compared to previous years.",
+      "title": "Roku home screen begins recommending Fox apps following acquisition",
+      "summary": "Following a recent corporate acquisition, Roku users are noticing new recommendations for Fox applications directly on their television home screens. However, the company has ensured that customers retain the ability to easily opt out of these specific automated recommendations.",
+      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Bluetooth integration becomes a common feature in modern power tools",
+      "summary": "Modern power tools are increasingly featuring built-in Bluetooth connectivity, offering users various tracking and customization perks. Although these smart features provide legitimate benefits for specific professionals, everyday consumers may not necessarily find them essential to purchase.",
+      "link": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+      "image": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg"
+    },
+    {
+      "cat": "Business",
+      "title": "AppleCare pricing shifts from upfront purchases to costly subscriptions",
+      "summary": "AppleCare protection plans have transitioned from traditional one-time purchases into recurring subscription services over recent years. Consequently, securing official hardware coverage for premium iPhone models now costs roughly 50 percent more than it did previously.",
       "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
       "image": "https://www.engadget.com/img/gallery/heres-how-much-applecare-cost-in-2020-vs-2026/l-intro-1797103241.jpg"
     }
