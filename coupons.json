@@ -1,125 +1,101 @@
 {
-  "generated_at": "2026-12-26T12:41:57.132531+00:00",
+  "generated_at": "2026-12-26T21:35:31.121529+00:00",
   "coupons": [
     {
-      "store": "LoomBasics",
-      "code": "PM14",
-      "desc": "Men's waffle textured hoodies for two with cotton-polyester blend construction.",
-      "discount": "$86 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Mens-Waffle-Textured-Hoodies-for-2-for-14-18-shipping/22538144.html?iref=rss"
-    },
-    {
       "store": "AliExpress",
-      "code": "DBDEAL3",
-      "desc": "Singles Day Sale with markdowns and extra savings via promo codes.",
-      "discount": "up to 77% off",
+      "code": "2DEALUS",
+      "desc": "Foldable solar charging panel with Type-C and USB output for $28 plus free shipping.",
+      "discount": "74% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Foldable-Solar-Charging-Panel-w-Type-C-USB-Output-for-28-free-shipping/22539881.html?iref=rss"
+    },
+    {
+      "store": "Woot",
+      "code": "MEGAPCSALE",
+      "desc": "Glorious GHS Eternal gaming headset for $18 with free shipping for Prime members.",
+      "discount": "70% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Glorious-GHS-Eternal-Gaming-Headset-for-18-free-shipping-w-Prime/22539960.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K streaming box with Wi-Fi 6 connectivity.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro 4K streaming device with Android 11.0 and 64GB storage.",
-      "discount": "$140 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-4-K-Streaming-Device-for-159-free-shipping/22417731.html?iref=rss-c142"
-    },
-    {
-      "store": "vSeeBox",
-      "code": "VSEEBOX18",
-      "desc": "vSeeBox V6 Plus 8K HDR Android 14 TV Box.",
-      "discount": "$70 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/vSee-Box-V6-Plus-8-K-HDR-Android-14-TV-Box-for-319-free-shipping/22351010.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K streaming box with Wi-Fi 6 connectivity.",
-      "discount": "$140 off",
+      "desc": "SeekBox S3 Pro Android 4K streaming box for $159 with free shipping to the U.S.",
+      "discount": "47% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
     },
     {
-      "store": "Amazon",
-      "code": "41P74KIX",
-      "desc": "15.6-inch 1080p IPS portable monitor with a detachable stand.",
-      "discount": "50% off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K streaming box for $159 with free shipping to the U.S.",
+      "discount": "47% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/15-6-1080-p-IPS-Portable-Monitor-for-65-free-shipping/22537932.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "HOLIDAYBUNDLE",
-      "desc": "Microsoft Windows 11 Pro and Microsoft Office Professional 2024 bundle.",
-      "discount": "65% off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K streaming box for $159 with free shipping to the U.S.",
+      "discount": "47% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22464951.html?iref=rss-c142"
     },
     {
-      "store": "Amazon",
-      "code": "OP3U5G3S",
-      "desc": "Jaszdot 32-inch touch screen kiosk with Android 13 OS.",
-      "discount": "$630 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
+      "store": "DigitalKeysBox",
       "code": "MACHOLIDAY26",
-      "desc": "Microsoft Office Standard 2024 lifetime license for Mac.",
-      "discount": "Special price",
+      "desc": "Microsoft Office Standard 2024 lifetime license for Mac for $13 with instant email delivery.",
+      "discount": "74% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
     },
     {
       "store": "Amazon",
-      "code": "01HNZ2P1",
-      "desc": "Kodak Slide N Scan Max 22MP film and slide scanner.",
-      "discount": "$40 off",
+      "code": "OP3U5G3S",
+      "desc": "Jaszdot 32\" touch screen kiosk for $769 with free shipping.",
+      "discount": "$630 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Kodak-Slide-N-Scan-Max-22-MP-Film-Slide-Scanner-for-210-free-shipping/22535454.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-32-Touch-Screen-Kiosk/572149.html?iref=rss-c39"
     },
     {
-      "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs lifetime license.",
-      "discount": "90% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
+      "store": "DigitalKeysBox",
       "code": "HOLIDAYOFFICE",
-      "desc": "Microsoft Office Professional 2024 for Windows plus Excel templates.",
+      "desc": "Microsoft Office Professional 2024 for Windows with 10 templates for $13.",
       "discount": "74% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBUNDLE",
-      "desc": "Microsoft Office 2024 Professional Plus, Project 2024, and Visio 2024 bundle.",
-      "discount": "Special price",
+      "code": "DEALNEWS15",
+      "desc": "Microsoft bundle including Windows 11 Pro and Office 2024 for $15 with digital delivery.",
+      "discount": "63% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
+    },
+    {
+      "store": "JQ Chess Studio",
+      "code": "DEALNEWS50",
+      "desc": "JQ Chess Studio for Windows for $50 with digital download.",
+      "discount": "50% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/JQ-Chess-Studio-for-Windows-for-50-digital-download/22427484.html?iref=rss-c39"
+    },
+    {
+      "store": "Microsoft",
+      "code": "DNMACBF",
+      "desc": "Microsoft Office 2024 for Mac with lifetime license and planner for $13.",
+      "discount": "74% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DEALNEWS15",
-      "desc": "Windows 11 Pro, Office Professional 2024, and Visio Professional 2024 bundle.",
-      "discount": "62% off",
+      "code": "WINHOLIDAY26",
+      "desc": "Microsoft Windows 11 Pro lifetime license for $9 with instant digital delivery.",
+      "discount": "64% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Bundle-Windows-11-Pro-Office-Professional-2024-Visio-2024-Professional-Bonus-Visio-Templates-for-15-digital-delivery/22411060.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
     }
   ]
 }
