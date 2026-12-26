@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:28:06.435965+00:00",
+  "generated_at": "2026-12-26T01:28:56.959505+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -88,6 +88,33 @@
       "away": "Arsenal FC",
       "status": "TIMED",
       "utc_date": "2026-12-27T19:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-29T19:30:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-29T19:30:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "status": "TIMED",
+      "utc_date": "2026-12-29T20:15:00Z",
       "home_score": null,
       "away_score": null
     }
