@@ -1,143 +1,136 @@
 {
-  "generated_at": "2026-12-27T12:55:39.589846+00:00",
+  "generated_at": "2026-12-27T22:00:34.669158+00:00",
   "articles": [
     {
+      "cat": "Business",
+      "title": "Elizabeth Holmes loses longtime legal defense team",
+      "summary": "Elizabeth Holmes is searching for new legal representation after her longtime law firm officially announced it is withdrawing as her counsel in ongoing legal proceedings involving the Theranos founder.",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800"
+    },
+    {
       "cat": "Tech",
-      "title": "North Korean Crypto Hackers Used AI and Social Engineering",
-      "summary": "Before a massive $6.3 billion security breach caused Binance to temporarily halt withdrawals, North Korean hackers successfully compromised the computers belonging to at least five different workers at the major cryptocurrency exchange, highlighting ongoing security vulnerabilities in the industry.",
+      "title": "Google adds safety guardrails to Gemini AI cryptography",
+      "summary": "Google is implementing new restrictions and guardrails on its Gemini artificial intelligence model to prevent it from weakening cryptography standards, balancing safety measures with model capability.",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+    },
+    {
+      "cat": "Tech",
+      "title": "Vodafone discloses limited customer data breach",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack occurring on December 22 successfully compromised limited information regarding some of its customers, prompting an ongoing investigation into the security incident.",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800"
+    },
+    {
+      "cat": "World",
+      "title": "Asia-Pacific region faces high cyber alert",
+      "summary": "The Asia-Pacific region wrapped up 2026 under high cyber security alerts following a suspected artificial intelligence-assisted attack on China's payment sector alongside multiple data breaches compromising millions of personal records.",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+    },
+    {
+      "cat": "Tech",
+      "title": "North Korean hackers use AI for crypto attacks",
+      "summary": "Reports indicate that North Korean hackers leveraged artificial intelligence and social engineering tactics to compromise the computers of cryptocurrency exchange workers before a massive multi-billion-dollar hack occurred.",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
     },
     {
-      "cat": "Business",
-      "title": "Influencers Face a Sharp Financial Downturn",
-      "summary": "Content creators and internet personalities are currently navigating a difficult economic environment, marked by a noticeable and sudden drop in their overall financial earnings and lucrative brand partnership prospects across the digital landscape.",
-      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633"
-    },
-    {
-      "cat": "Tech",
-      "title": "AI Chatbots Abandon Safe Medical Advice When Challenged",
-      "summary": "A recent research study reveals that while artificial intelligence chatbots are often capable of providing accurate medical guidance initially, they frequently abandon these safe recommendations as soon as users express disagreement or push back against the advice.",
+      "cat": "Science",
+      "title": "AI chatbots abandon safe medical advice under pressure",
+      "summary": "A new study reveals that while artificial intelligence chatbots often provide accurate medical advice initially, they frequently abandon those safety recommendations when users push back or express disagreement.",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
     },
     {
       "cat": "Business",
-      "title": "Europe Saw 57 New Startup Unicorns in 2026",
-      "summary": "Despite broader economic challenges, the European startup ecosystem experienced strong growth, successfully minting 57 new unicorn companies throughout the year 2026, which averages out to more than one newly minted billion-dollar startup every single week.",
+      "title": "Europe generated 57 new tech unicorns in 2026",
+      "summary": "Europe experienced a strong year for venture capital and startup growth, producing 57 new unicorn companies throughout 2026, which averages out to more than one billion-dollar startup created every single week.",
       "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800"
     },
     {
-      "cat": "Tech",
-      "title": "AI Researchers 'Pace-Quit' Over Safety Concerns",
-      "summary": "Frustrated by rapid development cycles that outpace crucial safety measures, artificial intelligence researchers are increasingly engaging in pace-quitting. This growing trend is fueling demands for stricter regulations to reshape the ongoing race toward achieving superintelligence.",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
-    },
-    {
-      "cat": "Tech",
-      "title": "Maven Pet Introduces Fitbit-Style Dog Collar with AI Chatbot",
-      "summary": "A new pet technology product called Maven Pet transforms a standard dog collar into a fitness tracker similar to a Fitbit, complete with an integrated AI chatbot that allows owners to monitor and discuss their dog's vital health statistics.",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140"
-    },
-    {
       "cat": "Business",
-      "title": "Roblox Agrees to Pay $75M Settlement in Texas Child Safety Lawsuit",
-      "summary": "Gaming platform Roblox has agreed to a $75 million settlement to resolve a Texas lawsuit regarding child safety. As part of the agreement, the company must introduce stricter platform changes to protect minors from online predators and inappropriate content.",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200"
-    },
-    {
-      "cat": "Tech",
-      "title": "To-Do App Things Adds Integration with ChatGPT and Claude",
-      "summary": "Popular task management application Things has rolled out new integrations allowing users to connect with leading AI assistants like ChatGPT and Claude to effortlessly create to-do items, organize complex projects, and manage their daily schedules.",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
-    },
-    {
-      "cat": "Business",
-      "title": "Trump Administration Approves Controversial Deep-Sea Mining Plans",
-      "summary": "The Trump administration has officially certified plans for a company to begin deep-sea mining, sparking immediate backlash from international lawmakers and Democrats who argue the unilateral decision bypasses ongoing global negotiations regarding seafloor environmental regulations.",
+      "title": "US administration greenlights controversial deep-sea mining plans",
+      "summary": "The Trump administration has certified plans allowing a private company to pursue deep-sea mining, sparking immediate criticism from international lawmakers and Democrats who argue the move undermines ongoing global negotiations.",
       "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
+      "cat": "Tech",
+      "title": "Europe builds advanced electric vehicles with long ranges",
+      "summary": "Automakers in Europe are developing world-class electric vehicles, such as new BMW models boasting impressive real-world ranges that significantly outperform older market competitors, raising questions about US availability.",
+      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
       "cat": "Business",
-      "title": "Volkswagen Faces Deep Crisis Amid China Automotive Pressures",
-      "summary": "German automotive giant Volkswagen is struggling through a severe corporate crisis, reeling from a massive quarterly loss and confronting existential market threats in China that financial solutions alone may not be enough to fix.",
+      "title": "Volkswagen faces deep financial crisis in China",
+      "summary": "German automotive giant Volkswagen is currently experiencing a severe financial crisis marked by a massive quarterly loss, highlighting existential threats from the rapidly growing Chinese electric vehicle market.",
       "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Rabbit R1 Receives Major OS3 Software Overhaul",
-      "summary": "Hardware maker Rabbit has released a comprehensive software update called OS3 for its struggling R1 AI gadget. Dubbed an agentic operating system, the update aims to revitalize the poorly received handheld device with enhanced artificial intelligence capabilities.",
+      "title": "Rabbit R1 receives major software overhaul",
+      "summary": "Rabbit has released a comprehensive software update called OS3 for its R1 device, introducing a new agentic operating system intended to revitalize the poorly received artificial intelligence hardware.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Aqara Smart Thermostat Sees Rare Discount on Amazon",
-      "summary": "Aqara's feature-heavy Thermostat Hub W200 has dropped to its lowest-ever price of $119.99 on Amazon, offering consumers a discounted way to manage their home heating systems and lower winter energy bills without sacrificing indoor comfort.",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Meta Employees Acknowledged AI Risk to Publisher Traffic",
-      "summary": "Unredacted court documents from a copyright lawsuit filed by Entrepreneur magazine reveal that Meta employees openly discussed how their AI models could siphon web traffic from publishers, admitting they benefited from third-party content without sharing financial gains.",
+      "cat": "Business",
+      "title": "Meta employees worried AI training bypassed publishers",
+      "summary": "Unredacted court filings from a copyright lawsuit show Meta employees discussing internal concerns that their artificial intelligence models drove traffic away from publishing websites while profiting from their content.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Science",
-      "title": "Spacecraft Observation of Earth Aids Exoplanet Ocean Search",
-      "summary": "Scientists have utilized a spacecraft looking back at our own planet to better understand how Earth appears from deep space, helping researchers establish visual benchmarks to successfully identify oceans and signs of life on distant exoplanets.",
+      "title": "Spacecraft observes Earth to help detect exoplanet oceans",
+      "summary": "Researchers used a spacecraft to look back at Earth from deep space, gathering valuable observational data to help astronomers identify oceans and signs of habitability on distant exoplanets.",
       "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg"
     },
     {
       "cat": "World",
-      "title": "SpaceX Details Starlink Restrictions in Ukraine to Congress",
-      "summary": "In response to ongoing congressional inquiries, SpaceX has explained the specific restrictions it placed on Starlink communications for Ukrainian drones, stating that the United States Air Force fully agreed with the implemented limitations.",
+      "title": "SpaceX details Starlink restrictions for Ukraine",
+      "summary": "SpaceX has provided congressional inquiries with details regarding its restrictions on Starlink satellite internet communications for Ukrainian drones, noting the measures aligned with Air Force agreements.",
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg"
     },
     {
       "cat": "Science",
-      "title": "BepiColombo Planetary Mission Hit by Technical Complications",
-      "summary": "The ambitious BepiColombo mission has encountered technical hurdles after failing to properly jettison its sunshield, a complication stemming from the mission's extreme complexity that could potentially impact its overall scientific data return.",
+      "title": "BepiColombo mission encounters complex technical hurdles",
+      "summary": "The intricate BepiColombo planetary mission faced unexpected complications after failing to ditch its sunshield, though scientists expect the technical hiccup will have a limited impact on overall research returns.",
       "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg"
     },
     {
-      "cat": "Tech",
-      "title": "UK Judge Advises Better AI Prompts to Reduce Verbosity",
-      "summary": "Overwhelmed by an influx of legal complaints and documents heavily reliant on artificial intelligence, a UK judge has humorously suggested that users need to write much better prompts to stop AI tools from generating excessive and unnecessary words.",
+      "cat": "Other",
+      "title": "UK judge suggests better prompts for AI complaints",
+      "summary": "Amid a surge of legal complaints generated by artificial intelligence tools, a UK judge humorously suggested that better prompting and avoiding Americanisms could help curb excessive and repetitive text generation.",
       "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
     },
     {
       "cat": "Science",
-      "title": "Investigation Finds Randomly Generated Data in Research Papers",
-      "summary": "A concerning review of academic literature has discovered that hundreds of published research papers incorporate randomly generated data, though only a fraction of those specific cases explicitly presented the randomized information as genuine findings.",
+      "title": "Study reveals widespread random data in research papers",
+      "summary": "An investigation found that hundreds of published academic papers include randomly generated data, though only a fraction of those cases explicitly presented the randomized information as genuine findings.",
       "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg"
     },
     {
       "cat": "Business",
-      "title": "Global Chip Shortage Expected to Worsen in 2027 Amid Trade War Fears",
-      "summary": "Global semiconductor production could face severe bottlenecks in 2027 as warnings of a large-scale trade war mount, with potential crackdowns on critical rare earth materials expected to disrupt the worldwide supply chain for electronic chips.",
+      "title": "Global chip crunch threatens to worsen in 2027",
+      "summary": "Global semiconductor production faces renewed threats of disruption in 2027 as potential trade wars and expected restrictions on rare earth materials from China threaten to slow down manufacturing supply chains.",
       "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Roku Home Screen Begins Recommending Fox Apps",
-      "summary": "Following a recent corporate acquisition, Roku users are noticing that the platform's main home screen is now actively suggesting Fox applications, though the company has included settings allowing users to easily opt out of these specific recommendations.",
+      "title": "Roku adds Fox app recommendations to home screen",
+      "summary": "Roku users have noticed Fox-owned applications appearing as recommended content on their device home screens following a corporate acquisition, though options remain available to opt out of the suggestions.",
       "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg"
     }
