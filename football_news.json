@@ -1,201 +1,103 @@
 {
-  "generated_at": "2026-12-26T21:34:17.295350+00:00",
+  "generated_at": "2026-12-27T04:59:26.841659+00:00",
   "articles": [
     {
       "cat": "Match Report",
-      "title": "Liverpool manager angry at referee mistakes during Hull draw",
-      "summary": "Liverpool boss Andoni Iraola expressed major frustration following his side's match against Hull City. He heavily criticized referee Darren England, stating that the official made numerous consecutive errors leading up to Hull's crucial equalizing goal during the Premier League fixture.",
+      "title": "Man City defeat Newcastle 2-1 thanks to Doku",
+      "summary": "Jeremy Doku scored a brilliant curling effort to cancel out another error from goalkeeper Gianluigi Donnarumma as Manchester City defeated Newcastle United 2-1. The victory allowed City to win back-to-back Premier League games for the first time since October, maintaining their strong position near the top of the table while overcoming a defensive mistake.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Hull City hold Liverpool to a controversial draw",
+      "summary": "Hull City came from behind to secure a 1-1 draw against Liverpool in a match marked by controversy. The equalising goal occurred while Liverpool were temporarily forced to defend with ten players because play had been stopped to treat an injury to defender Joe Gomez, leaving the visitors frustrated.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Brighton crush Fulham 4-0 to move second",
+      "summary": "Jack Hinshelwood scored twice as Brighton and Hove Albion dominated Fulham to claim a comfortable 4-0 victory at Craven Cottage. The impressive away win propelled Brighton up to second place in the Premier League standings, deepening the struggles for their winless hosts.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Aston Villa beat Leeds 2-0 after own goal",
+      "summary": "Aston Villa secured a 2-0 victory over Leeds United at Villa Park, aided by an unfortunate own goal from Ilia Gruev. The win allowed Unai Emery's side to leapfrog their opponents and move into fifth place in the Premier League table.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Tottenham edge Bournemouth to climb table",
+      "summary": "James Maddison scored in consecutive matches to hand Tottenham Hotspur a narrow victory over Bournemouth. The result lifted Spurs above Bournemouth into 11th place in the Premier League while extending their opponents' winless run across all competitions to seven games.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Sunderland defeat Everton to ease pressure",
+      "summary": "Sunderland secured a 2-0 away victory against Everton, moving four points clear of the relegation zone. The defeat added further pressure on Everton manager David Moyes, as his team suffered their third consecutive loss in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Ipswich draw with Brentford in Aluko's debut",
+      "summary": "Ipswich Town ended a four-match losing streak in the Premier League by playing out a goalless draw against Brentford at home. The match was Sone Aluko's first game in charge as caretaker head coach following the departure of Gary O'Neil.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "cat": "Injury",
+      "title": "Maresca admits Donnarumma may need a rest",
+      "summary": "Manchester City manager Enzo Maresca has conceded that goalkeeper Gianluigi Donnarumma could benefit from a period of rest. The admission follows another high-profile mistake by the Italian goalkeeper during City's recent Premier League victory over Newcastle United.",
+      "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Liverpool manager fumes over refereeing mistakes",
+      "summary": "Liverpool boss Andoni Iraola expressed severe frustration with referee Darren England following his team's draw with Hull City. Iraola claimed the official made a series of crucial errors leading up to Hull's controversial equalising goal.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "cat": "Match Report",
-      "title": "Everton suffer defeat to Sunderland amid growing pressure on Moyes",
-      "summary": "Everton endured another disappointing result after losing at home to Sunderland, extending their winless streak to seven matches. Boos rang out at the final whistle from frustrated supporters as the team's poor run of form continues to pile immense pressure on manager David Moyes.",
+      "cat": "Other",
+      "title": "Rooney defends under-fire Everton boss Moyes",
+      "summary": "Wayne Rooney has defended Everton manager David Moyes, stating that recent criticism is unfair despite the club's poor form. Everton supporters voiced their displeasure at the final whistle following a defeat to Sunderland, which extended their winless run to seven matches.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg"
     },
     {
       "cat": "Other",
-      "title": "Rotherham issue apology after Christmas music played during medical emergency",
-      "summary": "Rotherham United officially apologized after Christmas music was inappropriately played over the stadium tannoy system. The unfortunate incident occurred while a fan was receiving urgent medical attention in the stands during their Boxing Day defeat against Rochdale.",
+      "title": "Rotherham apologize for Christmas music error",
+      "summary": "Rotherham United issued an apology after Christmas music was played over the stadium tannoy system during a medical emergency in the stands. The incident occurred during the team's Boxing Day defeat against Rochdale.",
       "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg"
     },
     {
       "cat": "Match Report",
-      "title": "Player ratings from Hull and Liverpool Premier League draw",
-      "summary": "Following a hard-fought 1-1 draw in the Premier League, player performances were evaluated. Standout youngster Ngumoha impressed for his side throughout the encounter, whereas striker Isak struggled to make a significant impact during the evenly contested fixture on Humberside.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Ilia Gruev scores shocking own goal in Leeds defeat",
-      "summary": "Leeds United suffered a frustrating away defeat against Aston Villa after midfielder Ilia Gruev scored a bizarre and calamitous own goal. The incident immediately sparked discussions regarding where the unfortunate defensive error ranks among the most shocking own goals in recent memory.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Manchester United and Barcelona eye Crystal Palace striker Mateta",
-      "summary": "Manchester United and Barcelona are reportedly monitoring Crystal Palace forward Jean-Philippe Mateta. Meanwhile, Barcelona defender Alejandro Balde is allegedly keen on joining Liverpool, and Newcastle United are actively searching for attacking reinforcements in Germany and Croatia.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png"
-    },
-    {
-      "cat": "Rumor",
-      "title": "Pochettino advises Manchester United squad to ignore ongoing transfer rumors",
-      "summary": "Manchester United head coach Mauricio Pochettino has urged his players to completely disregard swirling transfer speculations. The manager reassured his squad by emphasizing that his office door remains open at all times for anyone concerned about their long-term future at the club.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg"
-    },
-    {
-      "cat": "Transfer",
-      "title": "Alejandro Garnacho wants to leave Aston Villa in January",
-      "summary": "Aston Villa manager Unai Emery has revealed that winger Alejandro Garnacho has expressed a desire to leave the club. The player is reportedly seeking a departure during the upcoming January transfer window in search of a new opportunity.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg"
-    },
-    {
-      "cat": "Other",
-      "title": "Tony Pulis offers advice regarding goalkeeper Gianluigi Donnarumma's struggles",
-      "summary": "Former manager Tony Pulis has shared his expert perspective on how to handle a struggling goalkeeper. His comments focus on Manchester City's Gianluigi Donnarumma, who has endured a difficult run of form and made several costly mistakes throughout the current season.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Iraola criticizes referee after controversial Hull equalizer against Liverpool",
-      "summary": "Andoni Iraola launched a scathing critique of the match officials following Liverpool's draw with Hull City. The manager was particularly angered when defender Joe Gomez was forced off the pitch following treatment, allowing Hull to score their equalizer while Liverpool had only ten men.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Joe Gomez confused by referee's decision during Liverpool draw",
-      "summary": "Liverpool defender Joe Gomez admitted his utter confusion after being ordered to leave the pitch by the referee. The stoppage occurred following an injury concern, leaving Liverpool temporarily shorthanded when Hull City capitalized to score their crucial equalizing goal.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "David Moyes reacts after Everton fall to third consecutive defeat",
-      "summary": "David Moyes acknowledged that Everton desperately need to reverse their alarming trajectory following a 2-0 defeat against Sunderland. The disappointing result at the Hill Dickinson Stadium marks the third consecutive loss for the club in the Premier League.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "cat": "Match Report",
-      "title": "John Egan earns Hull draw against frustrated Liverpool side",
-      "summary": "Liverpool failed to secure a victory on Humberside once again as Hull City claimed a hard-fought draw. Despite taking the lead through an Alexis Mac Allister header and dominating numerous chances, the visitors were pegged back by a late equalizing goal from John Egan.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/1f860a865932f1850fb730322f9e85f69c28cdfa/309_118_1522_1218/master/1522.jpg?width=1000&quality=85&auto=format&fit=max&s=6ee1f922cb32192b065c4723a5ec21d7"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Sunderland secure vital win over Everton as pressure mounts",
-      "summary": "Sunderland earned a significant victory in their ongoing battle against relegation by defeating a struggling Everton side. During David Moyes' landmark 600th game in charge, visiting fans and even sections of the home crowd voiced severe frustration as Everton slumped.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/66f76cdea231c45e6dd9af11a752dc7c206f640f/302_0_4350_3480/master/4350.jpg?width=1000&quality=85&auto=format&fit=max&s=0dbdd6925e690ee15b6fa5ccd49c22cb"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Tottenham grind out narrow victory over Bournemouth thanks to Maddison",
-      "summary": "Tottenham Hotspur secured a hard-fought 1-0 victory over Bournemouth to extend their opponents' poor run of form. Displaying defensive resilience reminiscent of a disciplined tactical setup, Spurs relied on James Maddison to deliver a crucial result and claim all three points.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/4a4231367a2d50f34e2029cd53cb5c0a268cd7c4/118_0_1570_1256/master/1570.jpg?width=1000&quality=85&auto=format&fit=max&s=62e1868c66f56dfa10a0ce85da77b4ce"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Brighton cruise past Fulham as pressure grows on manager Arbeloa",
-      "summary": "Brighton secured a comfortable 4-0 victory away against Fulham, extending the hosts' winless run to nine league matches. As the goals piled up at Craven Cottage, mounting pressure and fan discontent turned directly toward Fulham manager \u00c1lvaro Arbeloa.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=1000&quality=85&auto=format&fit=max&s=de43c428be07641a7a3c2f726fdb45e9"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Ipswich hold Brentford to hard-fought draw under interim boss Aluko",
-      "summary": "Interim manager Sone Aluko expressed immense pride after Ipswich Town earned a resilient draw against Brentford. The defensive display marked a historic milestone as Ipswich kept their first top-flight clean sheet in 36 attempts, nearly winning late when a header hit the crossbar.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/d0d9d5d029784b12b636ec2e3b1971ca468c23db/0_132_2258_1807/master/2258.jpg?width=1000&quality=85&auto=format&fit=max&s=0200282bb3bbd577cb7ac7424f742547"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Rangers crush Kilmarnock to extend lead at top of Scottish Premiership",
-      "summary": "Rangers secured a dominant 4-1 victory over Kilmarnock at Rugby Park to stretch their advantage at the summit of the Scottish Premiership to four points. Emmanuel Fernandez opened the scoring early, helping the league leaders claim their tenth consecutive win across all competitions.",
+      "title": "Rangers thrash Kilmarnock to lead Scottish Premiership",
+      "summary": "Rangers extended their lead at the top of the Scottish Premiership to four points with a comprehensive 4-1 victory over Kilmarnock at Rugby Park. Emmanuel Fernandez opened the scoring early on as Rangers secured their tenth consecutive win in all competitions.",
       "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
       "image": "https://i.guim.co.uk/img/media/2e93f4ef948b27c970ac0709522a4f1a3da2d7d3/661_142_2107_1686/master/2107.jpg?width=1000&quality=85&auto=format&fit=max&s=1cf9e4581e666024fa5d664c59f76a2a"
     },
     {
       "cat": "Match Report",
-      "title": "Aston Villa extend unbeaten run after comical own goal sinks Leeds",
-      "summary": "Aston Villa continued their impressive run of form under Unai Emery with a victory over Leeds United. The decisive moment arrived when a bizarre defensive miscommunication resulted in an unfortunate long-range own goal, handing Villa a straightforward advantage.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/3c1015cf244b33e9798706273eb8eb5639ddbe7f/565_0_3150_2520/master/3150.jpg?width=1000&quality=85&auto=format&fit=max&s=45fb4f28acc0cb809c5e7ef8341b6ce9"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Pochettino labels Manchester United clash with Nottingham Forest as must-win",
-      "summary": "Mauricio Pochettino has described Manchester United's upcoming fixture against Nottingham Forest as an absolute must-win game. Sitting at the bottom of the table, the manager emphasized the urgent need for momentum as his side prepares for a demanding stretch of matches.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
-      "image": "https://i.guim.co.uk/img/media/957466a6577ffacff816e05f7afdedb8587231b0/2388_549_5744_4595/master/5744.jpg?width=1000&quality=85&auto=format&fit=max&s=da493d31a2d37df7af3fe0613d9c999a"
-    },
-    {
-      "cat": "Other",
-      "title": "Premier League remains fiercely competitive despite lack of standout teams",
-      "summary": "The Premier League season continues to be characterized by fine margins, fierce competition, and an overall lack of consistent form among clubs. Analysts note that teams are struggling to build prolonged winning runs, creating an unpredictable and wide-open division.",
-      "link": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-      "image": "https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=1000&quality=85&auto=format&fit=max&s=94496c857c8dda5930a557b91ab58d51"
-    },
-    {
-      "cat": "Other",
-      "title": "Harry Kane tops list of best male footballers in the world for 2026",
-      "summary": "Harry Kane has made history by becoming the first British player to claim the top spot in the annual rankings of the best male footballers. The Bayern Munich forward surpassed prominent talents like Lamine Yamal and Kylian Mbapp\u00e9 following another stellar year.",
-      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "image": "https://i.guim.co.uk/img/media/34a183eb8272dad9a716005ccdbf893f763de3cd/0_0_1250_1000/master/1250.jpg?width=1000&quality=85&auto=format&fit=max&s=4421c03b4c8624153bf04dfb4366a273"
-    },
-    {
-      "cat": "Other",
-      "title": "Harry Kane's successful transfer to Bayern Munich elevates his career",
-      "summary": "Harry Kane's decision to leave for Bayern Munich has ultimately cemented his legacy among football's elite. After producing astonishing scoring statistics and exceptional link-up play in Germany, the forward successfully claimed the number one spot in global player rankings.",
-      "link": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "image": "https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=1000&quality=85&auto=format&fit=max&s=6872e4fd2c9da6a799c2eb0f4b169420"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Hull extend home unbeaten run following controversial draw with Liverpool",
-      "summary": "Hull City successfully maintained their impressive unbeaten home record in the Premier League this season. They secured a dramatic 1-1 draw against Liverpool, though the match was heavily overshadowed by controversial refereeing decisions leading up to the equalizer.",
-      "link": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Bristol climb to top of Gallagher Premiership with win over Newcastle",
-      "summary": "Bristol moved to the summit of the Gallagher Premiership table after delivering a dominant performance against bottom-placed Newcastle. The convincing 36-14 victory at Ashton Gate allowed Bristol to claim the number one spot in the league standings.",
+      "title": "Bristol climb to top of Premiership",
+      "summary": "Bristol moved to the top of the Gallagher Premiership table after delivering a dominant 36-14 victory over bottom-placed Newcastle at Ashton Gate.",
       "link": "https://www.skysports.com/rugby-union/bristol-vs-newcastle/report/113866",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bristol-bears-rugby_7441969.jpg?20261226174745"
     },
     {
       "cat": "Match Report",
-      "title": "Managerless Dundee fight back to claim vital win against St Mirren",
-      "summary": "A managerless Dundee side demonstrated immense character by coming from behind to secure a crucial 3-2 victory against St Mirren at Dens Park. The hard-fought win provides a vital boost for the club amid a transitional period.",
+      "title": "Dundee edge St Mirren for vital win",
+      "summary": "Managerless Dundee came from behind at Dens Park to secure a crucial 3-2 victory over St Mirren in their latest fixture.",
       "link": "https://www.skysports.com/football/dundee-vs-st-mirren/report/558448",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ethan-hamilton-dundee_7442031.jpg?20261226182406"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Iraola highlights refereeing errors after Liverpool draw against Hull",
-      "summary": "Liverpool manager Andoni Iraola criticized referee Darren England for committing multiple consecutive errors during a contentious sequence of play. The mistakes directly contributed to Joe Gomez being forced off the field prior to Hull City scoring their equalizer.",
-      "link": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354"
-    },
-    {
-      "cat": "Match Report",
-      "title": "Defiant Arbeloa reacts after Fulham suffer heavy defeat against Brighton",
-      "summary": "Fulham manager \u00c1lvaro Arbeloa offered a defiant response after watching his side suffer a demoralizing 4-0 defeat at home to Brighton. The heavy loss prompted angry supporters to openly call for the manager's dismissal at Craven Cottage.",
-      "link": "https://www.skysports.com/football/news/12040/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956"
     }
   ]
 }
