@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:19:09.114980+00:00",
+  "generated_at": "2026-12-28T15:02:47.131345+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -15,90 +15,101 @@
     {
       "cat": "Tech",
       "hot": true,
-      "title": "Thinkcar ThinkScan Plus S7 OBD2 Scanner",
-      "desc": "Full\u2011function OBD2 diagnostic tool for cars, now $100 with free shipping.",
-      "now": 100,
-      "was": 150,
+      "title": "MSI Claw 8 Gaming Handheld",
+      "desc": "Powerful 8\u2011inch AI\u2011enhanced handheld with Core Ultra 7, 32\u202fGB RAM, 1\u202fTB SSD.",
+      "now": 1050,
+      "was": 1250,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Thinkcar/Thinkcar-Thinkscan-Plus-S7-OBD2-Diagnostic-Scanner/550106.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1793024957-draftworks_img_q5q6patemmvefaendop.jpeg?h=226&w=250"
+      "link": "https://www.dealnews.com/MSI-Claw-8-AI-Core-Ultra-7-8-32-GB-1-TB-120-Hz-Gaming-Handheld-for-1-050-free-shipping/22545390.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798468284-1d988b69-e1cd-4616-9d93-cda120930a65.webp?h=111&w=250"
     },
     {
-      "cat": "Tech",
+      "cat": "Outdoors",
       "hot": true,
-      "title": "Amazon Basics 27\" 165Hz IPS Gaming Monitor",
-      "desc": "27\u2011inch 1080p 165\u202fHz IPS monitor for gamers, priced at $65.",
-      "now": 65,
-      "was": 130,
+      "title": "OBX 1000W Electric Bike",
+      "desc": "High\u2011speed e\u2011bike with 48\u202fV 15\u202fAh removable battery and robust 1000\u202fW motor.",
+      "now": 323,
+      "was": 399,
       "expires": 5,
-      "link": "https://www.dealnews.com/Amazon-Basics-27-1080-p-165-Hz-IPS-Gaming-Monitor-for-65-free-shipping-w-Prime/22542153.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798365756-product-trimmed.jpg?h=211&w=250"
+      "link": "https://www.dealnews.com/OBX-1000-W-Electric-Bike-w-48-V-15-Ah-Removable-Battery-for-323-free-shipping/22545379.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798468083-product-trimmed.jpg?h=250&w=228"
+    },
+    {
+      "cat": "Home",
+      "hot": true,
+      "title": "De'Longhi Magnifica Evo Espresso Machine",
+      "desc": "Fully automatic espresso maker with built\u2011in frother for caf\u00e9\u2011quality drinks at home.",
+      "now": 500,
+      "was": 620,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/De-Longhi/De-Longhi-Magnifica-Evo-Automatic-Espresso-Machine-with-Frother/495735.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798469208-4000066539-847-1.jpeg?h=250&w=250"
     },
     {
       "cat": "Tech",
       "hot": false,
-      "title": "Refurbished Targus DV4K USB\u2011C Docking Station",
-      "desc": "Universal USB\u2011C dock with 4K video, refurbished for $40.",
-      "now": 40,
-      "was": 80,
+      "title": "Niimbot D110 Portable Label Maker",
+      "desc": "Compact thermal label printer for quick barcode and address tags.",
+      "now": 7,
+      "was": 15,
       "expires": 5,
-      "link": "https://www.dealnews.com/Refurb-Targus-Universal-DV4-K-USB-C-Docking-Station-for-from-40-free-shipping-w-Prime/22542141.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798364513-product-trimmed.jpg?h=233&w=250"
+      "link": "https://www.dealnews.com/products/Niimbot/NIIMBOT-D110-Portable-Thermal-Label-Maker/553463.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1795447734-draftworks_img_grps8l0v82a22onnhoi.jpeg?h=250&w=250"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": false,
+      "title": "HiMiss 3\u2011in\u20111 Lat Pulldown & Row Machine",
+      "desc": "Versatile home gym station offering lat pulldown, cable rows, and low\u2011row exercises.",
+      "now": 132,
+      "was": 165,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Hi-Miss-3-in-1-Lat-Pulldown-Machine-w-Cable-Row-Attachments-for-132-free-shipping/22545403.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798469008-product-trimmed.jpg?h=249&w=250"
+    },
+    {
+      "cat": "Tech",
+      "hot": false,
+      "title": "Kamrui Ryzen 5 Mini PC",
+      "desc": "Compact mini PC with Ryzen\u202f5 3501U, 8\u202fGB RAM, 256\u202fGB SSD.",
+      "now": 214,
+      "was": 270,
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Kamrui/Kamrui-Ryzen-5-3501-U-8-GB-RAM-256-GB-SSD-Mini-PC/577314.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798467366-draftworks_img_0gkv2j2m7m731kpmmmp.jpeg?h=250&w=250"
     },
     {
       "cat": "Home",
       "hot": false,
-      "title": "Ninja Foodi NeverStick 7\u2011qt. PossiblePot",
-      "desc": "Non\u2011stick 7\u2011quart cooking pot, ideal for kitchen use, now $77.",
-      "now": 77,
-      "was": 129,
+      "title": "DeWalt Tough Grip 27\u2011Piece Bit Set",
+      "desc": "Durable screwdriver bits with magnetic tips for a wide range of fasteners.",
+      "now": 13,
+      "was": 20,
       "expires": 5,
-      "link": "https://www.dealnews.com/Ninja-Foodi-Never-Stick-Possible-Pot-7-qt-Pot-for-77-free-shipping-w-Prime/22542132.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798363763-product-trimmed.jpg?h=250&w=211"
+      "link": "https://www.dealnews.com/De-Walt-Tough-Grip-27-Piece-Screwdriver-Bit-Set-for-13-free-shipping-w-25/22545399.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798468414-67907325.webp?h=250&w=250"
     },
     {
       "cat": "Outdoors",
       "hot": false,
-      "title": "OurPeace Mini Walking Pad Treadmill",
-      "desc": "Compact treadmill for home workouts, available for $76.",
-      "now": 76,
-      "was": 120,
+      "title": "TaskStar Cordless Mini Tiller & Cultivator",
+      "desc": "Battery\u2011powered 360\u202fRPM tiller for small garden beds and flower pots.",
+      "now": 26,
+      "was": 35,
       "expires": 5,
-      "link": "https://www.dealnews.com/Our-Peace-Mini-Walking-Pad-Treadmill-for-76-free-shipping/22542129.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798362997-product-trimmed.jpg?h=250&w=250"
+      "link": "https://www.dealnews.com/Task-Star-360-RPM-Cordless-Mini-Tiller-Cultivator-w-2000-m-Ah-Battery-for-26-free-shipping/22545398.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798468343-product-trimmed.jpg?h=250&w=250"
     },
     {
-      "cat": "Outdoors",
+      "cat": "Home",
       "hot": false,
-      "title": "Pool Skimmer Net",
-      "desc": "Durable net for removing debris from pools, priced at $9.",
-      "now": 9,
-      "was": 15,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Pool-Skimmer-Net-for-9-free-shipping-w-Prime/22542115.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798362939-product-trimmed.jpg?h=250&w=231"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Panasonic CR2032 Lithium Coin\u2011Cell Batteries 10\u2011Pack",
-      "desc": "Long\u2011lasting 3\u202fV coin cells, 10\u2011pack for $6.",
-      "now": 6,
+      "title": "LEGO Botanicals Cosmos Flowers Set",
+      "desc": "Creative building kit featuring detailed flower models and botanical accessories.",
+      "now": 8,
       "was": 12,
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Panasonic/Panasonic-CR2032-3-Volt-Long-Lasting-Lithium-Coin-Cell-Batteries-10-Pack/492031.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1740775497-panasonic-cr2032-lithium-batteries-eytd.jpeg?h=164&w=250"
-    },
-    {
-      "cat": "Other",
-      "hot": false,
-      "title": "Mint Mobile Premium Wireless Plan",
-      "desc": "Unlimited premium mobile service for $15 per month, up to one year.",
-      "now": 15,
-      "was": 30,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Mint-Mobile-Premium-Wireless-Deal-for-15-mo-for-up-to-1-year-free-shipping/22539894.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1797512893-1794318335-product-trimmed.jpg?h=47&w=250"
+      "link": "https://www.dealnews.com/LEGO-Botanicals-Cosmos-Flowers-Building-Set-11514-for-8-free-shipping-w-35/22545378.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798467763-guest_e859b4de-b27b-4656-8e61-c900d83a6f64.avif?h=250&w=250"
     }
   ]
 }
