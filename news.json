@@ -1,257 +1,257 @@
 {
-  "generated_at": "2026-12-28T05:32:41.705652+00:00",
+  "generated_at": "2026-12-28T15:57:19.738665+00:00",
   "articles": [
     {
-      "cat": "News",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+      "cat": "Tech",
+      "title": "TechCrunch Highlights Top Cybersecurity Startups",
+      "summary": "TechCrunch has released its annual list of top cybersecurity, legal, and regulatory startups selected from thousands of applicants for the Startup Battlefield pitch contest, highlighting what makes each of these promising new companies stand out.",
+      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+    },
+    {
+      "cat": "Tech",
+      "title": "Energy Storage Tech Set for Growth",
+      "summary": "Following a major year for lithium-ion batteries on the power grid, an upcoming wave of innovative energy storage technologies promises to drive even more significant changes in how electricity is managed and distributed.",
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675"
+    },
+    {
+      "cat": "World",
+      "title": "Trump Warns Chip Bill Risks War",
+      "summary": "President Donald Trump reportedly warned congressional Republicans that implementing new chip export controls could make a military attack on Taiwan inevitable, potentially escalating into a global conflict.",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
     },
     {
-      "cat": "News",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that\u2019s engaging and productive.",
+      "cat": "Tech",
+      "title": "Apps to Help Combat Doomscrolling",
+      "summary": "Breaking the cycle of doomscrolling is challenging, but various apps are available to help users redirect their attention toward more engaging, productive, and positive digital content.",
       "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900"
     },
     {
-      "cat": "News",
-      "title": "Elizabeth Holmes has a new legal team",
-      "summary": "Elizabeth Holmes\u2019 longtime law firm says it's withdrawing as the Theranos founder\u2019s legal counsel.",
+      "cat": "Business",
+      "title": "Elizabeth Holmes Loses Longtime Lawyers",
+      "summary": "The longtime law firm representing Theranos founder Elizabeth Holmes has officially announced that it is withdrawing as her legal counsel.",
       "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
       "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800"
     },
     {
-      "cat": "News",
-      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "cat": "Tech",
+      "title": "Google Adds Safety Guardrails to Gemini",
+      "summary": "Google is introducing new guardrails to prevent its Gemini artificial intelligence model from potentially weakening cryptography, highlighting the delicate balance tech companies face when restricting AI capabilities for safety.",
       "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
     },
     {
-      "cat": "News",
-      "title": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised \u201climited information about some customers.\"",
+      "cat": "Tech",
+      "title": "Vodafone Reports Customer Data Breach",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack occurring on December 22 successfully compromised limited information regarding some of its customers.",
       "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
       "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800"
     },
     {
-      "cat": "News",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region.",
+      "cat": "Tech",
+      "title": "Asia-Pacific Faces High Cyber Alert",
+      "summary": "The Asia-Pacific region ended the year on high cyber alert following a suspected AI-assisted attack on China's payment sector and multiple data breaches threatening millions of personal records.",
       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
     },
     {
-      "cat": "News",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "cat": "Tech",
+      "title": "TechCrunch Reveals Top Consumer Startups",
+      "summary": "TechCrunch has published its comprehensive list of the top consumer, edtech, and social impact startups chosen from thousands of applicants for the Disrupt Startup Battlefield pitch contest.",
       "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
     },
     {
-      "cat": "News",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "cat": "Tech",
+      "title": "Top Biotech and Wellness Startups Highlighted",
+      "summary": "TechCrunch has detailed the top biotech, pharma, health, and wellness startups selected for the Startup Battlefield 200 out of thousands of annual applicants.",
       "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
     },
     {
-      "cat": "News",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "cat": "Tech",
+      "title": "North Korean Hackers Use AI Tools",
+      "summary": "North Korean hackers reportedly utilized artificial intelligence and social engineering to compromise computers belonging to employees at the crypto exchange Binance prior to a massive security breach.",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
     },
     {
-      "cat": "News",
-      "title": "It\u2019s a tough time for influencers",
-      "summary": "There\u2019s been a sharp downturn in the financial prospects for most influencers.",
+      "cat": "Business",
+      "title": "Influencers Face Financial Downturn",
+      "summary": "Most digital content creators are currently experiencing a sharp decline in their overall financial prospects and earning potential.",
       "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633"
     },
     {
-      "cat": "News",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+      "cat": "Tech",
+      "title": "Amazon Introduces Echo Show 16",
+      "summary": "Amazon's new Echo Show 16 smart display serves as a functional family computer for the kitchen, helping users stay organized, control smart home devices, display photos, and interact with Alexa Plus.",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+      "cat": "Tech",
+      "title": "Managing Email Inboxes with AI",
+      "summary": "Managing a cluttered email inbox remains a frustrating and endless chore involving constant deletion and unsubscription, prompting a desire to hand the entire process over to emerging artificial intelligence tools.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it [&#8230;]",
+      "cat": "Tech",
+      "title": "AI Disrupts Written Word Publishing",
+      "summary": "Artificial intelligence-generated writing has flooded fanfiction sites, major newspapers, and literary journals, leading publishers to pull books and literary prizes to face scrutiny over suspected language model use.",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Google Releases Pixel Tag Tracker",
+      "summary": "Following the launch of its Find Hub network, Google has finally released its own hardware tracker, the Pixel Tag, entering a smart tracker market long dominated by competitors like Apple and Tile.",
+      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "The Accelerated Global AI Race",
+      "summary": "The intense global race for artificial intelligence has driven massive spending on computing resources, accelerated development timelines, and led companies to relax safety standards in pursuit of rapid progress.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Yoto Mini Becomes Child's Favorite",
+      "summary": "The latest generation of the Yoto Mini music player has become a hit among young children, offering an engaging and dedicated audio gadget experience.",
       "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466"
     },
     {
-      "cat": "News",
-      "title": "How China\u2019s EVs became an existential threat to the US",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in c",
+      "cat": "Business",
+      "title": "Chinese EVs Pose Threat to US",
+      "summary": "Automotive experts analyze how the rapid transformation and global rise of China's electric vehicle industry have created an existential competitive threat for Western automakers, including those in the United States.",
       "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining com",
+      "cat": "World",
+      "title": "Deep-Sea Mining Plans Certified",
+      "summary": "The Trump administration has certified plans for a company to pursue deep-sea mining, drawing criticism from Democrats and international lawmakers who argue the unilateral approval undermines ongoing global negotiations.",
       "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "Europe finally builds world-class EVs \u2014 but will Americans pay the price?",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027",
+      "cat": "Business",
+      "title": "Europe Debuts Advanced Electric Vehicles",
+      "summary": "New European electric vehicles, such as upcoming models from BMW and Mercedes-Benz, offer impressive real-world driving ranges, raising questions about whether American consumers will embrace their higher price points.",
       "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously s",
+      "cat": "Business",
+      "title": "Instagram Head Shares Expensive Negroni",
+      "summary": "Meta's head of Instagram, Adam Mosseri, shared a meticulously crafted cocktail recipe for a Negroni that reportedly costs around three hundred dollars to make.",
       "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Tech",
+      "title": "Scientific Publisher Suffers Cyberattack",
+      "summary": "A major scientific publisher experienced a five-day website outage due to an undisclosed cybersecurity incident, with specific details and restoration timelines remaining limited.",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Volkswagen is the canary in China\u2019s automotive coal mine",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed t",
-      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Science",
+      "title": "Pigeons Show How Danger Spreads",
+      "summary": "Research using motion-capture gear on pigeons demonstrates how awareness and alerts regarding nearby predators spread rapidly through visual gaze networks like a contagion.",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Tech",
+      "title": "AI Transforms Cybersecurity in 2026",
+      "summary": "Throughout 2026, artificial intelligence played a complex and transformative role in modern security regimens, encompassing both genuine operational improvements and substantial industry hype.",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Aqara\u2019s feature-rich smart thermostat is 25 percent off for today only",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara\u2019s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it\u2019s matching its all-tim",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Tech",
+      "title": "Streaming Services Dominate TV Picks",
+      "summary": "Streaming television continued to reign supreme throughout the year, with major platforms like Netflix and Prime Video leading the selection of top television shows.",
+      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "News",
-      "title": "My smoke alarm expired like a carton of milk\u2014your holiday gadgets don\u2019t have to",
-      "summary": "This holiday season, give the gift of repairability.",
+      "cat": "Tech",
+      "title": "Importance of Holiday Gadget Repairability",
+      "summary": "As consumer electronics and holiday gadgets age, focusing on repairability rather than immediate replacement helps reduce electronic waste and extends device lifespans.",
       "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo\u2014a sequel of sorts to last year's Underdogs",
+      "cat": "Science",
+      "title": "NatGeo Releases Animal Oddballs Series",
+      "summary": "Ryan Reynolds narrates Animal Oddballs, a hilarious new National Geographic docuseries that acts as a sequel to the previous year's Underdogs and celebrates nature's eccentric creatures.",
       "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "cat": "Science",
+      "title": "Spacecraft Views Earth to Find Exoplanets",
+      "summary": "By observing Earth from deep space, scientists are gathering crucial data to help identify what living planets and distant ocean-bearing exoplanets look like to distant spacecraft.",
       "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg"
     },
     {
-      "cat": "News",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "cat": "Tech",
+      "title": "The Appeal of DIY Tech Projects",
+      "summary": "Some of the best technology of the year involved affordable hardware, custom firmware, and the enduring creativity of do-it-yourself engineering rather than expensive commercial products.",
       "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "cat": "Science",
+      "title": "Reviewing Spaceflight Predictions for 2026",
+      "summary": "An evaluation of spaceflight predictions for 2026 reveals that a majority of the forecasted events and milestones have yet to occur.",
       "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "cat": "Other",
+      "title": "Tribute to Clint Eastwood Films",
+      "summary": "A retrospective publication honors the legendary actor and director Clint Eastwood by highlighting a dozen of his most memorable and celebrated films.",
       "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg"
     },
     {
-      "cat": "News",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "cat": "World",
+      "title": "SpaceX Details Starlink Rules in Ukraine",
+      "summary": "In response to congressional inquiries, SpaceX explained that the U.S. Air Force agreed with the specific operational restrictions placed on Ukrainian drone communications via Starlink.",
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg"
     },
     {
-      "cat": "News",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "cat": "Science",
+      "title": "BepiColombo Mission Faces Complexity Issues",
+      "summary": "The intricate BepiColombo planetary mission encountered technical hurdles after failing to properly jettison its sunshield, though the overall scientific return may face only limited impacts.",
       "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg"
     },
     {
-      "cat": "News",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
+      "cat": "Tech",
+      "title": "Troubleshooting Common FaceTime Problems",
+      "summary": "Apple users experiencing technical difficulties with FaceTime can utilize several simple troubleshooting steps to resolve common connection problems and restore video calling.",
+      "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
+      "image": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg"
     },
     {
-      "cat": "News",
-      "title": "Hundreds of papers include randomly generated data",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "summary": "Users can opt out of recommendations.",
-      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "The purpose of the four colored dots button on your Samsung remote",
-      "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
-      "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
-      "image": "https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
-      "link": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
-      "image": "https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg"
+      "cat": "Tech",
+      "title": "How to Fix MacBook Pro Freezing",
+      "summary": "MacBook Pro users encountering the spinning beachball of death can try several easy software fixes to resolve performance freezes before visiting an Apple Store.",
+      "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
+      "image": "https://www.engadget.com/img/gallery/how-to-stop-the-endless-spinning-wheel-on-your-macbook-pro/l-intro-1797269312.jpg"
     }
   ]
 }
