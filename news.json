@@ -1,257 +1,173 @@
 {
-  "generated_at": "2026-12-29T14:47:31.195959+00:00",
+  "generated_at": "2026-12-29T23:18:33.542161+00:00",
   "articles": [
     {
-      "cat": "News",
-      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "cat": "Tech",
+      "title": "XPeng CEO Predicts Robotics Profitability",
+      "summary": "XPeng founder and CEO He Xiaopeng believes his company's humanoid robotics division will generate higher profits than its traditional automotive business within three to four years, signaling a major strategic shift for the electric vehicle manufacturer.",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+    },
+    {
+      "cat": "Business",
+      "title": "Future Ventures Keeps New Fund Small",
+      "summary": "After generating massive returns largely through early investments in SpaceX, venture capitalists Steve Jurvetson and Maryanna Saenko are keeping their next fund relatively small to focus on ambitious bets like atomic chips and universal flu vaccines.",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826"
+    },
+    {
+      "cat": "Business",
+      "title": "Nuclear Startups Supersize Small Modular Reactors",
+      "summary": "Nuclear startups are hoping that small modular reactors will help reduce overall energy costs, though it remains uncertain whether this approach will provide a significant financial advantage over traditional, conventional nuclear power plants.",
+      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660"
+    },
+    {
+      "cat": "Tech",
+      "title": "Nvidia Invests Heavily in AI Startups",
+      "summary": "Driven by surging financial growth over the past few years, semiconductor giant Nvidia has invested in more than 100 artificial intelligence startups, targeting everything from advanced AI research laboratories to robotics enterprises.",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+    },
+    {
+      "cat": "Tech",
+      "title": "AI Costs Shift Toward Cheaper Intelligence",
+      "summary": "Industry investors and founders predict that artificial intelligence usage will become cheaper while infrastructure grows more expensive in 2027. This trend is expected to consolidate the market and put heavy pricing pressure on frontier labs.",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Tech",
+      "title": "AI Security Challenges Expected for Workers",
+      "summary": "While artificial intelligence has not caused a massive job apocalypse, it is currently squeezing junior programmers. However, it is also driving up demand for new construction work and specialists to defend against escalating cybersecurity threats.",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
     },
     {
-      "cat": "News",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
-    },
-    {
-      "cat": "News",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "cat": "World",
+      "title": "Singapore Charges Megaspeed Over Server Scandal",
+      "summary": "Singapore has filed criminal charges against Megaspeed, a company linked to a major Nvidia scandal involving the alleged illegal transfer of servers containing restricted chips. The separate court case is scheduled to resume in late February.",
       "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
     },
     {
-      "cat": "News",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
-    },
-    {
-      "cat": "News",
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "cat": "Tech",
+      "title": "New Dictation Gadgets Launch for 2027",
+      "summary": "Voice dictation technology is expanding into diverse consumer hardware form factors, with companies introducing innovative recording devices designed as rings, small keypads, and wireless earbuds for the upcoming year.",
       "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675"
     },
     {
-      "cat": "News",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
-      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2218237573-e1748973248871.jpg?resize=1200,1035"
+      "cat": "Tech",
+      "title": "Meta AI Chief Criticizes Human Capabilities",
+      "summary": "In a leaked recording from a private startup event, Meta's AI chief Alexandr Wang remarked that advancing artificial intelligence will eventually outpace human capabilities, while using harsh language to describe both human intelligence and past AI efforts.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+      "cat": "Business",
+      "title": "Beats Powerbeats Pro 2 Drop in Price",
+      "summary": "The Beats Powerbeats Pro 2 fitness earbuds have hit a new all-time low price, dropping by $80 at Best Buy through December 31st. The discount applies to multiple colorways for shoppers looking to upgrade their workout gear.",
+      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+      "cat": "Tech",
+      "title": "Wooting Announces Full-Size 100HE Keyboard",
+      "summary": "Peripheral maker Wooting is returning to full-size keyboards with the upcoming 100HE, the long-awaited successor to the Wooting Two HE. Slated for release in the third quarter of 2027, pricing details have not yet been announced.",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "Energy storage had a big 2026. Its future looks even brighter.",
-      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
-      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675"
-    },
-    {
-      "cat": "News",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
-    },
-    {
-      "cat": "News",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that\u2019s engaging and productive.",
-      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900"
-    },
-    {
-      "cat": "News",
-      "title": "Elizabeth Holmes has a new legal team",
-      "summary": "Elizabeth Holmes\u2019 longtime law firm says it's withdrawing as the Theranos founder\u2019s legal counsel.",
-      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800"
-    },
-    {
-      "cat": "News",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and trigge",
+      "cat": "Tech",
+      "title": "SteelSeries Launches Elite Aeon Pro Controller",
+      "summary": "SteelSeries has introduced the Aeon Pro, a high-end gaming controller featuring responsive buttons, joysticks, and triggers. The release marks a surprising return to the controller market for a brand that recently focused primarily on audio equipment.",
       "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously ",
+      "cat": "Tech",
+      "title": "Catch App Aims to Redefined Phone Calls",
+      "summary": "Created by a cofounder of Clicks, a new dialer application named Catch is designed to help users intentionally carve out more time for meaningful phone conversations with friends and family in an increasingly digital world.",
       "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
+      "cat": "Tech",
+      "title": "PlayStation Updates Privacy Policy for AI",
+      "summary": "Sony has reportedly used personal data collected from PlayStation accounts to train artificial intelligence models over the past few months. The update was disclosed to users through a modified privacy policy notification sent in late December.",
       "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
+      "cat": "Tech",
+      "title": "Claude Introduces New Office Suite Tools",
+      "summary": "Anthropic has integrated document-creation capabilities directly alongside its Claude chatbot, functioning similarly to tools like Google Docs. While convenient for workplace tasks, the feature has raised questions about the proliferation of AI-generated content.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "A guide to Congress\u2019 big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data center",
+      "cat": "World",
+      "title": "Congress Prepares New Regulations for Big Tech",
+      "summary": "Following midterm campaigns focused heavily on tech accountability and economic affordability, U.S. lawmakers are preparing to advance regulatory plans targeting major technology companies and the rising energy demands of AI data centers.",
       "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "The movies we couldn\u2019t stop talking about in 2026",
-      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less",
-      "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "News",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, w",
+      "cat": "Tech",
+      "title": "Anthropic Removes Intrusive Device Scanner",
+      "summary": "Anthropic has removed a hidden desktop app module that silently gathered detailed system information from user computers. The utility was uncovered by an independent developer, prompting widespread user backlash over privacy concerns.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "News",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "summary": "If you didn\u2019t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best pri",
-      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Science",
+      "title": "Hydrogel Sponge Protects Eggs From Drops",
+      "summary": "Researchers successfully protected raw eggs from breaking during a 13-meter drop test by encasing them in a specialized sponge soaked in a hydrogel material, which absorbed the heavy impact forces during trials.",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
     },
     {
-      "cat": "News",
-      "title": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv",
-      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "News",
-      "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "News",
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "cat": "Business",
+      "title": "Coal Industry Declines Despite Support",
+      "summary": "Despite political efforts to prop up the fossil fuel sector, U.S. coal production has dropped by over six percent compared to the previous year, while renewable energy sources like wind and solar continue to expand.",
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Scientists turned fish cells into lasers",
-      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "cat": "Science",
+      "title": "Scientists Convert Fish Cells Into Lasers",
+      "summary": "In a novel biological experiment, researchers successfully transformed living fish cells into functioning organic lasers, showcasing new possibilities for merging biological materials with advanced optical photonics and technology.",
       "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
     },
     {
-      "cat": "News",
-      "title": "Why zombie-ant corpses linger longer",
-      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "cat": "Science",
+      "title": "Zombie-Ant Corpses Persist Longer in Nature",
+      "summary": "Scientific observations reveal that the physical remains of ants infected and manipulated by parasitic fungi linger significantly longer in the environment compared to the decaying corpses of other typical arthropods.",
       "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "cat": "Tech",
+      "title": "Scientific Publisher Suffers Cyber Attack",
+      "summary": "A major scientific publishing platform experienced a complete website outage lasting five days due to an undisclosed cybersecurity incident, leaving users waiting for restoration schedules and details regarding the breach.",
       "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "cat": "Science",
+      "title": "Study Shows How Pigeons Share Danger Alerts",
+      "summary": "By tracking pigeons outfitted with motion-capture equipment, researchers demonstrated how visual attention and awareness regarding potential predators rapidly spread through a flock like a contagion via coordinated gaze networks.",
       "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
     },
     {
-      "cat": "News",
-      "title": "2026 was the year that AI changed security forever",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "My smoke alarm expired like a carton of milk\u2014your holiday gadgets don\u2019t have to",
-      "summary": "This holiday season, give the gift of repairability.",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo\u2014a sequel of sorts to last year's Underdogs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg"
-    },
-    {
-      "cat": "News",
-      "title": "Common reasons your CarPlay screen is glitching",
-      "summary": "CarPlay freezing or the screen flickering? Most glitches trace back to causes you can check yourself in minutes. Here's how to get the display back.",
-      "link": "https://www.engadget.com/2354543/carplay-screen-glitching-common-reasons/",
-      "image": "https://www.engadget.com/img/gallery/common-reasons-your-carplay-screen-is-glitching/l-intro-1797968760.jpg"
-    },
-    {
-      "cat": "News",
-      "title": "5 smartphone releases you can expect in 2027",
-      "summary": "A new year, as ever, brings with it a range of new smartphones vying for your hard-earned dollar. Here are some standouts to look out for in 2027.",
-      "link": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
-      "image": "https://www.engadget.com/img/gallery/5-smartphone-releases-you-can-expect-in-2027/l-intro-1798522190.jpg"
+      "cat": "Tech",
+      "title": "Apple to Scan Public iCloud Links",
+      "summary": "Beginning with the release of iOS 27.3, Apple will automatically scan public iCloud sharing links for harmful content. The security measure aims to curb illicit material while balancing user privacy requirements.",
+      "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+      "image": "https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg"
     }
   ]
 }

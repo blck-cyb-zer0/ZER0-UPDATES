@@ -1,109 +1,85 @@
 {
-  "generated_at": "2026-12-29T01:39:08.356869+00:00",
+  "generated_at": "2026-12-29T23:19:24.148098+00:00",
   "coupons": [
     {
-      "store": "CAT Footwear",
-      "code": "CATFAMILY",
-      "desc": "Cat Footwear Women's Reclaimer Wedge Waterproof Steel Toe Work Boots",
-      "discount": "$65 off",
+      "store": "Lensmart",
+      "code": "DNVIP",
+      "desc": "Extra 20% off all orders during its After Christmas Sale with code.",
+      "discount": "20% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Cat-Footwear-Womens-Reclaimer-Wedge-Waterproof-Steel-Toe-Work-Boots-for-65-free-shipping-w-75/22546191.html?iref=rss"
+      "link": "https://www.dealnews.com/Lensmart-After-Christmas-Mens-Prescription-Glasses-Sale-for-From-6-95-free-shipping-w-69/22548570.html?iref=rss"
     },
     {
-      "store": "CAT Footwear",
-      "code": "CATFAMILY",
-      "desc": "Cat Footwear Men's Threshold Waterproof Steel Toe Work Boots",
-      "discount": "$45 off",
+      "store": "AliExpress",
+      "code": "DBDEAL3",
+      "desc": "Get $3 off orders of $15 or more during the Singles Day Sale.",
+      "discount": "$3 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Cat-Footwear-Mens-Threshold-Waterproof-Steel-Toe-Work-Boots-for-60-free-shipping-w-75/22546178.html?iref=rss"
-    },
-    {
-      "store": "Zappos",
-      "code": "TAKE25",
-      "desc": "Under Armour Women's Rival Fleece Laceup Hoodie",
-      "discount": "25% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Under-Armour-Womens-Rival-Fleece-Laceup-Hoodie-for-15-free-shipping/22546161.html?iref=rss"
-    },
-    {
-      "store": "CAT Footwear",
-      "code": "CATFAMILY",
-      "desc": "CAT Men's Invader Mid Vent Waterproof Composite Toe Work Boots",
-      "discount": "$63 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/CAT-Mens-Invader-Mid-Vent-Waterproof-Composite-Toe-Work-Boots-for-72-free-shipping-w-75/22546144.html?iref=rss"
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
+      "desc": "Get the SeekBox S3 Pro Android streaming box for a discounted price.",
+      "discount": "Unstated",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "$140 off",
+      "store": "Amazon",
+      "code": "RH0LBXMW",
+      "desc": "Save $18 on the Sailhapi Hand Held Blower with coupon code.",
+      "discount": "$18 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Sailhapi-Hand-Held-Blower-for-22-free-shipping-w-Prime/22548471.html?iref=rss-c142"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "HOLIDAYBUNDLE",
+      "desc": "Upgrade your PC with Microsoft Windows 11 Pro and Office Professional 2024.",
+      "discount": "Unstated",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "DNBF3PC",
+      "desc": "Get Microsoft Office Standard 2024 for 3 Windows PCs for $14.",
+      "discount": "Unstated",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
       "store": "eBay",
       "code": "NICEFIND10",
-      "desc": "Open Box Apple M5 14.2-inch MacBook Pro with 16GB RAM and 1TB SSD",
-      "discount": "10% off",
+      "desc": "Get an open-box Apple MacBook Pro 14\" with M5 chip for $1,349.",
+      "discount": "Unstated",
       "expires": 5,
       "link": "https://www.dealnews.com/products/Apple/Apple-M5-14-2-Mac-Book-Pro-w-16-GB-RAM-1-TB-SSD-2025/497031.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "HOLIDAYOFFICE",
-      "desc": "Microsoft Office Professional 2024 for Windows with 10 Essential Excel Templates",
-      "discount": "74% off",
+      "desc": "Get Microsoft Office Professional 2024 for Windows with Excel templates.",
+      "discount": "Unstated",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "MACHOLIDAY26",
-      "desc": "Microsoft Office Standard 2024 Lifetime License for Mac",
-      "discount": "Special price",
+      "code": "DNMACBF",
+      "desc": "Get Microsoft Office 2024 for Mac with lifetime license and planner.",
+      "discount": "Unstated",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "WINHOLIDAY26",
-      "desc": "Microsoft Windows 11 Pro Lifetime License",
+      "desc": "Upgrade your PC with a Microsoft Windows 11 Pro lifetime license.",
       "discount": "64% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "BF1299",
-      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 Bundle",
-      "discount": "65% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBF3PC",
-      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs Lifetime License",
-      "discount": "91% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "HOLIDAYBUNDLE",
-      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 Bundle",
-      "discount": "65% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
     }
   ]
 }
