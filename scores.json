@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:01:44.151558+00:00",
+  "generated_at": "2026-12-29T01:33:19.130721+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -90,7 +90,72 @@
       "utc_date": "2026-12-30T20:15:00Z",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "status": "TIMED",
+      "utc_date": "2027-01-01T20:00:00Z",
+      "home_score": null,
+      "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "prediction": "Leeds are expected to dictate the tempo against Hull City thanks to their stronger attacking depth."
+    },
+    {
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "prediction": "An open, high-intensity clash is likely with Tottenham slightly favored at home against an enterprising Brighton side."
+    },
+    {
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "prediction": "Manchester City should dominate possession and create ample scoring chances against a resilient Everton defense."
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "prediction": "Arsenal's superior squad quality and defensive solidity give them the edge in this London derby against Fulham."
+    },
+    {
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "prediction": "Brentford will look to exploit their top-flight experience against a motivated Coventry City team."
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "prediction": "Newcastle's formidable home form makes them strong favorites against an organized Nottingham Forest side."
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "prediction": "Manchester United should have enough quality across the pitch to overcome Sunderland at Old Trafford."
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "prediction": "Crystal Palace and Bournemouth appear evenly matched, likely resulting in a tight and competitive contest."
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "prediction": "An entertaining encounter is expected, with Liverpool holding a slight edge over an energetic Aston Villa side."
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "prediction": "Chelsea's attacking firepower should prove decisive against a spirited Ipswich Town side."
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "prediction": "Leeds will aim to make home advantage count in what promises to be a physical, closely fought duel with Everton."
+    }
+  ]
 }
