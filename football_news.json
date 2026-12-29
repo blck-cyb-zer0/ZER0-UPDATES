@@ -1,33 +1,124 @@
 {
-  "generated_at": "2026-12-28T15:56:55.969771+00:00",
+  "generated_at": "2026-12-29T01:37:41.672243+00:00",
   "articles": [
     {
+      "cat": "Other",
+      "title": "Everton Crisis Blamed on Owners and David Moyes",
+      "summary": "Football writer Phil McNulty believes that while Everton's absent owners are at the center of the club's ongoing crisis, manager David Moyes must also accept his share of the blame for their current struggles.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Former Sunderland Captain Bobby Kerr Dies Aged 79",
+      "summary": "Former Sunderland captain Bobby Kerr has passed away at the age of 79. He is remembered as a great figure in the history of the club, leaving behind a legacy that will be fondly cherished by fans and former teammates alike.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Ronaldo Claims 1,000 Goals Beats Ballon d'Or",
+      "summary": "Cristiano Ronaldo has stated that reaching the milestone of 1,000 competitive goals would be a significantly greater achievement than winning either the Champions League or the Ballon d'Or during his illustrious career.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg"
+    },
+    {
+      "cat": "Transfer",
+      "title": "Manchester United Open to Selling Amad Diallo",
+      "summary": "Manchester United are reportedly open to the possibility of selling Amad Diallo next month. The move would help generate crucial funds needed to strengthen manager Mauricio Pochettino's squad during the upcoming transfer window.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg"
+    },
+    {
       "cat": "Rumor",
-      "title": "Bristol City granted permission to speak with Aaron Ramsey",
-      "summary": "Bristol City have been given official permission to hold discussions with Oxford United manager Aaron Ramsey regarding their vacant managerial position. The club is looking to secure his services as they search for a new head coach to lead the team moving forward in the ongoing football season.",
+      "title": "Premier League Clubs Eyeing Alvaro Carreras and Amad Diallo",
+      "summary": "Chelsea and Liverpool are reportedly monitoring Real Madrid left-back Alvaro Carreras. Meanwhile, Manchester United winger Amad Diallo is attracting interest from both AC Milan and Atletico Madrid, alongside other ongoing transfer rumors.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/22dd/live/d9f36730-02f4-11f2-b972-61ff98af3d16.png"
+    },
+    {
+      "cat": "Transfer",
+      "title": "Bristol City Allowed to Talk with Aaron Ramsey",
+      "summary": "Bristol City have officially been granted permission to hold talks with Oxford United manager Aaron Ramsey regarding their vacant managerial position as they search for a new head coach.",
       "link": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg"
     },
     {
-      "cat": "Match Report",
-      "title": "Crystal Palace hold league leaders Arsenal to a draw",
-      "summary": "Arsenal were held to a frustrating draw by Crystal Palace at Selhurst Park after conceding a late equalizer. The dropped points mean the Gunners' advantage at the top of the Premier League table has been reduced to just four points following a resilient performance from the home side.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg"
+      "cat": "Other",
+      "title": "Hibernian Hit with Partial Stand Closure for Pyrotechnics",
+      "summary": "Hibernian will face a partial closure of their North Stand for upcoming Scottish Premiership matches against St Mirren and Motherwell. The punishment comes following recent pyrotechnic displays ignited by their supporters inside the stadium.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
     },
     {
       "cat": "Rumor",
-      "title": "Ipswich in advanced negotiations with Carlos Corber\u00e1n",
-      "summary": "Ipswich are in advanced talks with former West Brom and Valencia manager Carlos Corber\u00e1n as they search for a new head coach. Corber\u00e1n has emerged as the leading candidate to succeed Gary O'Neil after previous negotiations with another managerial target broke down ahead of a recent fixture.",
+      "title": "Fulham Target Vitor Pereira as Pressure Grows on Arbeloa",
+      "summary": "Fulham have identified Vitor Pereira as a potential successor to Alvaro Arbeloa. Arbeloa is currently fighting to save his job after a nine-game winless run that has dragged the club deeper into the Premier League relegation battle.",
+      "link": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "image": "https://i.guim.co.uk/img/media/d62b876faee0b88a406dcf71a2f3688aae341d4f/698_0_4798_3840/master/4798.jpg?width=1000&quality=85&auto=format&fit=max&s=d520acfa6c6fedcfcbf394f08068b86f"
+    },
+    {
+      "cat": "Other",
+      "title": "Fifa President to Detail Scrapped Project Costs",
+      "summary": "Fifa president Gianni Infantino has promised to provide a full breakdown of the expenses tied to his scrapped Fifa Forward Enterprise plans, as well as related legal fees, at the upcoming Fifa council meeting in March.",
+      "link": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+      "image": "https://i.guim.co.uk/img/media/22a93bb7b723f97fc502211356fc13f59508018c/196_0_3148_2519/master/3148.jpg?width=1000&quality=85&auto=format&fit=max&s=05ebceb8130a991f067c146386949e63"
+    },
+    {
+      "cat": "Transfer",
+      "title": "Ipswich in Advanced Talks with Carlos Corberan",
+      "summary": "Ipswich are currently in advanced negotiations with Carlos Corberan as they search for a new head coach. The former West Brom manager has emerged as the leading candidate to succeed Gary O'Neil in their fight for Premier League survival.",
       "link": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
       "image": "https://i.guim.co.uk/img/media/749be34512640a5766748fa289228d3d59861042/136_159_2361_1889/master/2361.jpg?width=1000&quality=85&auto=format&fit=max&s=59f7ea4794b3e6db15e62b54db4900fa"
     },
     {
       "cat": "Match Report",
-      "title": "South Africa dominate England with massive lead",
-      "summary": "David Bedingham scored an impressive 182 runs to help South Africa build a commanding 385-run lead over England. It proved to be a very difficult and frustrating third day for England's bowlers at SuperSport Park as the hosts firmly took control of the second Test match.",
-      "link": "https://www.skysports.com/cricket/news/12040/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-david-bedingham-south-africa-test-cricket_7442925.jpg?20261228093526"
+      "title": "David Raya Admits Premier League Title Race is Harder",
+      "summary": "Arsenal goalkeeper David Raya feels last season's title success provides no guarantees after his side conceded a late equalizer against Crystal Palace. The draw marks their fifth stalemate in seven league matches, highlighting a tougher campaign.",
+      "link": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+      "image": "https://i.guim.co.uk/img/media/be83831ace78a9054b00a559d7c9eb46ac5015dc/157_0_2750_2201/master/2750.jpg?width=1000&quality=85&auto=format&fit=max&s=7f1633ad2163bf82558542a3a5f62bed"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Ronnie O'Sullivan Beaten in British Seniors Open Final",
+      "summary": "Ronnie O'Sullivan suffered a narrow and nail-biting 7-5 defeat against Joe Perry in the final of the British Seniors Open, missing out on the title after a thrilling battle.",
+      "link": "https://www.skysports.com/snooker/news/12040/13628201/ronnie-osullivan-beaten-by-joe-perry-in-thrilling-british-seniors-open-snooker-final",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-ronnie-o-sullivan_7419831.jpg?20261129171522"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Daryl Gurney Stuns World No 2 Gian van Veen",
+      "summary": "Daryl Gurney pulled off a massive shock at the World Darts Championship by overcoming world number two Gian van Veen in a thrilling third-round encounter that ended in a 4-3 victory.",
+      "link": "https://www.skysports.com/darts/news/12040/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-gian-van-veen_7443373.jpg?20261228225201"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Alcaraz Upset and Djokovic Wins at Six Kings Slam",
+      "summary": "Carlos Alcaraz suffered a surprise defeat at the hands of Lorenzo Musetti, while Novak Djokovic turned back the clock with an impressive victory against Alexander Zverev during action at the Six Kings Slam.",
+      "link": "https://www.skysports.com/tennis/news/12040/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-lorenzo-musetti-carlos-alcaraz_7443325.jpg?20261228211100"
+    },
+    {
+      "cat": "Other",
+      "title": "Jake Paul Ponders Retirement Despite Potential KSI Bout",
+      "summary": "Jake Paul is taking some time away from the sport to evaluate his future and decide whether he will step back into the boxing ring, despite ongoing talks regarding a potential fight against rival KSI.",
+      "link": "https://www.skysports.com/boxing/news/12040/13628198/jake-paul-set-to-take-time-away-to-ponder-whether-he-will-return-to-the-boxing-ring-with-ksi-his-potential-next-opponent",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jake-paul-boxing_7443308.jpg?20261228202142"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Fishery Lane Wins Welsh Grand National at Chepstow",
+      "summary": "Fishery Lane secured a hard-fought victory in the Welsh Grand National at Chepstow, successfully capping off a brilliant four-timer of wins for trainer Dan Skelton on the day.",
+      "link": "https://www.skysports.com/watch/video/13628118/watch-fishery-lane-takes-them-all-the-way-in-the-welsh-grand-national",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-fishery-lane-dan-skelton_7443203.jpg?20261228160924"
+    },
+    {
+      "cat": "Match Report",
+      "title": "Final Demand Claims Savills Chase Victory at Leopardstown",
+      "summary": "Final Demand proved his previous John Durkan success was no fluke by defeating top-class stablemates to claim victory in the prestigious Savills Chase held at Leopardstown.",
+      "link": "https://www.skysports.com/racing/news/12040/13628119/final-demand-roared-home-to-be-crowned-savills-king-at-leopardstown",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-final-demand-savills-chase_7443182.jpg?20261228154801"
     }
   ]
 }
