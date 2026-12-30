@@ -1,173 +1,208 @@
 {
-  "generated_at": "2026-12-29T23:18:33.542161+00:00",
+  "generated_at": "2026-12-30T05:43:18.791589+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "XPeng CEO Predicts Robotics Profitability",
-      "summary": "XPeng founder and CEO He Xiaopeng believes his company's humanoid robotics division will generate higher profits than its traditional automotive business within three to four years, signaling a major strategic shift for the electric vehicle manufacturer.",
+      "title": "XPeng Expects Humanoid Robots to Surpass Car Profits Soon",
+      "summary": "XPeng's founder and CEO, He Xiaopeng, announced that the company anticipates its humanoid robotics venture will yield more profit than its core automotive business within the next three to four years, marking an ambitious shift in focus.",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
     },
     {
       "cat": "Business",
-      "title": "Future Ventures Keeps New Fund Small",
-      "summary": "After generating massive returns largely through early investments in SpaceX, venture capitalists Steve Jurvetson and Maryanna Saenko are keeping their next fund relatively small to focus on ambitious bets like atomic chips and universal flu vaccines.",
+      "title": "Future Ventures Targets Bold Technologies After Major SpaceX Wins",
+      "summary": "Following substantial returns generated largely by SpaceX, Future Ventures is resisting expansion. The firm's partners are keeping their latest fund small, aiming investments at high-risk, ambitious projects like atomic-scale microchips and universal influenza vaccines.",
       "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826"
     },
     {
-      "cat": "Business",
-      "title": "Nuclear Startups Supersize Small Modular Reactors",
-      "summary": "Nuclear startups are hoping that small modular reactors will help reduce overall energy costs, though it remains uncertain whether this approach will provide a significant financial advantage over traditional, conventional nuclear power plants.",
+      "cat": "Science",
+      "title": "Nuclear Startups Question Real Cost Advantages of Small Modular Reactors",
+      "summary": "Startups in the nuclear sector are scaling up small modular reactors to lower overall expenses. However, questions remain regarding whether this modular approach will actually deliver meaningful cost reductions compared to traditional large-scale nuclear power facilities.",
       "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660"
     },
     {
       "cat": "Tech",
-      "title": "Nvidia Invests Heavily in AI Startups",
-      "summary": "Driven by surging financial growth over the past few years, semiconductor giant Nvidia has invested in more than 100 artificial intelligence startups, targeting everything from advanced AI research laboratories to robotics enterprises.",
+      "title": "Nvidia Accelerates Startup Investments Across Artificial Intelligence and Robotics",
+      "summary": "Capitalizing on recent revenue surges, semiconductor giant Nvidia has financed over one hundred AI startups since 2023. Its major investments span a variety of technological sectors, ranging from cutting-edge AI research labs to robotics developers.",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "AI Costs Shift Toward Cheaper Intelligence",
-      "summary": "Industry investors and founders predict that artificial intelligence usage will become cheaper while infrastructure grows more expensive in 2027. This trend is expected to consolidate the market and put heavy pricing pressure on frontier labs.",
+      "title": "Shifting Costs and Infrastructure Pressures to Redefine AI Industry",
+      "summary": "Venture investors and startup founders anticipate that artificial intelligence will grow cheaper to run while development costs soar. Frontier labs face pricing headwinds and infrastructure consolidation, transforming market competition and future investment strategies.",
       "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800"
     },
     {
       "cat": "Tech",
-      "title": "AI Security Challenges Expected for Workers",
-      "summary": "While artificial intelligence has not caused a massive job apocalypse, it is currently squeezing junior programmers. However, it is also driving up demand for new construction work and specialists to defend against escalating cybersecurity threats.",
+      "title": "AI Growth Strains Junior Coders While Bolstering Cybersecurity Hiring",
+      "summary": "While AI has not eliminated jobs on a massive scale, it is diminishing opportunities for entry-level programmers. Concurrently, the technology is driving data center construction needs and increasing demand for workers capable of mitigating emerging cybersecurity vulnerabilities.",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
     },
     {
-      "cat": "World",
-      "title": "Singapore Charges Megaspeed Over Server Scandal",
-      "summary": "Singapore has filed criminal charges against Megaspeed, a company linked to a major Nvidia scandal involving the alleged illegal transfer of servers containing restricted chips. The separate court case is scheduled to resume in late February.",
+      "cat": "Tech",
+      "title": "Word-Guessing Metrics Challenge Evaluation of Frontier AI Models",
+      "summary": "Perplexity is being utilized as a framework to evaluate the true capabilities of advanced AI models. However, accurately measuring frontier systems and keeping their behavior constrained through these testing benchmarks presents significant technical complexities.",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Business",
+      "title": "Megaspeed Indicted in Singapore Over Illicit Nvidia Server Transfers",
+      "summary": "Singaporean authorities have charged Megaspeed for allegedly transferring approximately $162 million worth of servers equipped with Nvidia chips without authorization. The proceeding is separate from an American export investigation, with hearings scheduled to continue in February.",
       "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
     },
     {
-      "cat": "Tech",
-      "title": "New Dictation Gadgets Launch for 2027",
-      "summary": "Voice dictation technology is expanding into diverse consumer hardware form factors, with companies introducing innovative recording devices designed as rings, small keypads, and wireless earbuds for the upcoming year.",
-      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675"
+      "cat": "World",
+      "title": "U.S. Strikes on Cuba Threaten Crucial Gulf Gas Routes",
+      "summary": "Recent military strikes by the U.S. against facilities in Cuba have created uncertainty for vital oil and gas transit lanes. The United States ships most of its liquefied natural gas exports past Cuba from Gulf Coast ports.",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Meta AI Chief Criticizes Human Capabilities",
-      "summary": "In a leaked recording from a private startup event, Meta's AI chief Alexandr Wang remarked that advancing artificial intelligence will eventually outpace human capabilities, while using harsh language to describe both human intelligence and past AI efforts.",
+      "title": "Meta AI Executive Wang Makes Controversial Private Comments",
+      "summary": "At a private tech gathering, Meta's AI leader Alexandr Wang suggested that artificial intelligence will inevitably surpass human intellect. Leaked audio revealed him bluntly criticizing human cognitive limits and predicting an automated society without human labor.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Business",
-      "title": "Beats Powerbeats Pro 2 Drop in Price",
-      "summary": "The Beats Powerbeats Pro 2 fitness earbuds have hit a new all-time low price, dropping by $80 at Best Buy through December 31st. The discount applies to multiple colorways for shoppers looking to upgrade their workout gear.",
+      "cat": "Other",
+      "title": "Beats Powerbeats Pro 2 Earbuds Reach Discounted Price",
+      "summary": "Ahead of the new year, Best Buy has discounted the Beats Powerbeats Pro 2 fitness earbuds to a low price of $169.99. The $80 reduction applies to select colorways through the end of December.",
       "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Wooting Announces Full-Size 100HE Keyboard",
-      "summary": "Peripheral maker Wooting is returning to full-size keyboards with the upcoming 100HE, the long-awaited successor to the Wooting Two HE. Slated for release in the third quarter of 2027, pricing details have not yet been announced.",
+      "title": "Wooting Reveals 100HE Full-Size Keyboard Ahead of Launch",
+      "summary": "Peripheral maker Wooting announced the 100HE, a full-size mechanical keyboard succeeding the Wooting Two HE. While specific pricing details remain unannounced, the company showcased design teasers and slated the official release for late 2027.",
       "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "SteelSeries Launches Elite Aeon Pro Controller",
-      "summary": "SteelSeries has introduced the Aeon Pro, a high-end gaming controller featuring responsive buttons, joysticks, and triggers. The release marks a surprising return to the controller market for a brand that recently focused primarily on audio equipment.",
+      "title": "SteelSeries Unveils Premium Aeon Pro Gaming Controller",
+      "summary": "SteelSeries has introduced the Aeon Pro, marking a return to high-end gaming controllers. The device focuses on core build quality, offering refined buttons, precise joysticks, and responsive triggers designed for serious console and PC gamers.",
       "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Catch App Aims to Redefined Phone Calls",
-      "summary": "Created by a cofounder of Clicks, a new dialer application named Catch is designed to help users intentionally carve out more time for meaningful phone conversations with friends and family in an increasingly digital world.",
+      "title": "Catch App Aims to Improve Daily Phone Communications",
+      "summary": "A startup co-founded by Clicks creators has released Catch, a dialer application designed to enhance personal calling habits. The software encourages meaningful voice conversations by assisting users in scheduling and prioritizing quality time with close contacts.",
       "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "PlayStation Updates Privacy Policy for AI",
-      "summary": "Sony has reportedly used personal data collected from PlayStation accounts to train artificial intelligence models over the past few months. The update was disclosed to users through a modified privacy policy notification sent in late December.",
+      "title": "Sony Used PlayStation Data for AI Training Before Notifying Users",
+      "summary": "PlayStation owners discovered that Sony had been utilizing personal account data to train artificial intelligence models for months before officially revising its privacy policy. The company only alerted console users about the data collection practice in late December.",
       "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Claude Introduces New Office Suite Tools",
-      "summary": "Anthropic has integrated document-creation capabilities directly alongside its Claude chatbot, functioning similarly to tools like Google Docs. While convenient for workplace tasks, the feature has raised questions about the proliferation of AI-generated content.",
+      "title": "Claude Adds Built-in Office Suite for Collaborative Work",
+      "summary": "Anthropic has introduced document editing and sharing tools directly alongside Claude. While the integration makes collaborative workplace drafting more convenient for heavy chatbot users, critics question whether automated office tools will dilute the overall quality of writing.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "World",
-      "title": "Congress Prepares New Regulations for Big Tech",
-      "summary": "Following midterm campaigns focused heavily on tech accountability and economic affordability, U.S. lawmakers are preparing to advance regulatory plans targeting major technology companies and the rising energy demands of AI data centers.",
+      "cat": "Tech",
+      "title": "Congress Prepares New Regulatory Scrutiny for Tech and AI",
+      "summary": "Following midterm campaigns highlighting corporate accountability, Congressional leaders are set to advance regulations on Big Tech and artificial intelligence. Incoming policies address concerns that expanding AI data centers are inflating consumer energy costs across the country.",
       "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Anthropic Removes Intrusive Device Scanner",
-      "summary": "Anthropic has removed a hidden desktop app module that silently gathered detailed system information from user computers. The utility was uncovered by an independent developer, prompting widespread user backlash over privacy concerns.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Science",
+      "title": "Political Partisanship Deepens Polarization Over Antidepressant Research",
+      "summary": "A recent study found that exposing individuals to controversial public claims regarding antidepressants exacerbates existing political divisions. Partisan affiliations often overpowered personal experiences and objective health evidence when shaping public perceptions of medicine.",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Hydrogel Sponge Protects Eggs From Drops",
-      "summary": "Researchers successfully protected raw eggs from breaking during a 13-meter drop test by encasing them in a specialized sponge soaked in a hydrogel material, which absorbed the heavy impact forces during trials.",
+      "title": "Hydrogel Sponges Prevent Fragile Eggs From Cracking After High Falls",
+      "summary": "Researchers demonstrated that an egg drop from a height of thirteen meters resulted in intact shells and yolks five out of six times. The shock-absorption technique relied on a custom sponge saturated with a protective hydrogel.",
       "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
     },
     {
+      "cat": "Science",
+      "title": "Public Health Landscape Faces Challenges Amid Anti-Vaccine Influence",
+      "summary": "Healthcare observers are looking ahead to impending public health developments following shifts in leadership and federal policy. Despite ongoing controversies and anti-vaccine rhetoric driven by high-profile officials, several positive scientific and therapeutic advancements remain on the horizon.",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg"
+    },
+    {
       "cat": "Business",
-      "title": "Coal Industry Declines Despite Support",
-      "summary": "Despite political efforts to prop up the fossil fuel sector, U.S. coal production has dropped by over six percent compared to the previous year, while renewable energy sources like wind and solar continue to expand.",
+      "title": "U.S. Coal Production Drops Despite Federal Support Measures",
+      "summary": "Efforts by the Trump administration to revitalize the domestic coal industry have stalled, with coal generation falling over six percent year-over-year. Meanwhile, clean energy infrastructure continues to expand rapidly as solar and wind adoption accelerates.",
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Scientists Convert Fish Cells Into Lasers",
-      "summary": "In a novel biological experiment, researchers successfully transformed living fish cells into functioning organic lasers, showcasing new possibilities for merging biological materials with advanced optical photonics and technology.",
+      "title": "Biologists Successfully Convert Living Fish Cells Into Lasers",
+      "summary": "Scientists have achieved an unconventional optical breakthrough by engineering living fish cells to emit laser light. The research explores the intersection of biological matter and laser physics, opening new avenues for cellular imaging and manipulation.",
       "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
     },
     {
       "cat": "Science",
-      "title": "Zombie-Ant Corpses Persist Longer in Nature",
-      "summary": "Scientific observations reveal that the physical remains of ants infected and manipulated by parasitic fungi linger significantly longer in the environment compared to the decaying corpses of other typical arthropods.",
+      "title": "Fungus-Infected Zombie Ants Resist Decay Longer Than Other Insects",
+      "summary": "Research into zombie-ant fungi reveals that infected ant cadavers persist for months longer than other decaying arthropods. The specialized fungus alters the host tissue to resist normal environmental decomposition, allowing it to complete its reproductive cycle.",
       "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Scientific Publisher Suffers Cyber Attack",
-      "summary": "A major scientific publishing platform experienced a complete website outage lasting five days due to an undisclosed cybersecurity incident, leaving users waiting for restoration schedules and details regarding the breach.",
+      "title": "Major Science Publisher Disrupted by Prolonged Cyber Incident",
+      "summary": "A prominent scientific publishing company has suffered a multi-day outage affecting its systems following a cybersecurity breach. Access to journals and academic databases remains offline, with no official timeline announced for when services will fully recover.",
       "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Study Shows How Pigeons Share Danger Alerts",
-      "summary": "By tracking pigeons outfitted with motion-capture equipment, researchers demonstrated how visual attention and awareness regarding potential predators rapidly spread through a flock like a contagion via coordinated gaze networks.",
+      "title": "Motion-Tracking Study Reveals How Flocking Pigeons Spread Predator Warnings",
+      "summary": "Using motion-capture equipment on pigeons, researchers observed how flock attention functions during threats. The study found that predator awareness spreads contagiously through visual networks as individual birds immediately react to the gaze direction of their neighbors.",
       "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "Apple to Scan Public iCloud Links",
-      "summary": "Beginning with the release of iOS 27.3, Apple will automatically scan public iCloud sharing links for harmful content. The security measure aims to curb illicit material while balancing user privacy requirements.",
-      "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
-      "image": "https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg"
+      "title": "Artificial Intelligence Fundamentally Transforms Modern Cyber Defense Strategies",
+      "summary": "The rapid adoption of artificial intelligence has reshaped the cybersecurity industry. Organizations are navigating new security regimens designed to balance defensive automated tools against heightened adversary capabilities and shifting threat landscapes.",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Advocates Promote Repairable Electronics to Reduce Hardware Waste",
+      "summary": "Consumer electronics often face premature obsolescence, leaving households with unusable gadgets. Tech advocates are calling for greater product repairability this holiday season, pushing manufacturers to build modular devices that users can maintain rather than discard.",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Methods for Restricting Unsafe Websites Within Google Chrome",
+      "summary": "To protect systems and manage online access, internet users can actively restrict specific websites inside Google Chrome. Various built-in settings and third-party extensions allow users to block malicious or distracting web domains effectively.",
+      "link": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Understanding the Standards Behind White USB Port Connectors",
+      "summary": "The color-coding of USB ports offers clues about internal hardware standards, with white connectors generally denoting older USB specifications. Recognizing these color designations helps users identify device transfer speeds and avoid interface bottlenecks.",
+      "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+      "image": "https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg"
     }
   ]
 }
