@@ -1,189 +1,93 @@
 {
-  "generated_at": "2026-12-30T13:55:34.222787+00:00",
+  "generated_at": "2026-12-30T23:30:07.469562+00:00",
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "OBPOG4K8",
-      "desc": "10-foot 12-outlet power strip tower with 4 USB ports",
-      "discount": "$19 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/10-Foot-12-Outlet-Power-Strip-Tower-with-4-USB-Ports-for-19-free-shipping-w-Prime/22551030.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "VPREI5R4",
-      "desc": "Boncare basal body thermometer for accurate ovulation and cycle tracking",
-      "discount": "$7.20 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Boncare-Basal-Body-Thermometer-for-3-free-shipping-w-Prime/22551029.html?iref=rss"
-    },
-    {
-      "store": "Zappos",
-      "code": "TAKE25",
-      "desc": "HOKA men's Transport GORE-TEX shoes",
-      "discount": "$88 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/HOKA-Mens-Transport-GORE-TEX-Shoes-for-87-free-shipping/22551028.html?iref=rss"
-    },
-    {
-      "store": "Merrell",
-      "code": "EXTRA40",
-      "desc": "Men's Nova 4 Traveller Lace casual shoes",
-      "discount": "Extra 40% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Merrell-Mens-Nova-4-Traveller-Lace-Casual-Shoes-for-48-free-shipping/22551010.html?iref=rss"
-    },
-    {
-      "store": "Merrell",
-      "code": "EXTRA40",
-      "desc": "Men's Winter Moc 3 slip-on shoes",
-      "discount": "Extra 40% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Merrell-Mens-Winter-Moc-3-Slip-On-Shoes-for-43-free-shipping-w-75/22550997.html?iref=rss"
-    },
-    {
-      "store": "Lensmart",
-      "code": "DNVIP",
-      "desc": "Men's prescription glasses during After Christmas Sale",
-      "discount": "20% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Lensmart-After-Christmas-Mens-Prescription-Glasses-Sale-for-From-6-95-free-shipping-w-69/22548570.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "MN569RFK",
-      "desc": "2,000-sq. ft. capacity rotary desiccant dehumidifier",
-      "discount": "$110 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/2-000-Sq-Ft-Capacity-Rotary-Desiccant-Dehumidifier-for-90-free-shipping/22550979.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "JGK25P2611",
-      "desc": "Jomgand K25 3,750A 12V portable jump starter",
-      "discount": "$42 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Jomgand/Jomgand-3-750-A-12-V-Portable-Jump-Starter/562704.html?iref=rss"
-    },
-    {
-      "store": "Amazon",
-      "code": "UW0OA85H",
-      "desc": "Niimbot D110 mini portable thermal label maker",
-      "discount": "55% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Niimbot/NIIMBOT-D110-Portable-Thermal-Label-Maker/553463.html?iref=rss"
-    },
-    {
-      "store": "Newegg",
-      "code": "ACSF339",
-      "desc": "$100 Nintendo eShop digital gift card",
-      "discount": "$14 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/100-Nintendo-eShop-Digital-Gift-Card-for-86-email-delivery/22550977.html?iref=rss"
-    },
-    {
-      "store": "Newegg",
-      "code": "ACSF334",
-      "desc": "$100 PlayStation Store gift card",
-      "discount": "$13 off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/100-Play-Station-Store-Gift-Card-for-87-free-email-delivery/22550965.html?iref=rss"
-    },
     {
       "store": "AliExpress",
       "code": "14DEALUS",
-      "desc": "HiMiss 3-in-1 lat pulldown machine with cable row attachments",
+      "desc": "Get the HiMiss 3-in-1 Lat Pulldown Machine with cable row attachments for $132 with free shipping.",
       "discount": "$46 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Hi-Miss-3-in-1-Lat-Pulldown-Machine-w-Cable-Row-Attachments-for-132-free-shipping/22550899.html?iref=rss"
     },
     {
-      "store": "Amazon",
-      "code": "SENSEROBOTDN",
-      "desc": "SenseRobot AI chess robot",
-      "discount": "$270 off",
+      "store": "Newegg",
+      "code": "SPCNEW2",
+      "desc": "Get the HZG M500 AMD Ryzen 5 gaming desktop for $864 with free shipping.",
+      "discount": "$35 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss"
-    },
-    {
-      "store": "Zappos",
-      "code": "TAKE25",
-      "desc": "Zappos shoes and apparel end of year sale",
-      "discount": "Extra 25% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Zappos-End-Of-Year-Sale-Up-to-45-off-extra-25-off-free-shipping/22550929.html?iref=rss"
+      "link": "https://www.dealnews.com/products/HZG/HZG-M500-AMD-Ryzen-5-5600-Gaming-Desktop-PC-w-Radeon-RX-6600/577997.html?iref=rss"
     },
     {
       "store": "Amazon",
       "code": "OBPOG4K8",
-      "desc": "10-foot 12-outlet power strip tower with 4 USB ports",
-      "discount": "$19 off",
+      "desc": "Get a 10-foot 12-outlet power strip tower with 4 USB ports for $19 with Prime.",
+      "discount": "50% off",
       "expires": 5,
       "link": "https://www.dealnews.com/10-Foot-12-Outlet-Power-Strip-Tower-with-4-USB-Ports-for-19-free-shipping-w-Prime/22551030.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K streaming box",
+      "desc": "Get the SeekBox S3 Pro Android 4K Streaming Box for $159 with free shipping.",
       "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22434300.html?iref=rss-c142"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K streaming box",
+      "desc": "Get the SeekBox S3 Pro Android 4K streaming box for $159 with free shipping.",
       "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
-      "store": "DigitalKeysBox",
-      "code": "HOLIDAYOFFICE",
-      "desc": "Microsoft Office Professional 2024 for Windows",
-      "discount": "74% off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "Get the SeekBox S3 Pro Android 4K streaming box for $159 with free shipping.",
+      "discount": "$140 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22477002.html?iref=rss-c142"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "WINHOLIDAY26",
+      "desc": "Get a Microsoft Windows 11 Pro lifetime license for $9 with instant digital delivery.",
+      "discount": "64% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "BF1299",
+      "desc": "Get Microsoft Windows 11 Pro and Office Professional 2024 bundle for $13 via promo code.",
+      "discount": "65% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22433825.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "DNBF3PC",
-      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs",
-      "discount": "90% off",
+      "desc": "Get Microsoft Office Standard 2024 for 3 Windows PCs for $14 with digital delivery.",
+      "discount": "$136 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
-      "store": "Amazon",
-      "code": "MACHOLIDAY26",
-      "desc": "Microsoft Office Standard 2024 lifetime license for Mac",
-      "discount": "74% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
-    },
-    {
       "store": "Digitalkeysbox",
-      "code": "HOLIDAYBUNDLE",
-      "desc": "Microsoft Windows 11 Pro and Office Professional 2024 bundle",
-      "discount": "65% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
-    },
-    {
-      "store": "Amazon",
       "code": "DNMACBF",
-      "desc": "Microsoft Office 2024 for Mac with life planner",
-      "discount": "74% off",
+      "desc": "Get Microsoft Office 2024 for Mac and a premium habit tracker for $13.",
+      "discount": "$37 off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNBUNDLE",
-      "desc": "Microsoft Office 2024, Project 2024, and Visio 2024 bundle",
-      "discount": "88% off",
+      "code": "DNBUNDLE12",
+      "desc": "Get Windows 11 Pro, Office 2024, and a budget planner for $25 with digital delivery.",
+      "discount": "32% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     }
   ]
 }

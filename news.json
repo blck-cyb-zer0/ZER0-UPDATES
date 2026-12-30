@@ -1,75 +1,110 @@
 {
-  "generated_at": "2026-12-30T13:55:21.624781+00:00",
+  "generated_at": "2026-12-30T23:28:20.902313+00:00",
   "articles": [
     {
+      "cat": "Business",
+      "title": "Concerns Raised Over Fairness on Kalshi Prediction Market",
+      "summary": "While Kalshi maintains that its platform offers a fair playing field for everyone, a recent investigation by the Wall Street Journal indicates that certain high-volume players may hold a substantial competitive advantage over everyday users.",
+      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024"
+    },
+    {
       "cat": "Tech",
-      "title": "XPeng CEO Predicts Humanoid Robots Will Surpass Car Profits",
-      "summary": "XPeng founder and CEO He Xiaopeng expects the company's humanoid robotics division to generate higher profits than its automotive business within the next three to four years, signaling a major strategic shift toward robotics for the electric vehicle maker.",
+      "title": "The Most Damaging Cyberattacks and Security Breaches of 2026",
+      "summary": "The year 2026 saw severe cybersecurity incidents, ranging from the massive DOGE data breach to compromises of critical national infrastructure and major federal agencies, marking it as a particularly damaging period for digital security.",
+      "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712"
+    },
+    {
+      "cat": "Science",
+      "title": "Geothermal Energy Set to Transform Power Grids in 2027",
+      "summary": "Following significant technological and operational advancements over the past year, geothermal power is well-positioned to make a major impact and help reshape energy grids globally throughout 2027.",
+      "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675"
+    },
+    {
+      "cat": "Tech",
+      "title": "How to Remove Gemini AI Pop-Ups from Google Docs",
+      "summary": "Users looking to declutter their workspace can follow specific steps to disable and remove the persistent 'write with Gemini' artificial intelligence pop-up notifications that frequently appear within Google Docs.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+    },
+    {
+      "cat": "Business",
+      "title": "XPeng CEO Predicts Humanoid Robots Will Outprofit Cars",
+      "summary": "XPeng founder and CEO He Xiaopeng believes that the company's humanoid robotics division will generate higher profits than its traditional automotive manufacturing business within the next three to four years.",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
     },
     {
-      "cat": "Business",
-      "title": "Megaspeed Faces Criminal Charges in Singapore Over Server Transfers",
-      "summary": "Singapore has filed criminal charges against Megaspeed over the alleged illegal transfer of roughly $162 million in servers containing Nvidia chips. This case is separate from ongoing U.S. export investigations, and the firm is scheduled to return to court in February.",
-      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
+      "cat": "Science",
+      "title": "Nuclear Startups Scale Up Small Modular Reactor Designs",
+      "summary": "Nuclear energy startups are increasing the size of their small modular reactors in hopes of reducing production costs, though it remains uncertain whether this strategy will provide a genuine financial advantage over conventional nuclear plants.",
+      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660"
     },
     {
       "cat": "Tech",
-      "title": "Google Quietly Pulls Camera Coach Feature from Pixel Phones",
-      "summary": "Google is removing the Camera Coach feature from Pixel 10 and Pixel 11 devices starting January 31st. The tool, which was heavily promoted at launch to help users take better photos, will be automatically deleted through an update to the Camera app.",
+      "title": "EPA Delays Shutting Down Its Public Online Archive",
+      "summary": "The Environmental Protection Agency has decided to keep its searchable web archive operational for now, reversing plans to close the historical repository after facing strong opposition from numerous environmental and health advocacy groups.",
+      "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Business",
+      "title": "Trump Signs Ban on Wagers Involving War and Death",
+      "summary": "The White House announced legislation signed by the president that expands restrictions on prediction markets like Kalshi and Polymarket, prohibiting contracts related to war, death, and other events deemed against the public interest.",
+      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Snapchat Agrees to Teen Time Limits in Child Safety Settlement",
+      "summary": "As part of a $350 million child safety settlement with 39 US states and territories, Snapchat will introduce a mandatory 90-minute daily time limit for teenagers, nighttime usage restrictions, and new algorithm controls.",
+      "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "FBI Investigates Cyberattack and Theft of Google Gemini Code",
+      "summary": "The FBI is investigating a cyberattack against Google in which hackers stole source code from recently released Gemini AI models, with Google actively cooperating with federal authorities to address the security breach.",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "Google Retires Camera Coach Feature from Pixel Phones",
+      "summary": "Google is removing the Camera Coach feature from Pixel 10 and Pixel 11 devices via an automatic update, stripping away a photography tool that the company heavily promoted when the smartphone lineup originally launched.",
       "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "World",
-      "title": "U.S. Strikes on Cuba Threaten Critical Energy Shipping Routes",
-      "summary": "Recent U.S. military strikes on Cuban facilities have raised concerns regarding the security of vital oil and gas shipping lanes. Nearly all U.S. liquefied natural gas exports depart from the Gulf Coast and travel through shipping routes passing close to Cuba.",
+      "title": "US Strikes on Cuba Threaten Key Energy Shipping Routes",
+      "summary": "Recent military strikes by the US administration on Cuban facilities have raised concerns over the security of vital oil and gas shipping lanes, particularly affecting liquefied natural gas exports departing from the Gulf Coast.",
       "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Meta AI Chief Predicts Future Society Without Human Labor",
-      "summary": "At a private event, Meta AI chief Alexandr Wang remarked that advancing artificial intelligence will inevitably surpass human capabilities. He shared blunt views on human intelligence and envisioned a future society where people no longer need to work.",
+      "title": "Meta AI Chief Criticizes Humans in Leaked Audio",
+      "summary": "At a private gathering of startup founders, Meta AI chief Alexandr Wang reportedly dismissed human intelligence and predicted a future society where advanced artificial intelligence systems completely replace human labor.",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Sony Uses PlayStation User Data for AI Training",
-      "summary": "Sony updated its privacy policy to allow the automatic collection of personal data from PlayStation accounts for AI training purposes. Although the policy change went into effect months ago, users were only recently notified of the update.",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
       "cat": "Science",
-      "title": "Hydrogel-Soaked Sponge Protects Eggs From High Drops",
-      "summary": "Researchers demonstrated that a sponge soaked in hydrogel can successfully protect eggs from breaking during a 13-meter drop. Tests showed that the eggs, including the yolks, remained completely intact in five out of six separate drop trials.",
+      "title": "Hydrogel Sponge Protects Eggs in 13-Meter Drop Test",
+      "summary": "Researchers successfully demonstrated that an egg can survive a 13-meter drop without breaking when cushioned by a sponge soaked in hydrogel, keeping the yolk completely intact during impact tests.",
       "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
     },
     {
-      "cat": "Science",
-      "title": "Scientists Successfully Convert Fish Cells Into Biological Lasers",
-      "summary": "In a novel biological experiment, researchers have successfully transformed living fish cells into functioning lasers. The study highlights new possibilities in bio-integrated optics, though details on the temperament of the source fish remain unaddressed.",
-      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "Infected Zombie-Ant Carcasses Persist Longer Than Other Insects",
-      "summary": "Scientific observations reveal that the corpses of ants infected by zombie-ant fungi linger significantly longer in the environment compared to the remains of other arthropods infected by different pathogens, lasting for months past death.",
-      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
-    },
-    {
-      "cat": "Science",
-      "title": "Pigeons in Motion-Capture Gear Show Predator Alert Spread",
-      "summary": "Researchers utilizing pigeons equipped with motion-capture gear discovered how awareness of predators spreads rapidly through a flock. The data indicates that visual attention and predator alerts propagate like a contagion across gaze networks.",
-      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
+      "cat": "Business",
+      "title": "US Coal Production Declines Despite Administration Support",
+      "summary": "Despite efforts by the Trump administration to prop up the coal industry, coal usage has dropped by over six percent compared to the previous year while renewable sources like wind and solar continue to grow.",
+      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg"
     }
   ]
 }
