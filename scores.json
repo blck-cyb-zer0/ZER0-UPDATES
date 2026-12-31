@@ -1,69 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:53:55.752586+00:00",
+  "generated_at": "2026-12-31T04:20:18.375624+00:00",
   "matches": [
-    {
-      "competition": "PL",
-      "home": "Fulham FC",
-      "away": "Arsenal FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-30T19:30:00Z",
-      "home_score": 1,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Coventry City FC",
-      "away": "Brentford FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-30T19:30:00Z",
-      "home_score": 1,
-      "away_score": 3
-    },
-    {
-      "competition": "PL",
-      "home": "Newcastle United FC",
-      "away": "Nottingham Forest FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-30T19:30:00Z",
-      "home_score": 2,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Manchester United FC",
-      "away": "Sunderland AFC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-30T19:30:00Z",
-      "home_score": 2,
-      "away_score": 0
-    },
-    {
-      "competition": "PL",
-      "home": "Crystal Palace FC",
-      "away": "AFC Bournemouth",
-      "status": "FINISHED",
-      "utc_date": "2026-12-30T19:30:00Z",
-      "home_score": 0,
-      "away_score": 2
-    },
-    {
-      "competition": "PL",
-      "home": "Aston Villa FC",
-      "away": "Liverpool FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-30T20:15:00Z",
-      "home_score": 2,
-      "away_score": 5
-    },
-    {
-      "competition": "PL",
-      "home": "Ipswich Town FC",
-      "away": "Chelsea FC",
-      "status": "FINISHED",
-      "utc_date": "2026-12-30T20:15:00Z",
-      "home_score": 0,
-      "away_score": 4
-    },
     {
       "competition": "PL",
       "home": "Leeds United FC",
@@ -135,7 +72,76 @@
       "utc_date": "2027-01-02T17:30:00Z",
       "home_score": null,
       "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Chelsea FC",
+      "away": "Newcastle United FC",
+      "status": "TIMED",
+      "utc_date": "2027-01-03T14:00:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Manchester City FC",
+      "away": "Tottenham Hotspur FC",
+      "status": "TIMED",
+      "utc_date": "2027-01-03T16:30:00Z",
+      "home_score": null,
+      "away_score": null
     }
   ],
-  "predictions": []
+  "predictions": [
+    {
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "prediction": "Expect a fiercely contested battle where home advantage at Elland Road could give Leeds a slight edge over Everton."
+    },
+    {
+      "home": "Brighton & Hove Albion FC",
+      "away": "Manchester United FC",
+      "prediction": "Brighton's fluid attacking play at home should test Manchester United's defense in a high-tempo, competitive encounter."
+    },
+    {
+      "home": "Brentford FC",
+      "away": "Crystal Palace FC",
+      "prediction": "A tightly fought London derby where both sides match up evenly, likely resulting in a low-scoring, balanced contest."
+    },
+    {
+      "home": "Arsenal FC",
+      "away": "Ipswich Town FC",
+      "prediction": "Arsenal's superior squad depth and dominant home record make them strong favorites to control possession and secure victory."
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Hull City AFC",
+      "prediction": "Sunderland will look to capitalize on home support against a resilient Hull City side in a closely contested fixture."
+    },
+    {
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "prediction": "Liverpool's potent frontline and Anfield atmosphere will likely overwhelm Coventry, giving the hosts a commanding victory."
+    },
+    {
+      "home": "Nottingham Forest FC",
+      "away": "Fulham FC",
+      "prediction": "A balanced clash where Nottingham Forest's energetic home pressing faces Fulham's structured buildup in an evenly matched game."
+    },
+    {
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa FC",
+      "prediction": "Aston Villa's tactical organization and quality in transition should give them the upper hand against a spirited Bournemouth side."
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Newcastle United FC",
+      "prediction": "Both sides boast immense firepower, setting up an intense, high-stakes battle likely decided by fine margins at Stamford Bridge."
+    },
+    {
+      "home": "Manchester City FC",
+      "away": "Tottenham Hotspur FC",
+      "prediction": "An entertaining tactical showdown where Manchester City's clinical attack should narrowly outlast Tottenham's aggressive counter-attacking threat."
+    }
+  ]
 }
