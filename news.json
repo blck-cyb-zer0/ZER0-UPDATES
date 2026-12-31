@@ -1,152 +1,124 @@
 {
-  "generated_at": "2026-12-31T05:42:27.732602+00:00",
+  "generated_at": "2026-12-31T14:09:25.838793+00:00",
   "articles": [
     {
       "cat": "Business",
-      "title": "Concerns Raised Over Fairness on Kalshi Prediction Market",
-      "summary": "While Kalshi maintains that all users have equal access, a recent investigation by the Wall Street Journal indicates that certain prominent players may hold a substantial competitive advantage over regular participants on the platform.",
+      "title": "Kalshi Fairness Questioned by Investigation",
+      "summary": "While prediction market Kalshi maintains that all users have an equal opportunity, a recent Wall Street Journal investigation indicates that certain high-profile players hold a significant competitive edge over everyday participants on the platform.",
       "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024"
     },
     {
       "cat": "Tech",
       "title": "Major Cyberattacks and Security Breaches of 2026",
-      "summary": "The year 2026 saw numerous severe cybersecurity incidents, including the massive DOGE data breach, compromises of critical infrastructure, and high-profile hacks targeting various federal agencies, highlighting ongoing vulnerabilities in digital security.",
+      "summary": "The year 2026 witnessed severe cybersecurity incidents, most notably the massive DOGE data breach, widespread compromises of critical infrastructure, and high-profile hacks targeting various federal agencies, highlighting major vulnerabilities.",
       "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712"
     },
     {
       "cat": "Science",
       "title": "Geothermal Energy Set to Transform Power Grids in 2027",
-      "summary": "Following significant technological and operational advancements over the past year, geothermal power is well-positioned to make a major impact on energy grids and expand its role in renewable electricity generation.",
+      "summary": "Following significant technological and infrastructural strides over the past year, geothermal power is positioned to make a substantial impact on energy grids and expand its footprint rapidly throughout 2027.",
       "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675"
     },
     {
       "cat": "Tech",
-      "title": "How to Disable Gemini AI Pop-Ups in Google Docs",
-      "summary": "Users looking to declutter their workspace can follow specific steps to remove the persistent 'write with Gemini' promotional pop-ups that frequently appear while using Google Docs.",
+      "title": "How to Remove AI Prompts in Google Docs",
+      "summary": "Users looking to declutter their workspace can follow specific steps to disable and remove the persistent 'write with Gemini' artificial intelligence pop-up windows that recently appeared inside Google Docs documents.",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
     },
     {
-      "cat": "Tech",
-      "title": "Top Startups Selected for Disrupt Startup Battlefield",
-      "summary": "TechCrunch has revealed the list of 21 standout fintech, proptech, and smart cities startups chosen from thousands of applicants to participate in the upcoming Startup Battlefield pitch competition.",
-      "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
-    },
-    {
       "cat": "Business",
-      "title": "XPeng CEO Predicts Humanoid Robots Will Outprofit Cars",
-      "summary": "XPeng founder and CEO He Xiaopeng stated that the company's humanoid robotics division is expected to generate higher profits than its core automotive business within the next three to four years.",
+      "title": "XPeng CEO Predicts Robot Profits Will Exceed Cars",
+      "summary": "XPeng founder and CEO He Xiaopeng stated that the company's humanoid robotics division is projected to generate higher profit margins than its traditional automotive manufacturing business within the next three to four years.",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
     },
     {
       "cat": "Science",
       "title": "Nuclear Startups Scale Up Small Modular Reactors",
-      "summary": "Nuclear energy startups are increasing the size of their small modular reactors in an effort to reduce costs, though it remains uncertain if this strategy will provide significant financial advantages over traditional plants.",
+      "summary": "Emerging nuclear startups are increasing the size of their small modular reactors in an attempt to reduce overall production expenses, though experts remain uncertain if this strategy will successfully compete with conventional nuclear plants.",
       "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660"
     },
     {
-      "cat": "Science",
-      "title": "EPA Delays Closure of Its Public Online Archive",
-      "summary": "Following pushback from numerous environmental and health advocacy groups, the Environmental Protection Agency has postponed its planned December deadline to shut down its searchable digital archive of historical records.",
+      "cat": "Business",
+      "title": "Meta Data Center Sparks Massive Energy Demands",
+      "summary": "Meta's new AI data center in Louisiana was projected to consume three times the electricity used by New Orleans annually, prompting utility plans to construct three new gas plants to support the massive project.",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "World",
+      "title": "EPA Delays Shuttering Its Online Public Archive",
+      "summary": "Following strong opposition from various environmental and health advocacy groups, the Environmental Protection Agency has decided to temporarily keep its searchable online record archive active instead of shutting it down.",
       "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Business",
-      "title": "Trump Signs Ban on Prediction Market Wagers Involving War",
-      "summary": "The White House announced new legislation signed by the president that expands restrictions on prediction markets like Kalshi and Polymarket, explicitly prohibiting financial contracts related to war and death.",
+      "cat": "World",
+      "title": "White House Bans War and Death Prediction Wagers",
+      "summary": "The White House announced legislation signed by the president that expands federal bans on prediction market platforms like Kalshi and Polymarket, specifically prohibiting contracts involving warfare, death, and related public interest events.",
       "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Snapchat Agrees to Teen Time Limits in Legal Settlement",
-      "summary": "As part of a $350 million settlement with 39 states and territories, Snapchat will introduce a 90-minute daily time limit for teenage users, along with nighttime usage restrictions and revised algorithmic feed controls.",
+      "title": "Snapchat Agrees to Teen Safety Settlement",
+      "summary": "Snapchat reached a settlement with 39 US states involving a $350 million payment, agreeing to implement a 90-minute daily time limit for teenagers, nighttime usage restrictions, and enhanced controls over algorithmic content delivery.",
       "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "FBI Investigates Security Breach Involving Google Gemini Code",
-      "summary": "The FBI is reportedly investigating a cyberattack against Google that resulted in the theft of proprietary code from two recently released Gemini AI models, with Google actively assisting in the ongoing probe.",
+      "title": "FBI Investigates Security Breach of Google Gemini AI",
+      "summary": "The FBI is actively investigating a cyberattack against Google in which hackers successfully stole proprietary source code from two recently released Gemini artificial intelligence models, according to reports citing sources familiar with the matter.",
       "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "Google Discontinues Camera Coach Feature on Pixel Devices",
-      "summary": "Google has announced plans to remove the Camera Coach feature from Pixel 10 and Pixel 11 devices via an automatic software update, quietly dropping a photography tool it heavily promoted at launch.",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "World",
-      "title": "US Strikes on Cuba Threaten Key Energy Shipping Routes",
-      "summary": "Recent military strikes by the United States against Cuban facilities have raised concerns regarding the security of vital oil and natural gas shipping lanes, particularly affecting liquefied natural gas exports originating from the Gulf Coast.",
-      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "Meta AI Chief Makes Controversial Remarks About Human Intelligence",
-      "summary": "During a private event with startup founders, Meta AI chief Alexandr Wang reportedly argued that future artificial intelligence systems will vastly surpass human capabilities, expressing a pessimistic view of human intellect and future labor.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      "cat": "Business",
+      "title": "Nvidia-Backed Cloud Startups Face Uncertain 2027",
+      "summary": "Specialized cloud providers that purchase Nvidia chips to rent out computing power face a turbulent 2027, as these firms were heavily built and financed through investments from the dominant semiconductor manufacturer.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Science",
-      "title": "Hydrogel-Soaked Sponge Protects Dropped Eggs from Breaking",
-      "summary": "Researchers demonstrated that a sponge soaked in hydrogel can successfully absorb impact, allowing eggs to survive a 13-meter drop without sustaining damage to the shell or yolk in most test trials.",
+      "title": "Ancient Amazonian 'Indigenous Breads' Verified",
+      "summary": "Substances found stored in the soil that were initially misidentified as a type of fungus have now been confirmed to be actual prehistoric breads prepared and preserved by ancient humans.",
+      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "Hydrogel Sponge Protects Eggs From High Falls",
+      "summary": "Scientific testing demonstrated that raw eggs dropped from a height of 13 meters survived intact five out of six times when cushioned by a specialized sponge soaked in a hydrogel material.",
       "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
     },
     {
       "cat": "Business",
-      "title": "US Coal Generation Declines Despite Government Support Efforts",
-      "summary": "Despite policy initiatives from the Trump administration aimed at supporting the coal industry, domestic coal usage has dropped by over six percent compared to the previous year as wind and solar energy continue to grow.",
+      "title": "US Coal Sector Continues Decline Despite Support",
+      "summary": "Despite political attempts by the administration to prop up the fossil fuel industry, coal consumption and generation have dropped over six percent compared to the previous year while renewable sources expand.",
       "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg"
     },
     {
       "cat": "Science",
-      "title": "Researchers Successfully Convert Fish Cells Into Biological Lasers",
-      "summary": "Scientists have developed a novel technique that utilizes living fish cells to create functioning biological lasers, marking an unusual crossover between cellular biology and photonics research.",
+      "title": "Researchers Create Working Lasers From Fish Cells",
+      "summary": "In a novel biological experiment, scientists successfully engineered functional lasers utilizing living cells derived from fish, demonstrating new possibilities in the intersection of biology and photonics.",
       "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
     },
     {
-      "cat": "Science",
-      "title": "Zombie-Ant Corpses Persist Much Longer Than Other Insects",
-      "summary": "A scientific observation revealed that ants killed by parasitic fungi remain structurally intact for months longer than the remains of other arthropods infected by similar pathogens.",
-      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
-    },
-    {
       "cat": "Tech",
-      "title": "Major Scientific Publisher Suffers Multi-Day Cyberattack Outage",
-      "summary": "A prominent scientific publishing company experienced a five-day website outage due to an undisclosed cybersecurity incident, with platform restoration schedules and the cause of the disruption still unconfirmed.",
-      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg"
-    },
-    {
-      "cat": "Business",
-      "title": "President Trump Signs Legislation Banning Death and War Wagers",
-      "summary": "The White House confirmed the signing of the Death Bets Act, which officially prohibits regulated prediction markets from offering financial wagers and contracts based on events involving warfare and human death.",
-      "link": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
-      "image": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg"
-    },
-    {
-      "cat": "Tech",
-      "title": "TV Manufacturers Showcase Micro RGB Technology Ahead of CES",
-      "summary": "Ahead of the upcoming CES 2027 convention, television manufacturers are signaling a strong industry push toward Micro RGB display technology as the next major upgrade for consumer screens.",
-      "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
-      "image": "https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg"
+      "title": "New Privacy Switch Mandatory for Browsers in 2027",
+      "summary": "Upcoming regulations set to take effect next year will require all major internet browsers to incorporate a standardized privacy switch and setting, giving users additional control over their personal data online.",
+      "link": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+      "image": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg"
     }
   ]
 }
