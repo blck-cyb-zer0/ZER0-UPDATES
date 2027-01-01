@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:00:40.442861+00:00",
+  "generated_at": "2027-01-01T22:37:56.434824+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -92,56 +92,5 @@
       "away_score": null
     }
   ],
-  "predictions": [
-    {
-      "home": "Leeds United FC",
-      "away": "Everton FC",
-      "prediction": "Leeds should look to capitalize on home advantage in what promises to be a tightly contested physical clash."
-    },
-    {
-      "home": "Brighton & Hove Albion FC",
-      "away": "Manchester United FC",
-      "prediction": "Brighton's fluid attacking system will present a demanding tactical test for Manchester United's inconsistent backline."
-    },
-    {
-      "home": "Brentford FC",
-      "away": "Crystal Palace FC",
-      "prediction": "Both teams are evenly matched, making a high-energy, low-scoring draw a very realistic outcome."
-    },
-    {
-      "home": "Arsenal FC",
-      "away": "Ipswich Town FC",
-      "prediction": "Arsenal's superior technical quality and defensive solidity should see them comfortably control proceedings at Emirates Stadium."
-    },
-    {
-      "home": "Sunderland AFC",
-      "away": "Hull City AFC",
-      "prediction": "Sunderland will rely on strong home support to edge past a resilient Hull City side."
-    },
-    {
-      "home": "Liverpool FC",
-      "away": "Coventry City FC",
-      "prediction": "Liverpool are strong favorites at Anfield and should overwhelm Coventry with their relentless attacking depth."
-    },
-    {
-      "home": "Nottingham Forest FC",
-      "away": "Fulham FC",
-      "prediction": "Forest's direct counter-attacking style could trouble Fulham in a competitive mid-table encounter."
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa FC",
-      "prediction": "Aston Villa's organized structure and counter-pressing give them a slight advantage in an entertaining clash."
-    },
-    {
-      "home": "Chelsea FC",
-      "away": "Newcastle United FC",
-      "prediction": "Chelsea's individual talent faces a stern test against Newcastle's disciplined and physically imposing lineup."
-    },
-    {
-      "home": "Manchester City FC",
-      "away": "Tottenham Hotspur FC",
-      "prediction": "Expect an open, high-scoring duel where Manchester City's clinical finishing likely makes the decisive difference."
-    }
-  ]
+  "predictions": []
 }
