@@ -1,141 +1,149 @@
 {
-  "generated_at": "2027-01-01T14:53:20.344717+00:00",
+  "generated_at": "2027-01-01T23:26:02.502969+00:00",
   "coupons": [
     {
       "store": "Amazon",
-      "code": "V2SXTI35",
-      "desc": "Jaszdot 32\" Portable Digital Signage Kiosk for $495",
-      "discount": "45% off",
+      "code": "AKYILR8S",
+      "desc": "Light Bulb Security Camera for $30 with code.",
+      "discount": "50% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Jaszdot/Jaszdot-43-Floor-Standing-Digital-Signage-Display/529399.html?iref=rss"
+      "link": "https://www.dealnews.com/Light-Bulb-Security-Camera-for-30-free-shipping-w-Prime/22545520.html?iref=rss"
     },
     {
       "store": "adidas",
       "code": "DN15",
-      "desc": "adidas New Year Sale with extra 15% off shoes and gear",
-      "discount": "70% off",
+      "desc": "Take an extra 15% off items already marked up to 70% off.",
+      "discount": "15% off",
       "expires": 5,
       "link": "https://www.dealnews.com/adidas-New-Year-Sale-Up-to-70-off-extra-15-off-free-shipping/22556587.html?iref=rss"
     },
     {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "Walmart Outlet Clearance at eBay with extra 8% off",
-      "discount": "70% off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Walmart-Outlet-Clearance-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22522289.html?iref=rss"
-    },
-    {
-      "store": "adidas",
-      "code": "DN15",
-      "desc": "adidas 70L Terrex Xperior Expedition Duffel Bag",
-      "discount": "43% off",
-      "expires": 13,
-      "link": "https://www.dealnews.com/adidas-70-L-Terrex-Xperior-Expedition-Duffel-Bag-for-64-free-shipping/22556831.html?iref=rss"
+      "store": "Uber Eats",
+      "code": "useats127",
+      "desc": "Save $10 on your first order of $20 or more.",
+      "discount": "$10 off",
+      "expires": 31,
+      "link": "https://www.dealnews.com/Uber-Eats-January-2027-Promo-Code-for-10-off-20-first-order/22556788.html?iref=rss"
     },
     {
       "store": "AliExpress",
       "code": "AFFUS2",
-      "desc": "AliExpress New Year Sale with tiered coupon codes",
-      "discount": "73% off",
+      "desc": "$2 off $15 orders during the New Year Sale.",
+      "discount": "$2 off",
       "expires": 7,
       "link": "https://www.dealnews.com/Ali-Express-New-Year-Sale-Up-to-73-off-extra-2-to-58-off-shipping-varies/22556634.html?iref=rss"
     },
     {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "Walmart Outlet Clearance at eBay with extra 8% off",
-      "discount": "70% off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/Walmart-Outlet-Clearance-at-eBay-Up-to-70-off-extra-8-off-free-shipping/22522289.html?iref=rss-c142"
+      "store": "AliExpress",
+      "code": "AFFUS4",
+      "desc": "$4 off $30 orders during the New Year Sale.",
+      "discount": "$4 off",
+      "expires": 7,
+      "link": "https://www.dealnews.com/Ali-Express-New-Year-Sale-Up-to-73-off-extra-2-to-58-off-shipping-varies/22556634.html?iref=rss"
+    },
+    {
+      "store": "AliExpress",
+      "code": "5JANDEAL",
+      "desc": "$5 off $38 orders during the New Year Sale.",
+      "discount": "$5 off",
+      "expires": 7,
+      "link": "https://www.dealnews.com/Ali-Express-New-Year-Sale-Up-to-73-off-extra-2-to-58-off-shipping-varies/22556634.html?iref=rss"
     },
     {
       "store": "SEEKBOX",
       "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "47% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
-      "discount": "47% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22476999.html?iref=rss-c142"
-    },
-    {
-      "store": "eBay",
-      "code": "VIPDEC2026SAVE8",
-      "desc": "Open-Box Onn 55\" 4K LCD Smart TV",
-      "discount": "50% off",
-      "expires": 3,
-      "link": "https://www.dealnews.com/products/Onn/Onn-55-S4-V1-55-4-K-LCD-Smart-TV/542409.html?iref=rss-c142"
-    },
-    {
-      "store": "SEEKBOX",
-      "code": "DEALNEWS",
-      "desc": "SeekBox S3 Pro Android 4K Streaming Box",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box for $159.",
       "discount": "47% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22505621.html?iref=rss-c142"
     },
     {
-      "store": "Lenovo",
-      "code": "HOLIDAYDEAL",
-      "desc": "Lenovo V15 Gen 4 Ryzen 5 15.6\" Laptop",
-      "discount": "55% off",
+      "store": "AliExpress",
+      "code": "DBDEAL3",
+      "desc": "$3 off $15 orders during the Singles Day Sale.",
+      "discount": "$3 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/products/Lenovo/Lenovo-V15-Gen-4-Ryzen-5-5625-U-15-6-Laptop/578295.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
-      "store": "DigitalKeysBox",
-      "code": "HOLIDAYOFFICE",
-      "desc": "Microsoft Office Professional 2024 for Windows",
-      "discount": "74% off",
+      "store": "AliExpress",
+      "code": "USAFF5",
+      "desc": "$5 off $29 orders during the Singles Day Sale.",
+      "discount": "$5 off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-Professional-2024-for-Windows-2-PCs-One-Time-Purchase-10-Essential-Excel-Templates-for-13-digital-delivery/22481641.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Ali-Express-Singles-Day-Sale-Up-to-77-off-extra-3-to-155-off-free-shipping/22333033.html?iref=rss-c142"
     },
     {
-      "store": "HP",
-      "code": "10OFFACCY",
-      "desc": "HP Red Tag Sale with extra 10% off accessories",
-      "discount": "52% off",
+      "store": "SEEKBOX",
+      "code": "DEALNEWS",
+      "desc": "SeekBox S3 Pro Android 4K Streaming Box for $159.",
+      "discount": "47% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/HP-Red-Tag-Sale-Up-to-52-off-free-shipping/22554563.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Seek-Box-S3-Pro-Android-4-K-Streaming-Box-for-159-free-shipping-to-the-U-S/22526344.html?iref=rss-c142"
+    },
+    {
+      "store": "Amazon",
+      "code": "JQ2YXVBC",
+      "desc": "14\" 1080p IPS Laptop Screen Extender for $70.",
+      "discount": "46% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/14-1080-p-IPS-Laptop-Screen-Extender-for-70-free-shipping/22557196.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
-      "code": "DNMACBF",
-      "desc": "Microsoft Office 2024 for Mac Lifetime License bundle",
-      "discount": "74% off",
+      "code": "HOLIDAYBUNDLE",
+      "desc": "Microsoft Windows 11 Pro and Office 2024 bundle for $13.",
+      "discount": "65% off",
       "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-for-Mac-Lifetime-License-Premium-Habit-Tracker-Life-Planner-for-13-digital-download/22433878.html?iref=rss-c39"
-    },
-    {
-      "store": "Digitalkeysbox",
-      "code": "DNBUNDLE",
-      "desc": "Microsoft Office 2024 Professional Plus and Project bundle",
-      "discount": "70% off",
-      "expires": 5,
-      "link": "https://www.dealnews.com/Microsoft-Office-2024-Professional-Plus-Project-2024-Visio-2024-Lifetime-Bundle-for-17-instant-digital-delivery-by-email/22433850.html?iref=rss-c39"
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-2024-Bundle-for-13-instant-digital-delivery-by-email/22525961.html?iref=rss-c39"
     },
     {
       "store": "Digitalkeysbox",
       "code": "DNBF3PC",
-      "desc": "Microsoft Office Standard 2024 for 3 Windows PCs",
+      "desc": "Microsoft Office Standard 2024 for 3 PCs for $14.",
       "discount": "90% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-for-3-Windows-PCs-Lifetime-License-for-14-digital-delivery/22449581.html?iref=rss-c39"
     },
     {
+      "store": "Lenovo",
+      "code": "HOLIDAYDEAL",
+      "desc": "Lenovo V15 Gen 4 Ryzen 5 Laptop for $499.",
+      "discount": "55% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/products/Lenovo/Lenovo-V15-Gen-4-Ryzen-5-5625-U-15-6-Laptop/578295.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "WINHOLIDAY26",
+      "desc": "Microsoft Windows 11 Pro Lifetime License for $9.",
+      "discount": "64% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Lifetime-License-for-9-instant-digital-delivery/22505610.html?iref=rss-c39"
+    },
+    {
+      "store": "HP",
+      "code": "10OFFACCY",
+      "desc": "Get an extra 10% off select monitors and accessories.",
+      "discount": "10% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/HP-Red-Tag-Sale-Up-to-52-off-free-shipping/22554563.html?iref=rss-c39"
+    },
+    {
       "store": "Digitalkeysbox",
       "code": "MACHOLIDAY26",
-      "desc": "Microsoft Office Standard 2024 Lifetime License for Mac",
-      "discount": "74% off",
+      "desc": "Microsoft Office Standard 2024 for Mac for $13.",
+      "discount": "90% off",
       "expires": 5,
       "link": "https://www.dealnews.com/Microsoft-Office-Standard-2024-Lifetime-License-for-Mac-for-13-instant-email-delivery/22505460.html?iref=rss-c39"
+    },
+    {
+      "store": "Digitalkeysbox",
+      "code": "DNBUNDLE12",
+      "desc": "Windows 11 Pro and Office Professional Plus 2024 bundle for $25.",
+      "discount": "32% off",
+      "expires": 5,
+      "link": "https://www.dealnews.com/Microsoft-Windows-11-Pro-Office-Professional-Plus-2024-Bonus-Personal-Paycheck-Budget-Planner-for-25-digital-delivery/22458892.html?iref=rss-c39"
     }
   ]
 }
