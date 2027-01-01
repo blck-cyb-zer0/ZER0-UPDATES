@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:20:32.260123+00:00",
+  "generated_at": "2027-01-01T01:30:35.077079+00:00",
   "matches": [
     {
       "competition": "PL",
@@ -92,56 +92,5 @@
       "away_score": null
     }
   ],
-  "predictions": [
-    {
-      "home": "Leeds United FC",
-      "away": "Everton FC",
-      "prediction": "A tightly contested battle is expected at Elland Road, with Leeds' energetic attack likely testing Everton's resilient defense."
-    },
-    {
-      "home": "Brighton & Hove Albion FC",
-      "away": "Manchester United FC",
-      "prediction": "Brighton's fluid possession play will pose a stiff challenge for Manchester United in what promises to be an entertaining encounter."
-    },
-    {
-      "home": "Brentford FC",
-      "away": "Crystal Palace FC",
-      "prediction": "Both London sides match up closely, making a competitive and physical clash likely with chances at a premium."
-    },
-    {
-      "home": "Arsenal FC",
-      "away": "Ipswich Town FC",
-      "prediction": "Arsenal's superior firepower and tactical control at the Emirates should see them dominate proceedings against Ipswich Town."
-    },
-    {
-      "home": "Sunderland AFC",
-      "away": "Hull City AFC",
-      "prediction": "A balanced, high-tempo fixture between two ambitious sides, where Sunderland's home advantage could prove decisive."
-    },
-    {
-      "home": "Liverpool FC",
-      "away": "Coventry City FC",
-      "prediction": "Liverpool's attacking depth and commanding presence at Anfield make them strong favorites against a determined Coventry side."
-    },
-    {
-      "home": "Nottingham Forest FC",
-      "away": "Fulham FC",
-      "prediction": "Nottingham Forest will look to capitalize on their passionate home crowd against Fulham's well-organized lineup."
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Aston Villa FC",
-      "prediction": "Aston Villa's sharp counter-attacking qualities could give them an edge in a lively clash on the south coast."
-    },
-    {
-      "home": "Chelsea FC",
-      "away": "Newcastle United FC",
-      "prediction": "A high-stakes tactical showdown is anticipated at Stamford Bridge, with Newcastle's physical intensity meeting Chelsea's technical quality."
-    },
-    {
-      "home": "Manchester City FC",
-      "away": "Tottenham Hotspur FC",
-      "prediction": "Manchester City's dominant possession style faces a stern test from Tottenham's dangerous and rapid transition play."
-    }
-  ]
+  "predictions": []
 }
