@@ -1,159 +1,257 @@
 {
-  "generated_at": "2027-01-01T06:00:36.805210+00:00",
+  "generated_at": "2027-01-01T14:52:32.368989+00:00",
   "articles": [
     {
       "cat": "Tech",
-      "title": "FAA May Own Up to 10% of AI Startup",
-      "summary": "The FAA already pays an artificial intelligence startup to help manage air traffic. Now, the agency has the opportunity to acquire a stake of up to ten percent in the company.",
+      "title": "FAA May Acquire Up to 10% Stake in AI Startup",
+      "summary": "The FAA is currently paying an AI startup to help untangle complex air traffic challenges. In an unusual move, the federal agency now has the opportunity to secure up to a ten percent ownership stake in the company as their partnership deepens.",
       "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800"
     },
     {
-      "cat": "Science",
-      "title": "Artificial Intelligence Discovers Unconventional New Mathematics",
-      "summary": "Artificial intelligence is beginning to generate its own original concepts, including a strange and novel type of mathematics that even human experts find unusual.",
+      "cat": "Tech",
+      "title": "Artificial Intelligence Discovers Unconventional New Mathematical Concepts",
+      "summary": "Advanced artificial intelligence systems are increasingly generating entirely original ideas, including a newly discovered branch of mathematics that researchers describe as quite strange and unexpected, leaving human experts baffled by its underlying logic and conclusions.",
       "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900"
     },
     {
       "cat": "Tech",
-      "title": "A Look Back at Failed AI Startups and Projects",
-      "summary": "A running list highlights various artificial intelligence projects and startups that failed to meet expectations or were ultimately shut down, including Apple's delayed Siri AI and OpenAI's super app launch.",
+      "title": "A Look Back at Failed AI Projects and Startups",
+      "summary": "A comprehensive running list highlights various high-profile artificial intelligence projects that ultimately failed to meet expectations or were completely shut down, ranging from Apple's repeatedly delayed Siri AI upgrades to OpenAI's messy super app launch attempts.",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
     },
     {
-      "cat": "Business",
-      "title": "Elizabeth Holmes Enters 2027 Still Fighting Conviction",
-      "summary": "Elizabeth Holmes is continuing her legal battle against her conviction, but she must wait until the new year to learn if she will be granted a new trial.",
+      "cat": "World",
+      "title": "Elizabeth Holmes Enters New Year Still Fighting Conviction",
+      "summary": "Disgraced tech founder Elizabeth Holmes continues her legal battles to overturn her fraud conviction. However, she must wait until the arrival of the new year to discover whether the courts will grant her request for a legal do-over.",
       "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024"
     },
     {
-      "cat": "Science",
-      "title": "Fusion Startups Promise Cheaper and Faster Power Plants",
-      "summary": "Artificial intelligence is expected to help a new wave of fusion energy startups accelerate their plans to develop and build commercial power plants more quickly and affordably.",
+      "cat": "Tech",
+      "title": "New Wave of Fusion Startups Promises Cheaper Energy",
+      "summary": "Leveraging the predictive power of modern artificial intelligence, a fresh wave of nuclear fusion startups is accelerating plans to develop commercial power plants. These companies claim their innovative technological approaches will make clean energy cheaper and faster to deploy.",
       "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
       "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850"
     },
     {
       "cat": "Business",
       "title": "Nearly 190 Startups Achieved Unicorn Status in 2026",
-      "summary": "Driven by an investor frenzy fueled by artificial intelligence, nearly 190 startups reached unicorn status during 2026, with new companies joining the list every month.",
+      "summary": "Fueled by an explosive investor frenzy surrounding artificial intelligence, nearly 190 startups successfully achieved coveted unicorn status throughout 2026. A newly released comprehensive list details every single private company that reached a billion-dollar valuation during the year.",
       "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801"
     },
     {
       "cat": "Business",
-      "title": "Investigation Questions Fairness for Regular Users on Kalshi",
-      "summary": "While Kalshi claims that all users receive a fair opportunity on its platform, a Wall Street Journal investigation indicates that certain players maintain a significant advantage.",
+      "title": "Investigation Questions Fairness of Kalshi Prediction Markets",
+      "summary": "While prediction market platform Kalshi maintains that all participants receive a fair shake, a detailed investigation conducted by the Wall Street Journal suggests that certain sophisticated players retain a massive analytical and structural edge over everyday retail users.",
       "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024"
     },
     {
       "cat": "Tech",
-      "title": "The Most Damaging Cyberattacks and Security Breaches of 2026",
-      "summary": "The year 2026 saw numerous major security incidents, including the massive DOGE data breach, compromises of critical infrastructure, and hacks targeting multiple federal agencies.",
+      "title": "Reviewing the Most Damaging Cyberattacks and Breaches of 2026",
+      "summary": "Security experts look back at the most destructive cyber incidents and data breaches of 2026. Notable events included the massive DOGE data breach, dangerous compromises of critical infrastructure, and high-profile unauthorized intrusions targeting various federal government agencies.",
       "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712"
     },
     {
       "cat": "Science",
-      "title": "Geothermal Power Set to Reshape the Energy Grid",
-      "summary": "Following significant advancements over the past year, geothermal power is positioned to make a major impact on the energy grid in the coming year.",
+      "title": "Geothermal Energy Set to Reshape Power Grids in 2027",
+      "summary": "Following significant technological and operational strides made over the past year, geothermal power is positioned to expand rapidly and heavily influence the modern energy grid throughout the upcoming year, promising reliable and sustainable base-load electricity.",
       "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675"
     },
     {
       "cat": "Tech",
+      "title": "Comparing the Oura Ring 5 and RingConn Gen 3",
+      "summary": "Consumers looking to treat themselves to new post-holiday fitness wearables face a choice between the Oura Ring 5 and the RingConn Gen 3. While both devices offer robust health tracking features, distinct differences make each better suited for specific users.",
+      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200,900"
+    },
+    {
+      "cat": "Tech",
       "title": "How to Remove Gemini Pop-Ups from Google Docs",
-      "summary": "Users annoyed by recurring artificial intelligence pop-ups in Google Docs can follow specific steps to disable and remove the unwanted prompts.",
+      "summary": "Users tired of seeing persistent artificial intelligence prompts inside their workflow can finally disable them. A straightforward guide explains the exact steps required to make those pesky write-with-Gemini pop-ups disappear from Google Docs.",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
     },
     {
+      "cat": "Business",
+      "title": "Top Fintech and Proptech Startups Highlighted from Pitch Contest",
+      "summary": "TechCrunch's annual Startup Battlefield pitch contest has revealed its latest cohort of standout innovators. The complete list highlights 21 elite fintech, proptech, and smart city startups chosen from thousands of applicants for their unique market potential.",
+      "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+    },
+    {
+      "cat": "Culture",
+      "title": "Classic Horror Films Enter the US Public Domain",
+      "summary": "The new year marks a significant milestone as iconic copyrighted materials enter the public domain in the United States. Landmark 1931 films like Bela Lugosi's Dracula and Boris Karloff's Frankenstein are now entirely free for creators to reuse and adapt.",
+      "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "New Tech Laws Take Effect to Regulate AI and Social Media",
+      "summary": "A sweeping set of new regulations has taken effect across numerous states, aiming to curb online mental health hazards, mitigate rising energy demands, and restrict undisclosed AI deepfakes. The laws explicitly ban addictive algorithmic feeds for minors and mandate frontier AI transparency.",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Tech",
+      "title": "What to Expect at the Upcoming CES 2027 Tech Show",
+      "summary": "The technology industry's largest annual trade show is heading to Las Vegas, bringing major global players together. Attendees will preview upcoming product demos, unusual new consumer gadgets, and ambitious technological concepts hoping to make a splash.",
+      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
       "cat": "World",
       "title": "Severe California Storms Force Postponement of Rose Parade",
-      "summary": "Unrelenting rain and severe storms battering California have prompted the National Weather Service to forecast extreme rainfall and flash flooding, leading officials to postpone the traditional annual Rose Parade.",
+      "summary": "Relentless rainfall and severe winter storms battering California have prompted officials to postpone the historic Rose Parade in Pasadena. The National Weather Service forecasted extreme rainfall amounts capable of generating life-threatening flash floods across coastal southern regions.",
       "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Meta AI Data Center Driven Energy Demands in Louisiana",
-      "summary": "Meta's artificial intelligence data center in rural Louisiana was projected to consume triple the electricity of New Orleans, leading utility Entergy to plan three new gas plants for the project.",
+      "title": "Reflecting on a Tumultuous Year of Technology and Art in 2026",
+      "summary": "The past year brought widespread data center backlashes, significant corporate anniversaries, and a daily barrage of artificial intelligence shake-ups. Publications reflected on the cultural chaos by crafting creative physical art pieces and exploring the weird side of modern innovation.",
+      "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "cat": "Business",
+      "title": "Meta's Massive AI Data Center Sparks Energy Infrastructure Plans",
+      "summary": "Meta's massive artificial intelligence data center project in rural Louisiana threatened to consume triple the electricity used by the entire city of New Orleans. To satisfy these massive power demands, local utility providers proposed building three brand-new gas power plants.",
       "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Other",
-      "title": "Mercedes-AMG GT 55 Combines V8 Sound with Zero Emissions",
-      "summary": "The 2027 Mercedes-AMG GT 55 4-Door Coupe delivers the sound and performance of a classic V8 engine while running entirely on electric power, showcasing impressive driving dynamics.",
+      "cat": "Tech",
+      "title": "Mercedes-AMG GT 55 Delivers V8 Sound with Zero Gas Emissions",
+      "summary": "Tested at the Circuit of the Americas track in Texas, the new Mercedes-AMG GT 55 4-Door Coupe simulates the aggressive sound and performance of a traditional V8 engine while running entirely on electric power and offering an exhilarating rear-wheel-drive drift mode.",
       "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "World",
-      "title": "EPA Keeps Online Historical Archive Open for Now",
-      "summary": "Following opposition from dozens of health and environmental groups, the Environmental Protection Agency reversed its plan to close its searchable online web archive by the end of the year.",
+      "cat": "Science",
+      "title": "EPA Decides to Keep Online Historical Archive Active",
+      "summary": "Reversing an initially planned year-end shutdown deadline, the Environmental Protection Agency has announced it will keep its searchable web archive operational for now. Numerous health organizations and scientific advocates heavily opposed retiring the critical repository of public records.",
       "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "World",
-      "title": "Trump Signs Ban on War and Death Prediction Markets",
-      "summary": "The White House announced that the president signed new legislation expanding restrictions on prediction markets like Kalshi and Polymarket, banning wagers involving war and death.",
+      "cat": "Business",
+      "title": "President Signs Legislation Banning War and Death Prediction Markets",
+      "summary": "The White House announced the signing of new legislation that explicitly expands federal bans on controversial prediction market contracts. Regulated platforms like Kalshi and Polymarket are now legally barred from offering wagers on events involving war, death, and public harm.",
       "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
       "cat": "Tech",
-      "title": "Snapchat Agrees to Teen Limits in Child Safety Settlement",
-      "summary": "Snapchat agreed to pay 350 million dollars and implement a 90-minute daily time limit for teens, nighttime restrictions, and feed controls to resolve a child safety lawsuit with 39 states.",
+      "title": "Snapchat Agrees to Teen Time Limits in Child Safety Settlement",
+      "summary": "As part of a massive child safety settlement with 39 states and territories, Snapchat has agreed to pay 350 million dollars. The platform will introduce mandatory 90-minute daily time limits for teen users, nighttime usage restrictions, and enhanced feed controls.",
       "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "cat": "Tech",
-      "title": "FBI Investigating Cyberattack Involving Google Gemini Code",
-      "summary": "The FBI is reportedly investigating a cyberattack against Google that resulted in hackers stealing source code from two recently released Gemini artificial intelligence models.",
-      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Tech",
-      "title": "SwitchBot AI Art Frame Changes Perceptions of Color E Ink",
-      "summary": "The second-generation SwitchBot Art Frame utilizes color E Ink technology to display vibrant artwork and photographs, shifting opinions about the traditionally muted display format.",
-      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Business",
-      "title": "Nvidia-Backed Neocloud Startups Face Tumultuous Year Ahead",
-      "summary": "Neocloud companies that purchase Nvidia chips to rent out AI computing power are facing an uncertain 2027, despite receiving substantial financial backing from the chipmaking giant.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "cat": "Business",
-      "title": "Coal Production Declines Despite Administration Support",
-      "summary": "Despite efforts by the Trump administration to support the coal industry, coal usage has dropped by over six percent while wind and solar energy continue to expand.",
-      "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg"
+      "cat": "Other",
+      "title": "Disney Releases Full Trailer for Second Season of Ahsoka",
+      "summary": "Disney has officially rung in the new year by dropping a dramatic full-length trailer for the highly anticipated second season of its popular Star Wars streaming series Ahsoka, teasing glimpses of dark side conflicts and cosmic wars.",
+      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg"
     },
     {
       "cat": "Science",
-      "title": "Scientists Convert Fish Cells Into Functional Lasers",
-      "summary": "Researchers successfully transformed biological cells derived from fish into functional lasers, opening up new possibilities in the field of biophotonics.",
-      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
+      "title": "Researchers Discover Fossil of Unusually Chunky Prehistoric Squid",
+      "summary": "Paleontologists have identified a fascinating relict branch of the ancient squid family tree. This prehistoric marine creature evolved to develop a remarkably chunky body shape as it adapted to survive and thrive within a completely new environment.",
+      "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg"
     },
     {
       "cat": "Tech",
-      "title": "FCC Approves Orbital AI Data Center and Satellite Launch",
-      "summary": "A company has secured the Federal Communications Commission's second approval for an orbital artificial intelligence data center, alongside permission to launch 88,000 satellites.",
+      "title": "Physical AI Sees Massive Growth Alongside Early Warning Signs",
+      "summary": "The physical artificial intelligence sector experienced a monumental year of growth, fundamentally altering modern industries, defense operations, and global robotics supply chains, though experts note early warning signs pointing toward a potential market slowdown.",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "Ancient Indigenous Amazonian Bread Misidentified as Fungal Growth",
+      "summary": "Archaeological samples long mistaken by researchers for natural fungus growth have been properly re-identified. Scientists confirmed they are actually ancient types of indigenous bread that ancient humans carefully prepared and stored directly within the soil.",
+      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Automotive Review Highlights the Standout Cars Tested in 2026",
+      "summary": "Reviewers have compiled a definitive list of the best automobiles they drove throughout the past year. The selected vehicles successfully pushed technological, design, and performance boundaries to genuinely impress automotive experts and everyday enthusiasts alike.",
+      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg"
+    },
+    {
+      "cat": "Other",
+      "title": "Statistical Analysis Examines Higher Mortality Risk Among Drummers",
+      "summary": "In a humorous nod to classic pop culture tropes reminiscent of the mockumentary Spinal Tap, researchers conducted a tongue-in-cheek statistical analysis to determine whether professional rock and roll drummers genuinely face a uniquely elevated risk of bizarre deaths.",
+      "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Analysis Criticizes Fragmented Science Policy of the Trump Administration",
+      "summary": "Political analysts argue that the current White House administration lacks a unified federal science strategy. Instead, observers note that conflicting agendas and fragmented approaches have created an unnecessarily confusing operational framework for scientific agencies.",
+      "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Consumer Frustration Grows Over Software-Dependent Smart Gadgets",
+      "summary": "A critical commentary highlights how everyday consumers frequently pay the price for the growing pains of smart device manufacturers. Industry critics argue that essential appliances like refrigerators should prioritize reliable basic functions over unnecessary software integrations.",
+      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp"
+    },
+    {
+      "cat": "Business",
+      "title": "Courts Consistently Reject Prediction Markets' Claims That They Aren't Gambling",
+      "summary": "Despite industry arguments insisting that financial event contracts and sports-related wagers differ fundamentally from traditional gambling, courts across the country have repeatedly rejected these defenses, ruling that such prediction market platforms legally constitute gambling operations.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg"
+    },
+    {
+      "cat": "World",
+      "title": "Partisanship Deepens Public Polarization Over Antidepressant Policies",
+      "summary": "Recent sociological studies reveal that intense political partisanship heavily overrides personal health experiences. When study participants were exposed to official statements made by public figures regarding antidepressants, existing ideological polarization worsened significantly.",
+      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "Hydrogel-Soaked Sponge Protects Eggs in High-Drop Experiments",
+      "summary": "Researchers successfully demonstrated a novel protective material designed to absorb extreme physical shocks. By using a specialized sponge soaked in advanced hydrogel, fragile raw eggs consistently survived dramatic 13-meter drops without cracking their yolks.",
+      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
+    },
+    {
+      "cat": "Science",
+      "title": "Looking Ahead at Public Health Policy Challenges in 2027",
+      "summary": "Public health advocates are preparing for major sector challenges throughout the upcoming year. Despite navigating a brutal previous year characterized by controversial anti-vaccine agendas championed by figures like RFK Jr., healthcare professionals remain focused on future initiatives.",
+      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "FCC Grants Approval for Second Orbital AI Data Center Project",
+      "summary": "Federal Communications Commission regulators have officially issued their second major approval for an orbital artificial intelligence data center. As part of the greenlit venture, the company received formal permission to launch a massive constellation of 88,000 satellites.",
       "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
       "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg"
+    },
+    {
+      "cat": "Tech",
+      "title": "Can New Android-Based Googlebooks Replace Traditional Laptops?",
+      "summary": "Following their high-profile market debut, Android-based Googlebooks have sparked intense debate among consumers. Tech enthusiasts are actively testing whether these innovative portable devices genuinely possess enough computational power to completely replace traditional Windows laptops or MacBooks.",
+      "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+      "image": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg"
     }
   ]
 }
