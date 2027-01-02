@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:07:58.760786+00:00",
+  "generated_at": "2027-01-02T12:46:20.419739+00:00",
   "deals": [
     {
       "cat": "Tech",
@@ -13,103 +13,103 @@
       "image": ""
     },
     {
-      "cat": "Outdoors",
-      "hot": true,
-      "title": "Nike Free Metcon 7 Training Shoes",
-      "desc": "Men's training shoes discounted to $57 with free shipping.",
-      "now": 57,
-      "was": 80,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Nike-Mens-Free-Metcon-7-Training-Shoes-for-57-free-shipping/22556809.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798812133-35021787.png?h=122&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "Hyper Tough 6\u2011Foot 3\u2011Outlet Extension Cord Pack",
-      "desc": "Five\u2011pack indoor extension cords now $9, free shipping.",
-      "now": 9,
-      "was": 12,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Hyper-Tough-6-Foot-3-Outlet-Indoor-Extension-Cord-5-Pack-for-9-free-shipping-w-35/22556793.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798811949-product-trimmed.jpg?h=250&w=247"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "Scotch Heavy\u2011Duty Moving Tape with Dispensers",
-      "desc": "Six\u2011roll moving tape set for $12, free Prime shipping.",
-      "now": 12,
-      "was": 18,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Scotch-Heavy-Duty-Moving-Tape-6-Roll-Pack-w-Dispensers-for-12-free-shipping-w-Prime/22556792.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798811811-81jr2gsu9ml.jpg?h=178&w=250"
-    },
-    {
-      "cat": "Tech",
-      "hot": false,
-      "title": "Magnetic Case for Google Pixel 10 Pro XL",
-      "desc": "Protective case with screen protector for $9, free Prime shipping.",
-      "now": 9,
-      "was": 15,
-      "expires": 5,
-      "link": "https://www.dealnews.com/Magnetic-Case-for-Google-Pixel-10-Pro-XL-9-Pro-XL-w-Screen-Protector-for-9-free-shipping-w-Prime/22556791.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798811765-71j8p5nrxil.jpg?h=250&w=212"
-    },
-    {
-      "cat": "Outdoors",
-      "hot": true,
-      "title": "Vevor Heated Folding Rocking Camping Chair",
-      "desc": "Three\u2011heat\u2011setting portable chair now $63, free shipping.",
-      "now": 63,
-      "was": 120,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Vevor/Vevor-Heated-Folding-Rocking-Camping-Chair-w-3-Heat-Settings/578503.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798810497-product-trimmed.jpg?h=250&w=227"
-    },
-    {
       "cat": "Home",
       "hot": true,
-      "title": "Bella Pro MultiBrew 12\u2011Cup Coffee Maker",
-      "desc": "Drip and single\u2011serve coffee maker for $50, free shipping.",
-      "now": 50,
-      "was": 80,
-      "expires": 5,
-      "link": "https://www.dealnews.com/products/Bella/Bella-Pro-Multi-Brew-12-Cup-Drip-Single-Serve-Coffee-Maker/497175.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1767683957-black-bella-pro-series-coffee-maker-7hzc.avif?h=250&w=178"
+      "title": "Vevor 2.2\u2011cu\u202fft Fingerprint Safe",
+      "desc": "Biometric safe with 2.2 cu ft capacity, now priced at $137.",
+      "now": 137,
+      "was": 200,
+      "expires": 7,
+      "link": "https://www.dealnews.com/products/Vevor/Vevor-2-2-Cu-Ft-Fingerprint-Safe/578893.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798892042-product-trimmed.jpg?h=250&w=192"
     },
     {
       "cat": "Home",
       "hot": false,
-      "title": "Death Wish Light Roast Ground Coffee (16\u202foz)",
-      "desc": "Organic fair\u2011trade coffee bag now $15, free Prime shipping.",
-      "now": 15,
+      "title": "Amazon Basics Portable Lock Box",
+      "desc": "Small combination lock box for $22, ideal for travel or office use.",
+      "now": 22,
+      "was": 30,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Amazon-Basics-Portable-Lock-Box-Safe-w-Combination-Lock-for-22-free-shipping-w-Prime/22559482.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798891171-product-trimmed.jpg?h=172&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": false,
+      "title": "Amazon Basics 8\u2011oz Claw Hammer",
+      "desc": "Lightweight 8\u2011oz claw hammer offered for $5, perfect for small projects.",
+      "now": 5,
+      "was": 10,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Amazon-Basics-8-oz-Claw-Hammer-for-5-free-shipping-w-Prime/22559481.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798891069-product-trimmed.jpg?h=165&w=250"
+    },
+    {
+      "cat": "Home",
+      "hot": false,
+      "title": "Amazon Basics 15\u2011in\u20111 Multitool Pocket Knife",
+      "desc": "Stainless\u2011steel multitool with 15 functions, now only $9.30.",
+      "now": 9.3,
       "was": 20,
       "expires": 5,
-      "link": "https://www.dealnews.com/Death-Wish-Coffee-Organic-Fair-Trade-Light-Roast-Ground-Coffee-16-oz-Bag-for-15-free-shipping-w-Prime/22556754.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798809702-61zn-ywbbel.jpg?h=250&w=250"
-    },
-    {
-      "cat": "Home",
-      "hot": false,
-      "title": "KFFKFF 15L Sonic Cleaning Device",
-      "desc": "Portable ultrasonic cleaner for $51, free shipping.",
-      "now": 51,
-      "was": 80,
-      "expires": 5,
-      "link": "https://www.dealnews.com/KFFKFF-15-L-Sonic-Cleaning-Device-for-51-free-shipping/22556735.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798808731-product-trimmed.jpg?h=171&w=250"
+      "link": "https://www.dealnews.com/Amazon-Basics-15-in-1-Stainless-Steel-Multitool-Pocket-Knife-for-9-30-free-shipping-w-Prime/22559480.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798890995-product-trimmed.jpg?h=250&w=248"
     },
     {
       "cat": "Tech",
+      "hot": true,
+      "title": "Dell Latitude 5440 Refurbished Laptop",
+      "desc": "Refurbished Latitude 5440 laptop at $459, 50% off the regular price.",
+      "now": 459,
+      "was": 918,
+      "expires": 7,
+      "link": "https://www.dealnews.com/Refurb-Dell-Latitude-5440-Laptop-for-50-off-deals-from-459-free-shipping/22559476.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798890427-product-trimmed.jpg?h=152&w=250"
+    },
+    {
+      "cat": "Tech",
+      "hot": true,
+      "title": "Alienware Aurora 16\u2011in Gaming PC",
+      "desc": "Alienware Aurora desktop with RTX\u202f4050 for $900, a significant discount.",
+      "now": 900,
+      "was": 1200,
+      "expires": 7,
+      "link": "https://www.dealnews.com/Alienware-16-Aurora-Core-7-240-H-16-PC-w-NVIDIA-Ge-Force-RTX-4050-for-900-free-shipping-w-Prime/22559457.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798889551-product-trimmed.jpg?h=210&w=250"
+    },
+    {
+      "cat": "Outdoors",
       "hot": false,
-      "title": "Nintendo Switch Accessory Bundle",
-      "desc": "Assorted Switch accessories discounted to $50, free shipping.",
-      "now": 50,
-      "was": 150,
+      "title": "Athmile Wide Toe Box Barefoot Sneakers",
+      "desc": "Men's wide toe box barefoot sneakers available for $16 with free shipping.",
+      "now": 16,
+      "was": 30,
       "expires": 5,
-      "link": "https://www.dealnews.com/Nintendo-Switch-Switch-2-New-Year-Accessory-Deals-at-Best-Buy-Up-to-100-off-free-shipping/22556790.html?iref=rss",
-      "image": "https://d.dlnws.com/64599/1798811591-4cc25c53-219f-42b7-a88d-3856eb7f5a9f.webp?h=236&w=250"
+      "link": "https://www.dealnews.com/Athmile-Mens-Wide-Toe-Box-Barefoot-Sneakers-for-16-free-shipping-w-Prime/22559506.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798892156-product-trimmed.jpg?h=250&w=230"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": false,
+      "title": "Amazon Essentials Wool\u2011Blend Topcoat",
+      "desc": "Men's double\u2011breasted wool\u2011blend topcoat (size M) for $14.",
+      "now": 14,
+      "was": 35,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Amazon-Essentials-Mens-Double-Breasted-Wool-Blend-Topcoat-M-only-for-14-free-shipping-w-Prime/22559479.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798890880-61dbuzyckpl-ac_sl1500.jpg?h=250&w=99"
+    },
+    {
+      "cat": "Outdoors",
+      "hot": false,
+      "title": "Helly Hansen LIFA Thermal Baselayer Pants",
+      "desc": "Men's LIFA thermal baselayer pants (size M) for $15, ideal for cold weather.",
+      "now": 15,
+      "was": 30,
+      "expires": 5,
+      "link": "https://www.dealnews.com/Helly-Hansen-Mens-LIFA-Thermal-Baselayer-Pants-M-only-for-15-free-shipping-w-Prime/22559478.html?iref=rss",
+      "image": "https://d.dlnws.com/64599/1798890739-product-trimmed.jpg?h=250&w=92"
     }
   ]
 }
