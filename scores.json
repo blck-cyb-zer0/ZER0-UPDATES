@@ -1,15 +1,6 @@
 {
-  "generated_at": "2027-01-01T22:37:56.434824+00:00",
+  "generated_at": "2027-01-02T03:00:48.844207+00:00",
   "matches": [
-    {
-      "competition": "PL",
-      "home": "Leeds United FC",
-      "away": "Everton FC",
-      "status": "TIMED",
-      "utc_date": "2027-01-01T20:00:00Z",
-      "home_score": null,
-      "away_score": null
-    },
     {
       "competition": "PL",
       "home": "Brighton & Hove Albion FC",
@@ -88,6 +79,51 @@
       "away": "Tottenham Hotspur FC",
       "status": "TIMED",
       "utc_date": "2027-01-03T16:30:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Arsenal FC",
+      "away": "Brentford FC",
+      "status": "TIMED",
+      "utc_date": "2027-01-05T19:30:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Brighton & Hove Albion FC",
+      "away": "AFC Bournemouth",
+      "status": "TIMED",
+      "utc_date": "2027-01-05T19:30:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Nottingham Forest FC",
+      "away": "Hull City AFC",
+      "status": "TIMED",
+      "utc_date": "2027-01-05T19:30:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Everton FC",
+      "away": "Aston Villa FC",
+      "status": "TIMED",
+      "utc_date": "2027-01-05T19:30:00Z",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "competition": "PL",
+      "home": "Sunderland AFC",
+      "away": "Liverpool FC",
+      "status": "TIMED",
+      "utc_date": "2027-01-05T20:15:00Z",
       "home_score": null,
       "away_score": null
     }
